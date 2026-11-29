@@ -209,7 +209,7 @@ GLOSSARY = [
     (r"Quest Points|QP", "Earned from quests. They raise your bending tier and are never spent."),
     (r"Yuans", "The city's money. Earned from quests and mobs, spent in shops."),
     (r"Order (?:and|or|&amp;) Chaos", "Two separate scores your quest choices raise. They open different Roleplay Ranks."),
-    (r"Tier (?:I|II|III)\b|Tier &#9733;", "Your bending rank: I to start, II at 50 QP, III at 250, star at 500. It goes up by itself."),
+    (r"Tier (?:I|II|III)\b|Tier &#9733;", "Your bending rank: I to start, II at 50 QP plus Quest 6, III at 250, star at 500."),
     (r"[Ss]ubelements?", "A specialty inside an element, like Metal or Ice. Benders get one at Tier II, two at III, all of their element's at star."),
     (r"Discipline", "The line on your registration that lists your subelements."),
     (r"[Rr]oleplay [Rr]anks?", "Groups you can join, like the police or the White Lotus. Your rank shows on your nametag."),
