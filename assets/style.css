@@ -7,7 +7,11 @@
   --text:#1b1f24;--fg-rgb:27,31,36;--muted:#4f5862;--line:rgba(27,31,36,.12);
   --gold:#1b1f24;--accent-fill:#f6c768;--accent-rgb:246,199,104;--gold-light:#1b1f24;--on-accent:#000;
   --blue:#2862a6;--blue-rgb:40,98,166;--red:#c2552b;--red-rgb:194,85,43;--green:#2c7a52;--green-rgb:44,122,82;
-  --chi:#f6c768;--chi-rgb:246,199,104;--wm:#6a4fb0;--wm-rgb:106,79,176;--on-el:#fff;
+  /* Path colors = the in-game prefix / NPC name / Discord role colors (Earth &a #55FF55, Water &b #55FFFF,
+     Fire &c #FF5555, Chi &e #FFFF55, Weapons Master &6 #FFAA00), same hue, toned for a light page.
+     Change them here only. Chi and Weapons Master carry dark text. */
+  --earth:#23852f;--earth-rgb:35,133,47;--water:#0f8094;--water-rgb:15,128,148;--fire:#c93434;--fire-rgb:201,52,52;
+  --chi:#f2d93a;--chi-rgb:242,217,58;--wm:#f5a000;--wm-rgb:245,160,0;--on-el:#fff;
   --code-bg:rgba(27,31,36,.07);--hero-rgb:0,0,0;--hero-accent:#f6c768;
   color-scheme:light;
 }
@@ -160,9 +164,9 @@ html,body{background:var(--bg)}
 .rc .tgrid ul{list-style:none;margin:0;padding:0}
 .rc .tgrid li{padding:2px 0;color:var(--text)}
 .rc .tgrid .soon{font-style:italic;color:var(--muted)}
-.rc .e-earth{background:rgba(var(--green-rgb),.10)}.rc .eh.e-earth{background:var(--green)}
-.rc .e-water{background:rgba(var(--blue-rgb),.10)}.rc .eh.e-water{background:var(--blue)}
-.rc .e-fire{background:rgba(var(--red-rgb),.10)}.rc .eh.e-fire{background:var(--red)}
+.rc .e-earth{background:rgba(var(--earth-rgb),.10)}.rc .eh.e-earth{background:var(--earth)}
+.rc .e-water{background:rgba(var(--water-rgb),.10)}.rc .eh.e-water{background:var(--water)}
+.rc .e-fire{background:rgba(var(--fire-rgb),.10)}.rc .eh.e-fire{background:var(--fire)}
 .rc .e-chi{background:rgba(var(--chi-rgb),.10)}.rc .eh.e-chi{background:var(--chi)}
 .rc .e-wm{background:rgba(var(--wm-rgb),.10)}.rc .eh.e-wm{background:var(--wm)}
 .rc .hint{text-align:center;color:var(--muted);font-size:.82rem;margin-top:8px}
@@ -183,7 +187,7 @@ html,body{background:var(--bg)}
 .rc .item{border-left-color:var(--accent-fill)}
 .rc .ipbox{border-color:var(--accent-fill)}
 .rc .kicker{color:var(--muted)}
-.rc .eh.e-chi{color:#000}
+.rc .eh.e-chi,.rc .eh.e-wm{color:#000}
 
 /* Bending tiers v2 (2026-10-18): path labels in the tier grid, and the small boost table in a card. */
 .rc .tgrid .path{margin:10px 0 2px;font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--gold)}

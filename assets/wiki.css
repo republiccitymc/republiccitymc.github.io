@@ -43,8 +43,8 @@
 .wiki .infobox dt,.wiki .infobox dd{padding:7px 12px;border-top:1px solid var(--line)}
 .wiki .infobox dt{font-weight:700;color:var(--text);background:rgba(var(--fg-rgb),.03)}
 .wiki .infobox dd{color:var(--muted)}
-.wiki .bg-earth{background:var(--green)}.wiki .bg-water{background:var(--blue)}.wiki .bg-fire{background:var(--red)}
-.wiki .bg-chi{background:var(--chi);color:#000 !important}.wiki .bg-wm{background:var(--wm)}
+.wiki .bg-earth{background:var(--earth)}.wiki .bg-water{background:var(--water)}.wiki .bg-fire{background:var(--fire)}
+.wiki .bg-chi{background:var(--chi);color:#1b1f24 !important}.wiki .bg-wm{background:var(--wm);color:#1b1f24 !important}
 
 /* Contents box */
 .wiki .toc{display:inline-block;min-width:220px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 18px 10px;margin:4px 0 10px}
@@ -84,7 +84,7 @@
   .wiki .infobox{float:none;width:auto;margin:0 0 18px}
   .wiki .article h1{font-size:1.9rem}
 }
-.wiki .elements a.bg-chi{color:#1b1f24 !important}
+.wiki .elements a.bg-chi,.wiki .elements a.bg-wm{color:#1b1f24 !important}
 
 /* Search (top bar on wide screens, sidebar on phones) */
 .wiki .search{position:relative}
@@ -187,9 +187,9 @@ td>.cb{margin-left:0}
 .wiki .face.lg{--u:7px;font-size:1.4rem;border-radius:8px}
 .wiki .face.on{color:transparent;background-size:calc(var(--u)*64) calc(var(--u)*64);
   background-position:calc(var(--u)*-40) calc(var(--u)*-8),calc(var(--u)*-8) calc(var(--u)*-8)}
-.wiki .face.el-earth{background-color:var(--green)}.wiki .face.el-water{background-color:var(--blue)}
-.wiki .face.el-fire{background-color:var(--red)}.wiki .face.el-chi{background-color:#b8892c}
-.wiki .face.el-wm{background-color:var(--wm)}.wiki .face.el-avatar{background-color:#7b4fa6}
+.wiki .face.el-earth{background-color:var(--earth)}.wiki .face.el-water{background-color:var(--water)}
+.wiki .face.el-fire{background-color:var(--fire)}.wiki .face.el-chi{background-color:var(--chi)}
+.wiki .face.el-wm{background-color:var(--wm)}.wiki .face.el-chi,.wiki .face.el-wm{color:#1b1f24}.wiki .face.el-avatar{background-color:#7b4fa6}
 .wiki td .face{margin:2px 8px 2px 0}
 .wiki .who{display:flex;align-items:center}
 

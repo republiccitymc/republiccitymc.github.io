@@ -438,7 +438,7 @@ NPCS = {
     'Young Kya': ('https://textures.minecraft.net/texture/a3bd16079f764cd541e072e888fe43885e711f98658323db0f9a6045da91ee7a', 'water'),
     'Business Man Homura': ('', 'fire'),
     'Acrobat Lee': ('https://textures.minecraft.net/texture/1b7147f8250a573ef00f50bf9c6a30548be9d3e2d3ce747082eac8e36a49079f', 'chi'),
-    'Young Bumi': ('assets/npc/young_bumi.png', 'plain'),
+    'Young Bumi': ('assets/npc/young_bumi.png', 'wm'),
     'Weapons Vendor TenTen': ('https://textures.minecraft.net/texture/97baf31cea68131a5433d2bda1e21c67ab5cb366c4bd112200f04166a48c9daf', 'wm'),
     'Plumber Kuo': ('https://textures.minecraft.net/texture/3c305949b74852876cf4326968df973394bd8b782333df7fea1c2dec9eccf828', 'plain'),
     'Lady Shijimi': ('assets/npc/lady_shijimi.png', 'plain'),
