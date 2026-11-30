@@ -24,7 +24,7 @@ MOVE fields
 PATHS = {
     "earth": {"name": "Earthbending", "page": "earthbending", "trainers": {"II": "Crew Boss Akatsuchi", "III": "Penga", "S": "Toph Beifong"}},
     "water": {"name": "Waterbending", "page": "waterbending", "trainers": {"II": "Young Kya", "III": "Master Kanok", "S": "Katara"}},
-    "fire": {"name": "Firebending", "page": "firebending", "trainers": {"II": "Business Man Homura", "III": "Royal Academy Elite", "S": "Fire Lord Zuko / General Iroh"}},
+    "fire": {"name": "Firebending", "page": "firebending", "trainers": {"II": "Business Man Homura", "III": "Royal Academy Elite", "S": "Fire Lord Zuko"}},
     "chi": {"name": "Chi Blocking", "page": "chi-blocking", "trainers": {"II": "Acrobat Lee", "III": "Ty Lee", "S": "Suki"}},
     "wm": {"name": "Weapons Master", "page": "weapons-master", "trainers": {"II": "Young Bumi", "III": "Mai", "S": "Sokka"}},
 }
@@ -67,18 +67,18 @@ SUBS = {
     "lightning": {"name": "Lightning", "path": "fire", "first": "III",
                   "lead": "Cold-blooded fire. In Republic City, lightning-benders are starting to find work in the power plants.",
                   "bends": "Lightning, made from your own chi.",
-                  "teacher": "The Royal Academy Elite teaches it."},
+                  "teacher": "The Royal Academy Elite teaches it, at Tier III or as your second at Tier &#9733;. Fire Lord Zuko teaches its Tier &#9733; moves (coming in a later arc)."},
     "combustion": {"name": "Combustion", "path": "fire", "first": "III",
                    "lead": "Very rare: an explosion focused through the mind. Combustion-benders are feared for good reason.",
                    "bends": "Explosive blasts, made from your own chi.",
-                   "teacher": "The Royal Academy Elite teaches it."},
+                   "teacher": "The Royal Academy Elite teaches it, at Tier III or as your second at Tier &#9733;. A combustion master teaches its Tier &#9733; move (coming in a later arc)."},
 }
 
 # How many subelements you have at each tier, per element (shown on Bending & Tiers and the sub pages).
 SUB_RULES = {
     "earth": "One subelement at Tier II: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at Tier III: the one you skipped, or Lava from Lavabender Ganbold. Your third at Tier &#9733;. You always start a subelement with its first teacher (Lin, Pakura or Ganbold); masters teach each one's Tier &#9733; move.",
     "water": "One subelement at Tier II: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at Tier III, and the third at Tier &#9733;. You always start a subelement with its first teacher (Kya, Haku or Moku); masters teach each one's Tier &#9733; move.",
-    "fire": "Pick Lightning or Combustion at Tier III, and learn the other at Tier &#9733;. At Tier &#9733; your fire also burns blue.",
+    "fire": "Pick Lightning or Combustion at Tier III, and learn the other at Tier &#9733;. Either way you start with the Royal Academy Elite; masters teach each one's Tier &#9733; move. At Tier &#9733; your fire also burns blue.",
 }
 SUB_FIRST_TIER = {"earth": "II", "water": "II", "fire": "III"}  # earliest subelement per element; each sub's own "first" wins
 
