@@ -481,9 +481,10 @@ FLOWS = {
                                                 ("sand", ["Picked Metal first? Pakura's quest above."]),
                                                 ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Magma Shot", "Lava Manipulation"], "Ghazan's uncle")])])},
         {"tier": "S", "soon": True,
-         "pick": ("Learn your third from a master", [("metal", [("Toph Beifong", "Chief Toph Beifong", ["Metal"], "Founder of metalbending")]),
-                                                     ("sand", [("Sand Master", "Si Wong sand master", ["Sand"], "Name to come")]),
-                                                     ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Lava Flow"], "Ghazan's uncle")])])},
+         "note": "Your third subelement opens. Start it with its first teacher, the same as above: Lin, Pakura or Ganbold.",
+         "pick": ("Masters teach each subelement's top move", [("metal", [("Toph Beifong", "Chief Toph Beifong", ["Metal Cables"], "Founder of metalbending")]),
+                                                               ("sand", [("Sand Master", "Si Wong sand master", ["a Tier &#9733; sand move (to come)"], "Name to come")]),
+                                                               ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Lava Flow"], "Ghazan's uncle")])])},
     ],
     "water": [
         {"tier": "II", "steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
