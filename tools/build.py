@@ -460,6 +460,8 @@ NPCS = {
     'Ungiven Yoroi': ('assets/npc/ungiven_yoroi.png', 'chi'),
     'United Forces Sergeant Ebisu': ('assets/npc/sergeant_ebisu.png', 'plain'),
     'Lavabender Ganbold': ('', 'earth'),
+    'Toph Beifong': ('', 'earth'),
+    'Sand Master': ('', 'earth'),
     'Animal Keeper Hana': ('assets/npc/animal_keeper_hana.png', 'plain'),
 }
 
@@ -478,8 +480,10 @@ FLOWS = {
          "pick": ("Pick a second subelement", [("metal", ["Picked Sand first? Lin's quests above."]),
                                                 ("sand", ["Picked Metal first? Pakura's quest above."]),
                                                 ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Magma Shot", "Lava Manipulation"], "Ghazan's uncle")])])},
-        {"tier": "S", "soon": True, "note": "Your third subelement: now you have all three.",
-         "steps": [("Lavabender Ganbold", "Lavabender Ganbold", ["Lava Flow"], "Ghazan's uncle (if you have Lava)")]},
+        {"tier": "S", "soon": True,
+         "pick": ("Learn your third from a master", [("metal", [("Toph Beifong", "Chief Toph Beifong", ["Metal"], "Founder of metalbending")]),
+                                                     ("sand", [("Sand Master", "Si Wong sand master", ["Sand"], "Name to come")]),
+                                                     ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Lava Flow"], "Ghazan's uncle")])])},
     ],
     "water": [
         {"tier": "II", "steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
