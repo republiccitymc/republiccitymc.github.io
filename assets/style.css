@@ -46,7 +46,7 @@ html,body{background:var(--bg)}
 .rc .note b{color:var(--blue)}
 .rc .warn{background:rgba(var(--accent-rgb),.08);border-color:rgba(var(--accent-rgb),.35)}
 .rc .warn b{color:var(--gold)}
-.rc .pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:rgba(var(--fg-rgb),.08);color:var(--muted);margin:0 6px 6px 0}
+.rc .pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:rgba(var(--fg-rgb),.08);color:var(--muted);margin:0 6px 6px 0;white-space:nowrap}
 .rc .pill.gold{background:rgba(var(--accent-rgb),.15);color:var(--gold)}
 .rc .pill.red{background:rgba(var(--red-rgb),.14);color:var(--red)}
 .rc .pill.blue{background:rgba(var(--blue-rgb),.14);color:var(--blue)}
