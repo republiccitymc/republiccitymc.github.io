@@ -422,46 +422,97 @@ def scrolls_table():
 # Source: the Citizens skin (local copy in assets/npc/, else the Mojang texture URL from plugins/Citizens/saves.yml).
 # Color = nameplate color. An empty source, or a texture that fails to load, shows the initial instead.
 NPCS = {
-    'Neighbor Mei-Lin': ('https://textures.minecraft.net/texture/c3329436e26037b8c92e4d7e22271560f190c2489e9b14d3cd04c084b9b5981d', 'plain'),
-    'Avatar Aang': ('https://textures.minecraft.net/texture/4cd277bca537fa9a1327d1c3d6a19b394cc1bd13dfb1a4f91b9d4938dedcfde2', 'avatar'),
-    'Shopkeeper Ging': ('https://textures.minecraft.net/texture/90e75cd429ba6331cd210b9bd19399527ee3bab467b5a9f61cb8a27b177f6789', 'plain'),
+    'Neighbor Mei-Lin': ('assets/npc/neighbor_mei_lin.png', 'plain'),
+    'Avatar Aang': ('assets/npc/avatar_aang.png', 'avatar'),
+    'Shopkeeper Ging': ('assets/npc/shopkeeper_ging.png', 'plain'),
     'Clerk Huan': ('assets/npc/clerk_huan.png', 'plain'),
     'Gatekeeper Ren': ('https://textures.minecraft.net/texture/2d9de85e022b7a4a02c9784b30e646f997ebd2aa0ac587cb40d43d5412783865', 'plain'),
     'Shopkeeper Jian': ('https://textures.minecraft.net/texture/a98468949d36aa62d0577ebdb3ee5ed846ee986636b03d2e28a523f431972461', 'plain'),
-    'Young Kya': ('https://textures.minecraft.net/texture/a3bd16079f764cd541e072e888fe43885e711f98658323db0f9a6045da91ee7a', 'water'),
-    'Business Man Homura': ('', 'fire'),
-    'Acrobat Lee': ('https://textures.minecraft.net/texture/1b7147f8250a573ef00f50bf9c6a30548be9d3e2d3ce747082eac8e36a49079f', 'chi'),
+    'Young Kya': ('assets/npc/young_kya.png', 'water'),
+    'Business Man Homura': ('assets/npc/business_man_homura.png', 'fire'),
+    'Acrobat Lee': ('assets/npc/acrobat_lee.png', 'chi'),
     'Young Bumi': ('assets/npc/young_bumi.png', 'wm'),
-    'Weapons Vendor TenTen': ('https://textures.minecraft.net/texture/97baf31cea68131a5433d2bda1e21c67ab5cb366c4bd112200f04166a48c9daf', 'wm'),
-    'Plumber Kuo': ('https://textures.minecraft.net/texture/3c305949b74852876cf4326968df973394bd8b782333df7fea1c2dec9eccf828', 'plain'),
+    'Weapons Vendor TenTen': ('assets/npc/weapons_vendor_tenten.png', 'wm'),
+    'Plumber Kuo': ('assets/npc/plumber_kuo.png', 'plain'),
     'Lady Shijimi': ('assets/npc/lady_shijimi.png', 'plain'),
-    'Noodle Man Raku': ('https://textures.minecraft.net/texture/97d54026dd00a2947a2984e7a8634e7217f46652596c566f5b1df5f0b4762f88', 'plain'),
+    'Noodle Man Raku': ('assets/npc/noodle_man_raku.png', 'plain'),
     'Old Man Shen': ('assets/npc/old_man_shen.png', 'plain'),
     'Shady Zhen': ('assets/npc/shady_zhen.png', 'plain'),
     'Vegetable Seller Bo': ('assets/npc/vegetable_seller_bo.png', 'plain'),
-    'Author Jira': ('https://textures.minecraft.net/texture/797ddce65abe66b0d63de858dabb4e3952be0bd0746402aaa79f97740643216d', 'plain'),
-    'Librarian Kashi': ('', 'plain'),
-    'Landlady Fe': ('', 'plain'),
+    'Author Jira': ('assets/npc/author_jira.png', 'plain'),
+    'Librarian Kashi': ('assets/npc/librarian_kashi.png', 'plain'),
+    'Landlady Fe': ('assets/npc/landlady_fe.png', 'plain'),
     'Postmaster Kotetsu': ('assets/npc/postmaster_kotetsu.png', 'plain'),
-    'Poshi the Hawk': ('https://textures.minecraft.net/texture/963286a21aa0d8622c76c7723d5deff1fe12966ca39612d722e0e7a4e834d7f4', 'plain'),
+    'Poshi the Hawk': ('assets/npc/poshi_the_hawk.png', 'plain'),
     'Police Officer Izumo': ('assets/npc/officer_izumo.png', 'earth'),
-    'Reporter Shiho': ('', 'plain'),
-    'Activist Ayame': ('https://textures.minecraft.net/texture/b50636f8a0a474a1fe983cbc9bca2a086f7cc53f09b63c9f8e1f970afae4a13f', 'plain'),
-    'Agni Kai Yura': ('https://textures.minecraft.net/texture/b32185f1f0546c574cd612d015c1f84af8e5986ea6222e115845b148554d9df6', 'fire'),
-    'Butcher Maru': ('', 'plain'),
-    'Iceman Haku': ('https://textures.minecraft.net/texture/fe2a5a325ecad9a1b154a61537e81867b43f1ba4836d3c16775dcc4790c2e076', 'water'),
+    'Reporter Shiho': ('assets/npc/reporter_shiho.png', 'plain'),
+    'Activist Ayame': ('assets/npc/activist_ayame.png', 'plain'),
+    'Agni Kai Yura': ('assets/npc/agni_kai_yura.png', 'fire'),
+    'Butcher Maru': ('assets/npc/butcher_maru.png', 'plain'),
+    'Iceman Haku': ('assets/npc/iceman_haku.png', 'water'),
     'Builder Giichi': ('assets/npc/builder_giichi.png', 'earth'),
     'Pipa the Armadillo-Bunny': ('', 'plain'),
-    'Crew Boss Akatsuchi': ('https://textures.minecraft.net/texture/507c178950e42d6a2f889068fb0f1b07fe9a7da986eb711a5743b28d9ebf2b77', 'earth'),
-    'Young Lin Beifong': ('', 'earth'),
-    'Trader Pakura': ('https://textures.minecraft.net/texture/b866b5a4754b6d94b0bcf6549f0c90d0a72c41fead840290179eb253a008b006', 'earth'),
-    'Plantbender Moku': ('https://textures.minecraft.net/texture/cc312d37decfff9685c3141a1b1bf2bfb5d40007cedbadab233ed8595dde9258', 'water'),
-    'Cabbage Corp Iwashi': ('', 'plain'),
+    'Crew Boss Akatsuchi': ('assets/npc/crew_boss_akatsuchi.png', 'earth'),
+    'Young Lin Beifong': ('assets/npc/young_lin.png', 'earth'),
+    'Trader Pakura': ('assets/npc/trader_pakura.png', 'earth'),
+    'Plantbender Moku': ('assets/npc/plantbender_moku.png', 'water'),
+    'Cabbage Corp Iwashi': ('assets/npc/cabbage_corp_iwashi.png', 'plain'),
     'Terra Triad Kitsuchi': ('assets/npc/terra_triad_kitsuchi.png', 'earth'),
     'Red Monsoon Ao': ('assets/npc/recruiter_ao.png', 'water'),
     'Ungiven Yoroi': ('assets/npc/ungiven_yoroi.png', 'chi'),
-    'United Forces Sergeant Ebisu': ('', 'plain'),
+    'United Forces Sergeant Ebisu': ('assets/npc/sergeant_ebisu.png', 'plain'),
+    'Animal Keeper Hana': ('assets/npc/animal_keeper_hana.png', 'plain'),
 }
+
+
+# Trainer quest flowcharts on the path pages (<!-- flow:earth --> etc.): (trainer, quest, [moves]) in order,
+# then an optional subelement pick with one branch per subelement.
+FLOWS = {
+    "earth": {"steps": [("Crew Boss Akatsuchi", "The Old Mines", ["Catapult"]),
+                        ("Crew Boss Akatsuchi", "Lost in Translation", ["Shockwave", "Earth Line"])],
+              "pick": [("metal", [("Young Lin Beifong", "Hanging by a Cable", ["Extraction"]),
+                                  ("Young Lin Beifong", "The Iron Vein", ["Metal Clips"])]),
+                       ("sand", [("Trader Pakura", "Sand in Their Eyes", ["Sand Blast"])])],
+              "end": "The other subelement waits for Tier III, where Lava opens too. All three at Tier &#9733;."},
+    "water": {"steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
+              "pick": [("healing", [("Young Kya", "Great-Gran's Necklace", ["Healing Waters"])]),
+                       ("ice", [("Iceman Haku", "Ice Racket", ["Phase Change", "Ice Spike"])]),
+                       ("plant", [("Plantbender Moku", "The Seed Thief", ["Razor Leaf"])])],
+              "end": "A second subelement at Tier III, all three at Tier &#9733;."},
+    "fire": {"steps": [("Business Man Homura", "Corporate Synergy &amp; Property Values", ["Fire Burst", "Fire Punch"]),
+                       ("Business Man Homura", "Brand Visibility &amp; High-Altitude Marketing", ["Fire Manipulation", "Fire Shots"]),
+                       ("Business Man Homura", "Hostile Takeover", ["Fire Kick"])],
+             "end": "Subelements start at Tier III: pick Lightning or Combustion, the other at Tier &#9733;, where your fire burns blue."},
+    "chi": {"steps": [("Acrobat Lee", "Up the Scaffolding", ["Rapid Punch"]),
+                      ("Acrobat Lee", "Pipa's Great Escape", ["Paralyze"]),
+                      ("Acrobat Lee", "Catch Me If You Can", ["Smokescreen"])]},
+    "wm": {"steps": [("Young Bumi", "Uncle Sokka's Drills", ["Sweeping Strike"]),
+                     ("Young Bumi", "Recruitment Day", ["Rope Dart"]),
+                     ("Young Bumi", "The Space Sword", ["Parry", "Bumi's Black Jian"])]},
+}
+
+
+def flow(path):
+    f = FLOWS[path]
+
+    def link(n):
+        m = next((m for m in BD.MOVES if m["name"] == n), None)
+        return f'<a href="{move_url(m)}">{n}</a>' if m else n
+
+    def step(t, q, ms):
+        return (f'<div class="fstep"><i class="face" data-npc="{t}"></i><div><b>{q}</b><small>{t}</small>'
+                f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
+    out = [f'<div class="flow" style="--pc:var(--{path});--pt:{"#1b1f24" if path in ("chi", "wm") else "#fff"}"><div class="fcap">Tier II &middot; 50 QP</div>']
+    out += [step(*x) for x in f["steps"]]
+    if f.get("pick"):
+        out.append('<div class="ffork"><div class="fcap">Pick one subelement</div><div class="fbranches">')
+        for k, steps in f["pick"]:
+            out.append(f'<div class="fbranch s-{k}"><a class="schip s-{k}" href="{sub_url(k)}">{BD.SUBS[k]["name"]}</a>'
+                       + "".join(step(*x) for x in steps) + '</div>')
+        out.append('</div></div>')
+    end = (f.get("end", "") + " " if f.get("end") else "") + "Tier III and &#9733; trainers come in a later arc."
+    out.append(f'<div class="fend">{end}</div></div>')
+    return "".join(out)
 
 
 def faces(body):
@@ -476,6 +527,7 @@ def faces(body):
 
 
 def fill_markers(body):
+    body = re.sub(r"<!-- flow:(\w+) -->", lambda mm: flow(mm.group(1)), body)
     body = faces(body)
     body = body.replace("<!-- moves-table -->", moves_table())
     body = body.replace("<!-- scrolls-table -->", scrolls_table())
