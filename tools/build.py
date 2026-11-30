@@ -459,6 +459,7 @@ NPCS = {
     'Red Monsoon Ao': ('assets/npc/recruiter_ao.png', 'water'),
     'Ungiven Yoroi': ('assets/npc/ungiven_yoroi.png', 'chi'),
     'United Forces Sergeant Ebisu': ('assets/npc/sergeant_ebisu.png', 'plain'),
+    'Lavabender Ganbold': ('', 'earth'),
     'Animal Keeper Hana': ('assets/npc/animal_keeper_hana.png', 'plain'),
 }
 
@@ -471,7 +472,9 @@ FLOWS = {
               "pick": [("metal", [("Young Lin Beifong", "Hanging by a Cable", ["Extraction"]),
                                   ("Young Lin Beifong", "The Iron Vein", ["Metal Clips"])]),
                        ("sand", [("Trader Pakura", "Sand in Their Eyes", ["Sand Blast"])])],
-              "end": "The other subelement waits for Tier III, where Lava opens too. All three at Tier &#9733;."},
+              "tier3": {"note": "Pick your second subelement: the one you skipped, or Lava.",
+                        "pick": [("lava", [("Lavabender Ganbold", "Ghazan's uncle. His quest comes in a later arc.", ["Magma Shot", "Lava Manipulation"])])]},
+              "end": "All three subelements at Tier &#9733;."},
     "water": {"steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
               "pick": [("healing", [("Young Kya", "Great-Gran's Necklace", ["Healing Waters"])]),
                        ("ice", [("Iceman Haku", "Ice Racket", ["Phase Change", "Ice Spike"])]),
@@ -497,7 +500,10 @@ def flow(path):
         m = next((m for m in BD.MOVES if m["name"] == n), None)
         return f'<a href="{move_url(m)}">{n}</a>' if m else n
 
-    def step(t, q, ms):
+    def step(t, q, ms, soon=False):
+        if soon:
+            return (f'<div class="fstep soon"><i class="face" data-npc="{t}"></i><div><b>{t}</b><small>{q}</small>'
+                    f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
         return (f'<div class="fstep"><i class="face" data-npc="{t}"></i><div><b>{q}</b><small>{t}</small>'
                 f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
     out = [f'<div class="flow" style="--pc:var(--{path});--pt:{"#1b1f24" if path in ("chi", "wm") else "#fff"}"><div class="fcap">Tier II &middot; 50 QP</div>']
@@ -508,7 +514,14 @@ def flow(path):
             out.append(f'<div class="fbranch s-{k}"><a class="schip s-{k}" href="{sub_url(k)}">{BD.SUBS[k]["name"]}</a>'
                        + "".join(step(*x) for x in steps) + '</div>')
         out.append('</div></div>')
-    end = (f.get("end", "") + " " if f.get("end") else "") + "Tier III and &#9733; trainers come in a later arc."
+    t3 = f.get("tier3")
+    if t3:
+        out.append(f'<div class="fcap">Tier III &middot; 250 QP</div><div class="ffork"><div class="fnote">{t3["note"]}</div><div class="fbranches one">')
+        for k, steps in t3["pick"]:
+            out.append(f'<div class="fbranch s-{k}"><a class="schip s-{k}" href="{sub_url(k)}">{BD.SUBS[k]["name"]}</a>'
+                       + "".join(step(t, q, ms, soon=True) for t, q, ms in steps) + '</div>')
+        out.append('</div></div>')
+    end = (f.get("end", "") + " " if f.get("end") else "") + ("The rest of Tier III and &#9733; comes in a later arc." if t3 else "Tier III and &#9733; trainers come in a later arc.")
     out.append(f'<div class="fend">{end}</div></div>')
     return "".join(out)
 

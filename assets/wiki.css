@@ -293,3 +293,7 @@ td>.cb{margin-left:0}
 .wiki .fbranch .schip{margin:0}
 .wiki .flow .fend{font-size:.86rem;color:var(--muted);text-align:center;max-width:480px}
 .wiki .flow .fend::before{border-left-style:dashed}
+.wiki .flow .fnote{font-size:.88rem;color:var(--muted);text-align:center}
+.wiki .fbranches.one{grid-template-columns:minmax(200px,440px);justify-content:center}
+.wiki .fstep.soon{border-style:dashed;border-left-style:solid;background:rgba(var(--card-rgb),.55)}
+.wiki .fstep.soon b{font-style:normal}
