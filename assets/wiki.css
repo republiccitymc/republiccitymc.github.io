@@ -304,3 +304,6 @@ td>.cb{margin-left:0}
 .wiki .who{display:flex;align-items:center;gap:0}
 .wiki .who small,.wiki table.sq td small{display:block;color:var(--muted);font-size:.8rem;font-weight:400}
 .wiki table.sq td b{color:var(--fg,inherit)}
+/* Hidden glossary tips inside tables made the table scroll sideways (2026-11-30): only draw them while shown, and open them leftwards in the last column */
+.wiki .tbl-wrap .gl:not(:hover):not(:focus):not(:focus-within)::after{content:none}
+.wiki .tbl-wrap td:last-child .gl::after{left:auto;right:0}
