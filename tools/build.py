@@ -464,65 +464,83 @@ NPCS = {
 }
 
 
-# Trainer quest flowcharts on the path pages (<!-- flow:earth --> etc.): (trainer, quest, [moves]) in order,
-# then an optional subelement pick with one branch per subelement.
+# Trainer quest flowcharts on the path pages (<!-- flow:earth --> etc.). One box per tier, top to bottom.
+# A band: tier key, optional steps (trainer, quest, [moves]) in order, optional pick (label, [(subelement, [items])]),
+# optional note, soon=True for tiers not on the server yet. A branch item is a step tuple or a plain-text note.
+_LIN = [("Young Lin Beifong", "Hanging by a Cable", ["Extraction"]), ("Young Lin Beifong", "The Iron Vein", ["Metal Clips"])]
+_PAKURA = [("Trader Pakura", "Sand in Their Eyes", ["Sand Blast"])]
 FLOWS = {
-    "earth": {"steps": [("Crew Boss Akatsuchi", "The Old Mines", ["Catapult"]),
-                        ("Crew Boss Akatsuchi", "Lost in Translation", ["Shockwave", "Earth Line"])],
-              "pick": [("metal", [("Young Lin Beifong", "Hanging by a Cable", ["Extraction"]),
-                                  ("Young Lin Beifong", "The Iron Vein", ["Metal Clips"])]),
-                       ("sand", [("Trader Pakura", "Sand in Their Eyes", ["Sand Blast"])])],
-              "tier3": {"note": "Pick your second subelement: the one you skipped, or Lava.",
-                        "pick": [("lava", [("Lavabender Ganbold", "Ghazan's uncle. His quest comes in a later arc.", ["Magma Shot", "Lava Manipulation"])])]},
-              "end": "All three subelements at Tier &#9733;."},
-    "water": {"steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
-              "pick": [("healing", [("Young Kya", "Great-Gran's Necklace", ["Healing Waters"])]),
-                       ("ice", [("Iceman Haku", "Ice Racket", ["Phase Change", "Ice Spike"])]),
-                       ("plant", [("Plantbender Moku", "The Seed Thief", ["Razor Leaf"])])],
-              "end": "A second subelement at Tier III, all three at Tier &#9733;."},
-    "fire": {"steps": [("Business Man Homura", "Corporate Synergy &amp; Property Values", ["Fire Burst", "Fire Punch"]),
-                       ("Business Man Homura", "Brand Visibility &amp; High-Altitude Marketing", ["Fire Manipulation", "Fire Shots"]),
-                       ("Business Man Homura", "Hostile Takeover", ["Fire Kick"])],
-             "end": "Subelements start at Tier III: pick Lightning or Combustion, the other at Tier &#9733;, where your fire burns blue."},
-    "chi": {"steps": [("Acrobat Lee", "Up the Scaffolding", ["Rapid Punch"]),
-                      ("Acrobat Lee", "Pipa's Great Escape", ["Paralyze"]),
-                      ("Acrobat Lee", "Catch Me If You Can", ["Smokescreen"])]},
-    "wm": {"steps": [("Young Bumi", "Uncle Sokka's Drills", ["Sweeping Strike"]),
-                     ("Young Bumi", "Recruitment Day", ["Rope Dart"]),
-                     ("Young Bumi", "The Space Sword", ["Parry", "Bumi's Black Jian"])]},
+    "earth": [
+        {"tier": "II", "steps": [("Crew Boss Akatsuchi", "The Old Mines", ["Catapult"]),
+                                 ("Crew Boss Akatsuchi", "Lost in Translation", ["Shockwave", "Earth Line"])],
+         "pick": ("Then pick one subelement", [("metal", _LIN), ("sand", _PAKURA)])},
+        {"tier": "III", "soon": True,
+         "pick": ("Pick a second subelement", [("metal", ["Picked Sand first? Lin's quests above."]),
+                                                ("sand", ["Picked Metal first? Pakura's quest above."]),
+                                                ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Magma Shot", "Lava Manipulation"], "Ghazan's uncle")])])},
+        {"tier": "S", "soon": True, "note": "Your third subelement (now you have all three), plus Lava Flow."},
+    ],
+    "water": [
+        {"tier": "II", "steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
+         "pick": ("Then pick one subelement", [("healing", [("Young Kya", "Great-Gran's Necklace", ["Healing Waters"])]),
+                                               ("ice", [("Iceman Haku", "Ice Racket", ["Phase Change", "Ice Spike"])]),
+                                               ("plant", [("Plantbender Moku", "The Seed Thief", ["Razor Leaf"])])])},
+        {"tier": "III", "soon": True, "note": "A second subelement, from the same teachers above."},
+        {"tier": "S", "soon": True, "note": "Your third subelement: now you have all three."},
+    ],
+    "fire": [
+        {"tier": "II", "steps": [("Business Man Homura", "Corporate Synergy &amp; Property Values", ["Fire Burst", "Fire Punch"]),
+                                 ("Business Man Homura", "Brand Visibility &amp; High-Altitude Marketing", ["Fire Manipulation", "Fire Shots"]),
+                                 ("Business Man Homura", "Hostile Takeover", ["Fire Kick"])]},
+        {"tier": "III", "soon": True, "note": "Your first subelement: pick Lightning or Combustion."},
+        {"tier": "S", "soon": True, "note": "The other one, and your fire burns blue."},
+    ],
+    "chi": [
+        {"tier": "II", "steps": [("Acrobat Lee", "Up the Scaffolding", ["Rapid Punch"]),
+                                 ("Acrobat Lee", "Pipa's Great Escape", ["Paralyze"]),
+                                 ("Acrobat Lee", "Catch Me If You Can", ["Smokescreen"])]},
+        {"tier": "III", "soon": True, "note": "New trainer and moves."},
+    ],
+    "wm": [
+        {"tier": "II", "steps": [("Young Bumi", "Uncle Sokka's Drills", ["Sweeping Strike"]),
+                                 ("Young Bumi", "Recruitment Day", ["Rope Dart"]),
+                                 ("Young Bumi", "The Space Sword", ["Parry", "Bumi's Black Jian"])]},
+        {"tier": "III", "soon": True, "note": "New trainer and moves."},
+    ],
 }
 
 
 def flow(path):
-    f = FLOWS[path]
-
     def link(n):
         m = next((m for m in BD.MOVES if m["name"] == n), None)
         return f'<a href="{move_url(m)}">{n}</a>' if m else n
 
-    def step(t, q, ms, soon=False):
-        if soon:
-            return (f'<div class="fstep soon"><i class="face" data-npc="{t}"></i><div><b>{t}</b><small>{q}</small>'
-                    f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
-        return (f'<div class="fstep"><i class="face" data-npc="{t}"></i><div><b>{q}</b><small>{t}</small>'
+    def item(x):
+        if isinstance(x, str):
+            return f'<div class="fstep note">{x}</div>'
+        t, q, ms = x[:3]
+        sub = x[3] if len(x) > 3 else t
+        return (f'<div class="fstep"><i class="face" data-npc="{t}"></i><div><b>{q}</b><small>{sub}</small>'
                 f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
-    out = [f'<div class="flow" style="--pc:var(--{path});--pt:{"#1b1f24" if path in ("chi", "wm") else "#fff"}"><div class="fcap">Tier II &middot; 50 QP</div>']
-    out += [step(*x) for x in f["steps"]]
-    if f.get("pick"):
-        out.append('<div class="ffork"><div class="fcap">Pick one subelement</div><div class="fbranches">')
-        for k, steps in f["pick"]:
-            out.append(f'<div class="fbranch s-{k}"><a class="schip s-{k}" href="{sub_url(k)}">{BD.SUBS[k]["name"]}</a>'
-                       + "".join(step(*x) for x in steps) + '</div>')
+    dark = path in ("chi", "wm")
+    out = [f'<div class="flow" style="--pc:var(--{path});--pt:{"#1b1f24" if dark else "#fff"}">']
+    for band in FLOWS[path]:
+        name, qp = BD.TIERS[band["tier"]]
+        soon = band.get("soon")
+        out.append(f'<div class="fband{" soon" if soon else ""}"><div class="ftier">{name} &middot; {qp}'
+                   f'{"<em>coming in a later arc</em>" if soon else ""}</div><div class="fcol">')
+        out += [item(x) for x in band.get("steps", [])]
+        if band.get("note"):
+            out.append(f'<div class="fstep note">{band["note"]}</div>')
+        if band.get("pick"):
+            label, branches = band["pick"]
+            out.append(f'<div class="fpick"><div class="fplabel">{label}</div><div class="fbranches">')
+            for k, items in branches:
+                out.append(f'<div class="fbranch s-{k}"><a class="schip s-{k}" href="{sub_url(k)}">{BD.SUBS[k]["name"]}</a>'
+                           + "".join(item(x) for x in items) + '</div>')
+            out.append('</div></div>')
         out.append('</div></div>')
-    t3 = f.get("tier3")
-    if t3:
-        out.append(f'<div class="fcap">Tier III &middot; 250 QP</div><div class="ffork"><div class="fnote">{t3["note"]}</div><div class="fbranches one">')
-        for k, steps in t3["pick"]:
-            out.append(f'<div class="fbranch s-{k}"><a class="schip s-{k}" href="{sub_url(k)}">{BD.SUBS[k]["name"]}</a>'
-                       + "".join(step(t, q, ms, soon=True) for t, q, ms in steps) + '</div>')
-        out.append('</div></div>')
-    end = (f.get("end", "") + " " if f.get("end") else "") + ("The rest of Tier III and &#9733; comes in a later arc." if t3 else "Tier III and &#9733; trainers come in a later arc.")
-    out.append(f'<div class="fend">{end}</div></div>')
+    out.append('</div>')
     return "".join(out)
 
 
