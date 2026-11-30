@@ -331,3 +331,18 @@ td>.cb{margin-left:0}
 .wiki .meter .bar i{position:absolute;top:-4px;width:3px;height:20px;background:var(--text);border-radius:2px}
 .wiki .meter .bar em{position:absolute;top:18px;transform:translateX(-50%);font-style:normal;font-size:.78rem;font-weight:700;white-space:nowrap;color:var(--text)}
 @media(max-width:700px){.wiki .fork{grid-template-columns:1fr}.wiki .fight3{grid-template-columns:1fr}}
+/* Roleplay Ranks group cards (2026-11-30) */
+.wiki .gcards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 18px}
+.wiki .gcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--muted);border-radius:12px;padding:12px 14px;font-size:.88rem}
+.wiki .gcard.o{border-top-color:var(--blue)}.wiki .gcard.c{border-top-color:var(--red)}.wiki .gcard.n{border-top-color:#8a8f96}
+.wiki .gh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.wiki .gh b{font-size:1.02rem;color:var(--text)}
+.wiki .gside{font-size:.7rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:99px;white-space:nowrap;background:rgba(var(--fg-rgb),.08);color:var(--muted)}
+.wiki .gcard.o .gside{background:rgba(var(--blue-rgb),.14);color:var(--blue)}.wiki .gcard.c .gside{background:rgba(var(--red-rgb),.14);color:var(--red)}
+.wiki .grank{margin:8px 0;font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.wiki .grank b{display:block;font-size:1.15rem;letter-spacing:0;text-transform:none;color:var(--text)}
+.wiki .gcard dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:0 0 10px;color:var(--muted);line-height:1.4}
+.wiki .gcard dt{font-weight:700;color:var(--text)}.wiki .gcard dd{margin:0}
+.wiki .grec{margin-top:auto;display:flex;align-items:center;padding-top:10px;border-top:1px solid var(--line);color:var(--text);line-height:1.3}
+.wiki .grec small{display:block;color:var(--muted);font-size:.78rem}.wiki .grec .face{margin-right:8px}
+@media(max-width:900px){.wiki .gcards{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wiki .gcards{grid-template-columns:1fr}}
+.wiki .gcard .gh b{text-transform:none;letter-spacing:0;font-family:inherit}
