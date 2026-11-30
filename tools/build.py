@@ -469,6 +469,8 @@ NPCS = {
     'Combustion Master': ('', 'fire'),
     'Ty Lee': ('', 'chi'),
     'Suki': ('', 'chi'),
+    'Mai': ('', 'wm'),
+    'Sokka': ('', 'wm'),
     'Sand Master': ('', 'earth'),
     'Animal Keeper Hana': ('assets/npc/animal_keeper_hana.png', 'plain'),
 }
@@ -530,8 +532,9 @@ FLOWS = {
     "wm": [
         {"tier": "II", "steps": [("Young Bumi", "Uncle Sokka's Drills", ["Sweeping Strike"]),
                                  ("Young Bumi", "Recruitment Day", ["Rope Dart"]),
-                                 ("Young Bumi", "The Space Sword", ["Parry", "Bumi's Black Jian"])]},
-        {"tier": "III", "soon": True, "note": "New trainer and moves."},
+                                 ("Young Bumi", "The Space Sword", ["Parry"], "Young Bumi &middot; reward: Bumi's Black Jian")]},
+        {"tier": "III", "soon": True, "steps": [("Mai", "Mai", ["Dart Whirl", "Disarm", "Reel and Cleave", "Knife Fan"], "Knife master, Fire Nation noble")]},
+        {"tier": "S", "soon": True, "steps": [("Sokka", "Councilman Sokka", ["Boomerang", "Called Shot"], "Bumi's uncle, Team Avatar's sword and plan")]},
     ],
 }
 
