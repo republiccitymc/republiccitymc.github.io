@@ -467,6 +467,8 @@ NPCS = {
     'Royal Academy Elite': ('', 'fire'),
     'Fire Lord Zuko': ('', 'fire'),
     'Combustion Master': ('', 'fire'),
+    'Ty Lee': ('', 'chi'),
+    'Suki': ('', 'chi'),
     'Sand Master': ('', 'earth'),
     'Animal Keeper Hana': ('assets/npc/animal_keeper_hana.png', 'plain'),
 }
@@ -522,7 +524,8 @@ FLOWS = {
         {"tier": "II", "steps": [("Acrobat Lee", "Up the Scaffolding", ["Rapid Punch"]),
                                  ("Acrobat Lee", "Pipa's Great Escape", ["Paralyze"]),
                                  ("Acrobat Lee", "Catch Me If You Can", ["Smokescreen"])]},
-        {"tier": "III", "soon": True, "note": "New trainer and moves."},
+        {"tier": "III", "soon": True, "steps": [("Ty Lee", "Ty Lee", ["Bola", "Immobilize", "Warrior Stance"], "Kyoshi Warrior, the acrobat who made chi blocking famous")]},
+        {"tier": "S", "soon": True, "steps": [("Suki", "Suki", ["Backstab"], "Leader of the Kyoshi Warriors")]},
     ],
     "wm": [
         {"tier": "II", "steps": [("Young Bumi", "Uncle Sokka's Drills", ["Sweeping Strike"]),
@@ -546,7 +549,8 @@ def flow(path):
         return (f'<div class="fstep"><i class="face" data-npc="{t}"></i><div><b>{q}</b><small>{sub}</small>'
                 f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
     dark = path in ("chi", "wm")
-    out = [f'<div class="flow" style="--pc:var(--{path});--pt:{"#1b1f24" if dark else "#fff"}">']
+    pc = "#d9b80f" if path == "chi" else f"var(--{path})"  # chi's yellow is too faint for thin lines on paper
+    out = [f'<div class="flow" style="--pc:{pc};--pt:{"#1b1f24" if dark else "#fff"}">']
     starters = [m for m in BD.MOVES if m["path"] == path and m["tier"] == "I" and not m["later"]]
     tier1 = {"tier": "I", "note": "You start with " + ", ".join(link(m["name"]) for m in starters) + ". No trainer needed."}
     for band in [tier1] + FLOWS[path]:
