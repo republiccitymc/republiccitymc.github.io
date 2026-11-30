@@ -478,7 +478,8 @@ FLOWS = {
          "pick": ("Pick a second subelement", [("metal", ["Picked Sand first? Lin's quests above."]),
                                                 ("sand", ["Picked Metal first? Pakura's quest above."]),
                                                 ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Magma Shot", "Lava Manipulation"], "Ghazan's uncle")])])},
-        {"tier": "S", "soon": True, "note": "Your third subelement (now you have all three), plus Lava Flow."},
+        {"tier": "S", "soon": True, "note": "Your third subelement: now you have all three.",
+         "steps": [("Lavabender Ganbold", "Lavabender Ganbold", ["Lava Flow"], "Ghazan's uncle (if you have Lava)")]},
     ],
     "water": [
         {"tier": "II", "steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
