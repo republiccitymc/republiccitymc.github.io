@@ -339,34 +339,23 @@ def moves_of(path, tier):
     return [m for m in BD.MOVES if m["path"] == path and m["tier"] == tier]
 
 
-def coming_later(paths=None):
-    """One line naming the moves that aren't on the server yet (they're left out of the tables)."""
-    blank = [BD.PATHS[k]["name"] for k in (paths or BD.PATHS)
-             if any(not moves_of(k, t) for t in BD.TIERS)]
-    bits = []
-    if blank:
-        bits.append("more " + " and ".join(blank) + " moves" if len(blank) < 3 else "more moves for " + ", ".join(blank))
-    return f'<p class="hint">Coming later: {"; ".join(bits)}.</p>' if bits else ""
-
-
 def sub_legend(paths=None):
     chips = "".join(f'<a class="schip s-{k}" href="{sub_url(k)}">{v["name"]}</a>'
                     for k, v in BD.SUBS.items() if paths is None or v["path"] in paths)
     return f'<p class="sublegend"><span>Subelement moves</span>{chips}</p>' if chips else ""
 
 
+PATH_SHORT = {"earth": "Earth", "water": "Water", "fire": "Fire", "chi": "Chi Blocking", "wm": "Weapons Master"}
+
+
 def moves_table():
-    head = "".join(f'<th>{n}<small>{q}</small></th>' for _, n, q in tier_groups())
-    rows = []
-    for key, p in BD.PATHS.items():
-        cells = []
-        for t, n, q in tier_groups():
-            ms = moves_of(key, t)
-            inner = f'<ul class="mv">{"".join(move_li(m) for m in ms)}</ul>' if ms else '&mdash;'
-            cells.append(f'<td data-l="{n} &middot; {q}">{inner}</td>')
-        rows.append(f'<tr><td data-l="Path"><a href="{p["page"]}.html">{p["name"]}</a></td>{"".join(cells)}</tr>')
-    return (sub_legend() + f'<div class="tbl-wrap"><table class="moves"><thead><tr><th>Path</th>{head}</tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>' + bonus_table() + coming_later())
+    """Bending & Tiers: one path at a time, picked with buttons (all shown stacked without JavaScript)."""
+    btns = "".join(f'<button type="button" class="ptab-btn bg-{k}" data-path="{k}">{PATH_SHORT[k]}</button>'
+                   for k in BD.PATHS)
+    panes = "".join(f'<section class="ptab" data-path="{k}"><h3 id="moves-{k}">{p["name"]}</h3>'
+                    f'{path_moves_table(k)}<p class="hint">More on <a href="{p["page"]}.html">{p["name"]}</a>.</p></section>'
+                    for k, p in BD.PATHS.items())
+    return f'<div class="ptabs js-ptabs"><div class="ptab-row">{btns}</div>{panes}</div>' + bonus_table()
 
 
 def bonus_table():
@@ -374,7 +363,7 @@ def bonus_table():
     n, q = BD.BONUS_TIER
     rows = []
     for key, p in BD.PATHS.items():
-        ms = moves_of(key, "BX")
+        ms = [m for m in moves_of(key, "BX") if not m["later"]]
         if ms:
             rows.append(f'<tr><td data-l="Path"><a href="{p["page"]}.html">{p["name"]}</a></td>'
                         f'<td data-l="{n}"><ul class="mv inline">{"".join(move_li(m) for m in ms)}</ul></td></tr>')
@@ -386,16 +375,20 @@ def bonus_table():
 
 
 def path_moves_table(path):
+    """One path's moves, a row per tier. Moves not on the server yet are left out; a tier with none live says so."""
     rows = []
     for t, n, q in tier_groups() + [("BX",) + BD.BONUS_TIER]:
         ms = moves_of(path, t)
-        if not ms:
+        live = [m for m in ms if not m["later"]]
+        if live:
+            inner = f'<ul class="mv">{"".join(move_li(m) for m in live)}</ul>'
+        elif ms:
+            inner = '<span class="later-note">Coming in a later arc</span>'
+        else:
             continue
-        inner = f'<ul class="mv">{"".join(move_li(m) for m in ms)}</ul>'
         rows.append(f'<tr><td data-l="Tier">{n}<small>{q}</small></td><td data-l="Moves">{inner}</td></tr>')
-    paths = [path]
-    return (sub_legend(paths) + '<div class="tbl-wrap"><table class="moves path"><thead><tr><th>Tier</th><th>Moves</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>' + coming_later([path]))
+    return (sub_legend([path]) + '<div class="tbl-wrap"><table class="moves path"><thead><tr><th>Tier</th><th>Moves</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 
 def scrolls_table():

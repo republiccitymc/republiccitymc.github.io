@@ -113,3 +113,18 @@ var RC_SERVER = { address: 'republiccitymc.play.minekube.net', version: '1.21.11
     img.src = src;
   });
 })();
+
+// Bending & Tiers: show one path's moves at a time. #moves-<path> in the URL opens that path.
+(function(){
+  document.querySelectorAll('.js-ptabs').forEach(function(box){
+    var btns = box.querySelectorAll('.ptab-btn'), panes = box.querySelectorAll('.ptab');
+    function show(k){
+      btns.forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-path') === k); });
+      panes.forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-path') === k); });
+    }
+    btns.forEach(function(b){ b.addEventListener('click', function(){ show(b.getAttribute('data-path')); }); });
+    var m = /^#moves-(\w+)/.exec(location.hash);
+    show(m ? m[1] : btns[0].getAttribute('data-path'));
+    box.classList.add('ready');
+  });
+})();

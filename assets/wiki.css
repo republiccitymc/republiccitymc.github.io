@@ -263,3 +263,14 @@ td>.cb{margin-left:0}
 .wiki .ladder .rung:nth-child(2){border-top-width:7px;border-top-color:rgba(var(--accent-rgb),.7)}
 .wiki .ladder .rung:nth-child(3){border-top-width:10px;border-top-color:rgba(var(--accent-rgb),.9)}
 .wiki .ladder .rung:nth-child(4){border-top-width:13px;border-top-color:var(--accent-fill)}
+/* Bending & Tiers: moves by path, one path at a time (2026-11-30) */
+.wiki .ptab-row{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.wiki .ptab-btn{font:inherit;font-weight:800;font-size:.88rem;padding:8px 16px;border-radius:999px;border:0;cursor:pointer;color:#fff;opacity:.45}
+.wiki .ptab-btn.bg-chi,.wiki .ptab-btn.bg-wm{color:#1b1f24}
+.wiki .ptab-btn.on,.wiki .ptab-btn:hover{opacity:1}
+.wiki .ptabs.ready .ptab{display:none}.wiki .ptabs.ready .ptab.on{display:block}
+.wiki .ptabs.ready .ptab h3{display:none}
+.wiki .ptabs .ptab-row{display:none}.wiki .ptabs.ready .ptab-row{display:flex}
+.wiki .later-note{color:var(--muted);font-style:italic;font-size:.92rem}
+.wiki section.ptab{padding:0;margin:0;max-width:none}
+.wiki table.subs td:nth-child(2){white-space:nowrap}
