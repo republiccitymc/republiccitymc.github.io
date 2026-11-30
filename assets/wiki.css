@@ -300,3 +300,7 @@ td>.cb{margin-left:0}
 .wiki .fbranch>*+*::before{border-left-color:var(--sc)}.wiki .fbranch>*+*::after{border-top-color:var(--sc)}
 .wiki .fbranch .schip{margin:0}
 .wiki .fbranch .fstep.note{border-color:var(--line);font-size:.84rem}
+/* Side quests table (2026-11-30): face + name with location underneath */
+.wiki .who{display:flex;align-items:center;gap:0}
+.wiki .who small,.wiki table.sq td small{display:block;color:var(--muted);font-size:.8rem;font-weight:400}
+.wiki table.sq td b{color:var(--fg,inherit)}
