@@ -22,7 +22,7 @@ BOSSES = {
             "When he raises his foot, jump: that's Seismic Slam.",
             "At half health his crew joins in and he can't be hurt for 6 seconds. Deal with the crew first.",
             "Earth Catapult bursts the ground under you. Keep moving.",
-            "Earthbenders: his Scroll: Catapult (15%) teaches Catapult before Tier II.",
+            "Earthbenders: his Scroll: Earth Shard (15%) teaches Earth Shard, a move you can't get anywhere else.",
         ],
     },
 }

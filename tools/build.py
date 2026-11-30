@@ -74,7 +74,7 @@ LINKS = [
     ("Order &amp; Chaos", "alignment.html"), ("Order or Chaos", "alignment.html"), ("Order and Chaos", "alignment.html"),
     ("Quest Points", "economy.html#currency"), ("Yuans", "economy.html#currency"),
     ("bending tiers", "bending.html#tiers"), ("Tier II", "bending.html#tiers"), ("Discipline", "bending.html#subelements"),
-    ("Technique Scrolls", "economy.html#scrolls"), ("Scroll: Catapult", "economy.html#scrolls"), ("technique scrolls", "economy.html#scrolls"),
+    ("Technique Scrolls", "economy.html#scrolls"), ("Scroll: Earth Shard", "move-earth-shard.html"), ("technique scrolls", "economy.html#scrolls"),
     ("Registration Form", "how-to-play.html#first-hour"), ("Clerk Huan", "how-to-play.html#first-hour"),
     ("quest compass", "how-to-play.html#finding-your-way"), ("waypoints", "how-to-play.html#finding-your-way"),
     ("registration", "registration.html"), ("Registration", "registration.html"),
@@ -392,7 +392,7 @@ def path_moves_table(path):
 
 
 def scrolls_table():
-    """Technique Scrolls on Bending & Tiers: every scroll-only move, plus Catapult's early scroll."""
+    """Technique Scrolls on Bending & Tiers: every scroll-only move."""
     rows = []
     for m in BD.MOVES:
         if m["tier"] != "SC":
@@ -406,14 +406,12 @@ def scrolls_table():
         if m["sub"]:
             who += f' with {BD.SUBS[m["sub"]]["name"]}'
         short = {BD.SCROLL_SELLER: "TenTen", BD.GING_SELLER: "Ging's Antiques (after Jax)"}
-        where = (f'{short.get(sc["seller"], sc["seller"])}, {sc["price"]} Yuans' if sc.get("seller") else sc.get("from", "To be decided").capitalize())
+        where = (f'{short.get(sc["seller"], sc["seller"])}, {sc["price"]} Yuans' if sc.get("seller") else (lambda t: t[:1].upper() + t[1:])(sc.get("from", "to be decided")))
         cb = ' <span class="cb">combo</span>' if m["combo"] else ""
         if sc.get("kind"):
             cb += f' <span class="cb">{sc["kind"].lower()}</span>'
         name = html.escape(m["name"]) if m["later"] else f'<a href="{move_url(m)}">{html.escape(m["name"])}</a>'
         rows.append(f'<tr><td data-l="Scroll">{name}{cb}</td><td data-l="For">{who}</td><td data-l="Where">{where}</td></tr>')
-    rows.append('<tr><td data-l="Scroll"><a href="move-catapult.html">Catapult</a></td><td data-l="For">Earthbenders</td>'
-                '<td data-l="Where">Pitmaster Jax drop (15%); also taught at Tier II</td></tr>')
     return ('<div class="tbl-wrap" style="max-width:640px"><table><thead><tr><th>Scroll</th><th>For</th><th>Where</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>')
 
