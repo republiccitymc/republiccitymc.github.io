@@ -43,15 +43,15 @@ SUBS = {
     "metal": {"name": "Metal", "path": "earth", "first": "II",
               "lead": "Toph Beifong's own invention, and the badge of her police force. Metalbenders sense the bits of earth left in refined metal.",
               "bends": "Iron, gold and copper, ore and block.",
-              "teacher": "Pick Metal after Crew Boss Akatsuchi's jobs and he sends you to Young Lin Beifong, who teaches it herself."},
+              "teacher": "Pick Metal after Crew Boss Akatsuchi's jobs (or as your second at Tier III) and he sends you to Young Lin Beifong, who teaches it herself. If Metal is your third, at Tier &#9733;, Chief Toph Beifong teaches you (coming in a later arc)."},
     "sand": {"name": "Sand", "path": "earth", "first": "II",
              "lead": "Sandbenders shift loose sand and sandstone, the way the Sandbenders of the Si Wong Desert ride the dunes.",
              "bends": "Sand, red sand, sandstone and red sandstone.",
-             "teacher": "Pick Sand after Crew Boss Akatsuchi's jobs and he sends you to Trader Pakura, a Si Wong caravan trader at the stalls by the Sparring Grounds."},
+             "teacher": "Pick Sand after Crew Boss Akatsuchi's jobs (or as your second at Tier III) and he sends you to Trader Pakura, a Si Wong caravan trader at the stalls by the Sparring Grounds. If Sand is your third, at Tier &#9733;, a Si Wong sand master teaches you (coming in a later arc)."},
     "lava": {"name": "Lava", "path": "earth", "first": "III",
              "lead": "Rare and feared. Lavabenders melt earth into magma and turn it back to stone.",
              "bends": "Lava, and earth melted into magma.",
-             "teacher": "Penga points you to a lavabender once you reach Tier III."},
+             "teacher": "Lavabender Ganbold, Ghazan's uncle, teaches Lava from Tier III (Magma Shot, Lava Manipulation) and Lava Flow at Tier &#9733;. Coming in a later arc."},
     "ice": {"name": "Ice", "path": "water", "first": "II",
             "lead": "Freezing water into blades, spikes and platforms: the Northern Water Tribe's oldest art.",
             "bends": "Ice and packed ice.",
@@ -76,7 +76,7 @@ SUBS = {
 
 # How many subelements you have at each tier, per element (shown on Bending & Tiers and the sub pages).
 SUB_RULES = {
-    "earth": "One subelement at Tier II: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at Tier III, where Lava opens too. All three at Tier &#9733;.",
+    "earth": "One subelement at Tier II: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at Tier III: the one you skipped, or Lava from Lavabender Ganbold. Your third at Tier &#9733;, from a master: Toph Beifong (Metal), a Si Wong sand master (Sand) or Ganbold (Lava).",
     "water": "One subelement at Tier II: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at Tier III. All three at Tier &#9733;.",
     "fire": "Pick Lightning or Combustion at Tier III, and learn the other at Tier &#9733;. At Tier &#9733; your fire also burns blue.",
 }
