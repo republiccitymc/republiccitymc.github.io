@@ -529,7 +529,9 @@ def flow(path):
                 f'<span>Teaches {", ".join(link(n) for n in ms)}</span></div></div>')
     dark = path in ("chi", "wm")
     out = [f'<div class="flow" style="--pc:var(--{path});--pt:{"#1b1f24" if dark else "#fff"}">']
-    for band in FLOWS[path]:
+    starters = [m for m in BD.MOVES if m["path"] == path and m["tier"] == "I" and not m["later"]]
+    tier1 = {"tier": "I", "note": "You start with " + ", ".join(link(m["name"]) for m in starters) + ". No trainer needed."}
+    for band in [tier1] + FLOWS[path]:
         name, qp = BD.TIERS[band["tier"]]
         soon = band.get("soon")
         out.append(f'<div class="fband{" soon" if soon else ""}"><div class="ftier">{name} &middot; {qp}'
