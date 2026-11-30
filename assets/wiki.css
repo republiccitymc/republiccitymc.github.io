@@ -307,3 +307,27 @@ td>.cb{margin-left:0}
 /* Hidden glossary tips inside tables made the table scroll sideways (2026-11-30): only draw them while shown, and open them leftwards in the last column */
 .wiki .tbl-wrap .gl:not(:hover):not(:focus):not(:focus-within)::after{content:none}
 .wiki .tbl-wrap td:last-child .gl::after{left:auto;right:0}
+/* Order & Chaos page (2026-11-30): choice forks, fight cards, meters */
+.wiki .forks{display:flex;flex-direction:column;gap:8px;margin:12px 0 18px}
+.wiki .fgroup{font-size:.72rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:8px 0 0}
+.wiki .fork{display:grid;grid-template-columns:170px 1fr 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.wiki .fork>div{padding:10px 14px;font-size:.9rem;line-height:1.4}
+.wiki .fq{color:var(--muted);font-size:.78rem!important}.wiki .fq b{display:block;color:var(--text);font-size:.95rem}
+.wiki .fo{background:rgba(var(--blue-rgb),.10);border-left:3px solid var(--blue)}
+.wiki .fc{background:rgba(var(--red-rgb),.10);border-left:3px solid var(--red)}
+.wiki .pts{display:block;font-weight:800;font-size:.8rem;letter-spacing:.5px}
+.wiki .fo .pts{color:var(--blue)}.wiki .fc .pts{color:var(--red)}
+.wiki .fight3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.wiki .fight3>div{border-radius:12px;padding:12px 14px;font-size:.88rem;line-height:1.45;color:var(--muted);border:1px solid var(--line);border-top:4px solid}
+.wiki .fight3 .o{border-top-color:var(--blue);background:rgba(var(--blue-rgb),.07)}.wiki .fight3 .c{border-top-color:var(--red);background:rgba(var(--red-rgb),.07)}
+.wiki .fight3 .o .pts{color:var(--blue)}.wiki .fight3 .c .pts{color:var(--red)}
+.wiki .fight3 b{display:block;color:var(--text);font-size:1rem;margin:2px 0 4px}
+.wiki .meters{display:flex;flex-direction:column;gap:22px;margin:14px 0 30px}
+.wiki .meter{display:grid;grid-template-columns:70px 1fr;align-items:center;gap:12px}
+.wiki .meter .ml{font-weight:800}.wiki .meter.o .ml{color:var(--blue)}.wiki .meter.c .ml{color:var(--red)}
+.wiki .meter .bar{position:relative;height:12px;border-radius:99px;background:rgba(var(--fg-rgb,0,0,0),.08)}
+.wiki .meter.o .bar{background:linear-gradient(90deg,rgba(var(--blue-rgb),.15),rgba(var(--blue-rgb),.55))}
+.wiki .meter.c .bar{background:linear-gradient(90deg,rgba(var(--red-rgb),.15),rgba(var(--red-rgb),.55))}
+.wiki .meter .bar i{position:absolute;top:-4px;width:3px;height:20px;background:var(--text);border-radius:2px}
+.wiki .meter .bar em{position:absolute;top:18px;transform:translateX(-50%);font-style:normal;font-size:.78rem;font-weight:700;white-space:nowrap;color:var(--text)}
+@media(max-width:700px){.wiki .fork{grid-template-columns:1fr}.wiki .fight3{grid-template-columns:1fr}}
