@@ -461,6 +461,9 @@ NPCS = {
     'United Forces Sergeant Ebisu': ('assets/npc/sergeant_ebisu.png', 'plain'),
     'Lavabender Ganbold': ('', 'earth'),
     'Toph Beifong': ('', 'earth'),
+    'Master Kanok': ('', 'water'),
+    'Katara': ('', 'water'),
+    'Huu': ('', 'water'),
     'Sand Master': ('', 'earth'),
     'Animal Keeper Hana': ('assets/npc/animal_keeper_hana.png', 'plain'),
 }
@@ -491,8 +494,14 @@ FLOWS = {
          "pick": ("Then pick one subelement", [("healing", [("Young Kya", "Great-Gran's Necklace", ["Healing Waters"])]),
                                                ("ice", [("Iceman Haku", "Ice Racket", ["Phase Change", "Ice Spike"])]),
                                                ("plant", [("Plantbender Moku", "The Seed Thief", ["Razor Leaf"])])])},
-        {"tier": "III", "soon": True, "note": "A second subelement, from the same teachers above."},
-        {"tier": "S", "soon": True, "note": "Your third subelement: now you have all three."},
+        {"tier": "III", "soon": True,
+         "note": "Pick a second subelement: one you skipped. You always start it with its first teacher above.",
+         "pick": ("Ice also goes further", [("ice", [("Master Kanok", "Master Kanok", ["Ice Blast", "Ice Bullet"], "Northern Water Tribe master (if you have Ice)")])])},
+        {"tier": "S", "soon": True,
+         "note": "Your third subelement opens. Start it with its first teacher above: Kya, Haku or Moku.",
+         "pick": ("Masters teach each subelement's top move", [("healing", [("Katara", "Master Katara", ["a Tier &#9733; healing move (to come)"], "The greatest healer alive")]),
+                                                               ("ice", [("Master Kanok", "Master Kanok", ["Frost Breath"], "Northern Water Tribe master")]),
+                                                               ("plant", [("Huu", "Huu", ["Drain"], "Foggy Swamp Tribe elder")])])},
     ],
     "fire": [
         {"tier": "II", "steps": [("Business Man Homura", "Corporate Synergy &amp; Property Values", ["Fire Burst", "Fire Punch"]),
@@ -519,7 +528,7 @@ FLOWS = {
 def flow(path):
     def link(n):
         m = next((m for m in BD.MOVES if m["name"] == n), None)
-        return f'<a href="{move_url(m)}">{n}</a>' if m else n
+        return f'<a href="{move_url(m)}">{n}</a>' if m and not m["later"] else n
 
     def item(x):
         if isinstance(x, str):

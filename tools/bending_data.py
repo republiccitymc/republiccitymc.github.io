@@ -55,15 +55,15 @@ SUBS = {
     "ice": {"name": "Ice", "path": "water", "first": "II",
             "lead": "Freezing water into blades, spikes and platforms: the Northern Water Tribe's oldest art.",
             "bends": "Ice and packed ice.",
-            "teacher": "Pick Ice after Young Kya's first lesson and she sends you to Iceman Haku at Maru's Butchery. Master Kanok teaches more at Tier III."},
+            "teacher": "Pick Ice after Young Kya's first lesson and she sends you to Iceman Haku at Maru's Butchery. Open it later and you still start with Haku. Master Kanok teaches Ice's Tier III and Tier &#9733; moves (coming in a later arc)."},
     "healing": {"name": "Healing", "path": "water", "first": "II",
                 "lead": "Water's gentlest use. Katara is the greatest healer alive, and her daughter is learning fast.",
                 "bends": "Water you already carry, to close wounds.",
-                "teacher": "Pick Healing after Young Kya's first lesson and she teaches it herself."},
+                "teacher": "Pick Healing after Young Kya's first lesson and she teaches it herself. Open it later and you still start with Kya. Katara teaches its Tier &#9733; move (coming in a later arc)."},
     "plant": {"name": "Plant", "path": "water", "first": "II",
               "lead": "Drawing the water out of living things, the way the Foggy Swamp Tribe does.",
               "bends": "Plants as a water source: leaves, grass, flowers, vines, moss, cactus, sugar cane, melons and pumpkins.",
-              "teacher": "Pick Plant after Young Kya's first lesson and she sends you to Plantbender Moku, a Foggy Swamp Tribe plantbender by the Public Library."},
+              "teacher": "Pick Plant after Young Kya's first lesson and she sends you to Plantbender Moku, a Foggy Swamp Tribe plantbender by the Public Library. Open it later and you still start with Moku. Huu, the Foggy Swamp Tribe's elder, teaches its Tier &#9733; move (coming in a later arc)."},
     "lightning": {"name": "Lightning", "path": "fire", "first": "III",
                   "lead": "Cold-blooded fire. In Republic City, lightning-benders are starting to find work in the power plants.",
                   "bends": "Lightning, made from your own chi.",
@@ -77,7 +77,7 @@ SUBS = {
 # How many subelements you have at each tier, per element (shown on Bending & Tiers and the sub pages).
 SUB_RULES = {
     "earth": "One subelement at Tier II: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at Tier III: the one you skipped, or Lava from Lavabender Ganbold. Your third at Tier &#9733;. You always start a subelement with its first teacher (Lin, Pakura or Ganbold); masters teach each one's Tier &#9733; move.",
-    "water": "One subelement at Tier II: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at Tier III. All three at Tier &#9733;.",
+    "water": "One subelement at Tier II: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at Tier III, and the third at Tier &#9733;. You always start a subelement with its first teacher (Kya, Haku or Moku); masters teach each one's Tier &#9733; move.",
     "fire": "Pick Lightning or Combustion at Tier III, and learn the other at Tier &#9733;. At Tier &#9733; your fire also burns blue.",
 }
 SUB_FIRST_TIER = {"earth": "II", "water": "II", "fire": "III"}  # earliest subelement per element; each sub's own "first" wins
