@@ -351,3 +351,19 @@ td>.cb{margin-left:0}
 .wiki .city-gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .2s}
 .wiki .city-gallery a:hover img{transform:scale(1.04)}
 .wiki .city-gallery span{position:absolute;left:0;right:0;bottom:0;padding:16px 10px 6px;font-size:.82rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+/* Roleplay Ranks spectrum chart (2026-12-02) */
+.wiki .spectrum{margin:14px 0 18px}
+.wiki .sbar{display:flex;justify-content:space-between;padding:8px 14px;border-radius:10px 10px 0 0;background:linear-gradient(90deg,var(--blue),#8a8f96 50%,var(--red));color:#fff;font-weight:800;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.wiki .scols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;padding:12px;border:1px solid var(--line);border-top:none;border-radius:0 0 12px 12px;background:var(--bg2)}
+.wiki .scol{display:flex;flex-direction:column;gap:10px}
+.wiki .node{background:var(--card);border:1px solid var(--line);border-left:4px solid #8a8f96;border-radius:10px;padding:10px 12px;font-size:.86rem;line-height:1.4}
+.wiki .scol.o .node{border-left-color:var(--blue)}.wiki .scol.c .node{border-left-color:var(--red)}
+.wiki .node>b{display:block;font-size:.98rem;color:var(--text)}
+.wiki .nr{font-weight:700;color:var(--text);margin:2px 0}.wiki .nr .nn{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+.wiki .nw{color:var(--muted);font-size:.8rem;font-style:italic}
+.wiki .node .grec{margin-top:8px;padding-top:8px}
+.wiki .node.later{background:transparent;border-style:dashed;border-left-style:dashed;opacity:.65}
+.wiki .nl{font-size:.75rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.wiki .gangbox{border:1px dashed rgba(var(--red-rgb),.5);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:8px}
+.wiki .gbt{font-size:.72rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--red);padding:2px 4px}
+@media(max-width:760px){.wiki .scols{grid-template-columns:1fr}.wiki .sbar span:nth-child(2){display:none}}
