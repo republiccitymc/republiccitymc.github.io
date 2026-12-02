@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=493102ea">
-<link rel="stylesheet" href="assets/wiki.css?v=1b48bd8a">
+<link rel="stylesheet" href="assets/wiki.css?v=cfa71ea8">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">  <symbol id="el-earth" viewBox="0 0 24 24"><path d="M2 21 8.5 8l4 7 3-5L22 21Z"/><path d="M8.5 8 10 11H7Z" fill="#fff" opacity=".35"/></symbol>  <symbol id="el-water" viewBox="0 0 24 24"><path d="M12 2.5S5 10.2 5 15a7 7 0 0 0 14 0c0-4.8-7-12.5-7-12.5Zm-3 13a3 3 0 0 0 3 3v2a5 5 0 0 1-5-5Z"/></symbol>  <symbol id="el-fire" viewBox="0 0 24 24"><path d="M12.5 2c.6 4 6.5 6.4 6.5 12.2A7 7 0 0 1 5 14.5c0-3.2 1.8-5.4 3.4-7 0 2.4 1 3.6 2.4 3.9C10.4 8 11 4.6 12.5 2Zm-.4 11.2c-1.6 1.6-2.6 2.7-2.6 4.3a2.6 2.6 0 0 0 5.2 0c0-1.7-1.3-2.8-2.6-4.3Z"/></symbol>  <symbol id="el-chi" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.6"/><circle cx="6" cy="16" r="2.6"/><circle cx="18" cy="16" r="2.6"/><path d="M12 7.6v4.6M7.9 14.2l2.6-1.6M16.1 14.2l-2.6-1.6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="12" cy="13" r="1.8"/></symbol>  <symbol id="el-wm" viewBox="0 0 24 24"><path d="M20.5 2.5 21.5 3.5 9.8 15.2l-1-1Z"/><path d="M6.2 13.2l4.6 4.6-1.4 1.4-1.6-1.6-3.1 3.1a1 1 0 0 1-1.4-1.4l3.1-3.1-1.6-1.6Z"/><path d="M3.5 2.5 2.5 3.5l11.7 11.7 1-1Z"/><path d="M17.8 13.2l-4.6 4.6 1.4 1.4 1.6-1.6 3.1 3.1a1 1 0 0 0 1.4-1.4l-3.1-3.1 1.6-1.6Z"/></symbol></svg>
@@ -61,28 +61,39 @@
 <main class="article">
 <div class="crumb">City Life</div><h1>Money, Shops &amp; Crafting</h1>
 <p class="lead">Republic City runs on <b><span class="gl" tabindex="0" data-tip="The city&#x27;s money. Earned from quests and mobs, spent in shops.">Yuans</span></b>. Your <b><span class="gl" tabindex="0" data-tip="Earned from quests. They raise your bending tier and are never spent.">Quest Points</span></b> are your service record and can't be bought. Nothing for sale makes you stronger.</p>
-<dl class="glance"><div class="gt">At a glance</div><dt>Money</dt><dd>Yuans. Check with <code>/bal</code>.</dd><dt>Earn it</dt><dd>Quests, side quests, hidden loot boxes and dropped wallets.</dd><dt>Crafting</dt><dd>Learn recipes from Old Man Shen and from blueprints.</dd><dt>Can't buy</dt><dd>Quest Points, or anything that makes you stronger.</dd></dl>
-<nav class="toc"><div class="th">Contents</div><ol><li><a href="#currency">Yuans and Quest Points</a></li><li><a href="#shops">Shops</a></li><li><a href="#crafting">Crafting</a></li><li><a href="#papers">Forged Papers</a></li><li><a href="#loot-boxes">Hidden Loot Boxes</a></li></ol></nav>
-
-<h2 id="currency">Yuans and Quest Points</h2>
-<div class="tbl-wrap"><table><thead><tr><th></th><th>Yuans</th><th>Quest Points</th></tr></thead><tbody>
-<tr><td data-l="">What it is</td><td data-l="Yuans">Everyday money. Check it with <code>/bal</code>.</td><td data-l="QP">Your service record. Unlocks <a href="bending.html#tiers">bending tiers</a> and <a href="roleplay-ranks.html">roleplay ranks</a>.</td></tr>
-<tr><td data-l="">How to earn</td><td data-l="Yuans">Quests (580 across Arc 1), side quests, hidden loot boxes, and wallets dropped by Triad members and police recruits (0&ndash;10 Yuans; more from a fleeing grunt you catch).</td><td data-l="QP">Quests, side quests and the occasional hidden loot box.</td></tr>
-<tr><td data-l="">Spend or trade?</td><td data-l="Yuans">Spend at shops, on housing and on name changes.</td><td data-l="QP">Never spent, traded or sold.</td></tr>
-</tbody></table></div>
+<div class="duo">
+<div class="dc y"><div class="dh">Yuans</div><div class="ds">Everyday money &middot; check it with <code>/bal</code></div><ul><li><b>Earn:</b> quests (580 across Arc 1), side quests, loot boxes, and wallets from beaten Triad members and police recruits (0&ndash;10; more from a runner you catch).</li><li><b>Spend:</b> shops, housing, pets and forged papers.</li></ul></div>
+<div class="dc q"><div class="dh">Quest Points</div><div class="ds">Your service record &middot; never bought, spent or traded</div><ul><li><b>Earn:</b> quests, side quests, some achievements and the occasional loot box.</li><li><b>Unlocks:</b> <a href="bending.html#tiers">bending tiers</a> (<span class="gl" tabindex="0" data-tip="Your bending rank: I to start, II at 50 QP plus Quest 6, III at 250, star at 500.">Tier II</span> at 50).</li></ul></div>
+</div>
 
 <h2 id="shops">Shops</h2>
-<div class="tbl-wrap"><table><thead><tr><th>Vendor</th><th>Where</th><th>Sells</th></tr></thead><tbody>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-wm" data-src="assets/npc/weapons_vendor_tenten.png" title="Weapons Vendor TenTen" aria-hidden="true">T</i>Weapons Vendor TenTen</span></td><td data-l="Where">Sparring Grounds</td><td data-l="Sells">Weapons, blade blueprints for <a href="weapons-master.html">Weapons Masters</a>, and <a href="economy.html#scrolls">technique scrolls</a></td></tr>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-earth" data-src="assets/npc/trader_pakura.png" title="Trader Pakura" aria-hidden="true">P</i>Pakura</span></td><td data-l="Where">Caravan at the stalls by the Sparring Grounds</td><td data-l="Sells">Desert goods from the Si Wong: Cactus Juice (8, Speed for a minute), Misty Palms Dates (4), Desert Flatbread (3), a Sandbender's Wrap (45, cosmetic), Desert Glass and Buzzard Wasp Stingers (curios)</td></tr>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-plain" data-src="assets/npc/noodle_man_raku.png" title="Noodle Man Raku" aria-hidden="true">R</i>Noodle Man Raku</span></td><td data-l="Where">Ramen truck, Civic Plaza</td><td data-l="Sells">Ramen, skewers, cookies</td></tr>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-plain" data-src="assets/npc/old_man_shen.png" title="Old Man Shen" aria-hidden="true">S</i>Old Man Shen</span></td><td data-l="Where">Market by the Sparring Grounds</td><td data-l="Sells">Scrap and materials. Ask him about <a href="#crafting">crafting</a>.</td></tr>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-plain" data-src="https://textures.minecraft.net/texture/a98468949d36aa62d0577ebdb3ee5ed846ee986636b03d2e28a523f431972461" title="Shopkeeper Jian" aria-hidden="true">J</i>Jian's Tea House</span></td><td data-l="Where">Jian's Tea Shop</td><td data-l="Sells">Teas with effects (below). Opens again after Quest 3.</td></tr>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-plain" data-src="assets/npc/landlady_fe.png" title="Landlady Fe" aria-hidden="true">F</i>Landlady Fe</span></td><td data-l="Where">Unity Flats</td><td data-l="Sells">Furniture for your <a href="housing.html">apartment</a></td></tr>
-<tr><td data-l="Vendor"><span class="who"><i class="face el-plain" data-src="assets/npc/shady_zhen.png" title="Shady Zhen" aria-hidden="true">Z</i>Shady Zhen</span></td><td data-l="Where">Shady Zhen's Alley (a <span class="gl" tabindex="0" data-tip="Landmarks you&#x27;ve walked past. /wp takes you back to any of them.">waypoint</span>)</td><td data-l="Sells">He <b>buys</b> Triad chits (2), Spider-Rat pelts (1) and <a href="boss-spider-rat-queen.html">Spider-Rat Queen</a> chitin (15), no questions asked. He also sells <a href="#papers">forged papers</a>.</td></tr>
-</tbody></table></div>
-<p>Full price lists: <a href="field-guide.html#items">Field Guide</a>.</p>
-<p id="scrolls"><b>Technique scrolls.</b> Right-click one to learn its move for good, at any tier. Anyone can buy any scroll, but only its own path can learn it. TenTen sells one starter scroll per path; Ging's Antiques sells rarer ones once <a href="boss-pitmaster-jax.html">Pitmaster Jax</a> is beaten. Weapons Masters learn from <b>manuals</b> instead, which work the same way: War Cry at TenTen (100 Yuans) and Sidestep at Ging's (175 Yuans).</p>
+<div class="fgroup">Food and drink</div>
+<div class="shops">
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/noodle_man_raku.png" title="Noodle Man Raku" aria-hidden="true">R</i><span>Noodle Man Raku<small>ramen truck, Civic Plaza</small></span></div><p>Ramen, skewers, cookies.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="https://textures.minecraft.net/texture/a98468949d36aa62d0577ebdb3ee5ed846ee986636b03d2e28a523f431972461" title="Shopkeeper Jian" aria-hidden="true">J</i><span>Jian's Tea House<small>Jian's Tea Shop</small></span></div><p>Teas with effects (<a href="#teas">below</a>). Opens again after Quest 3.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/butcher_maru.png" title="Butcher Maru" aria-hidden="true">M</i><span>Butcher Maru<small>near the Sparring Grounds</small></span></div><p>Meat: Komodo-Chicken Leg, Roast Duck Slices, Elephant-Koi Fillet, Meat Buns.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/vegetable_seller_bo.png" title="Vegetable Seller Bo" aria-hidden="true">B</i><span>Vegetable Seller Bo<small>produce stall on the avenue</small></span></div><p>Moon Peaches, carrots, roasted taro, melon, rice balls.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/cabbage_corp_iwashi.png" title="Cabbage Corp Iwashi" aria-hidden="true">I</i><span>Cabbage Corp Iwashi<small>by Bo's stall</small></span></div><p>Cabbages: 5 Yuans, or 8 for 40.</p></div>
+<div class="shop"><div class="grec"><i class="face el-earth" data-src="assets/npc/trader_pakura.png" title="Trader Pakura" aria-hidden="true">P</i><span>Trader Pakura<small>caravan by the Sparring Grounds</small></span></div><p>Desert goods: Cactus Juice (Speed), dates, flatbread, a Sandbender's Wrap and curios.</p></div>
+</div>
+<div class="fgroup">Gear, scrolls and crafting</div>
+<div class="shops">
+<div class="shop"><div class="grec"><i class="face el-wm" data-src="assets/npc/weapons_vendor_tenten.png" title="Weapons Vendor TenTen" aria-hidden="true">T</i><span>Weapons Vendor TenTen<small>Sparring Grounds</small></span></div><p>Weapons, arrows, Weapons Master blueprints, starter <a href="#scrolls">technique scrolls</a> and the War Cry manual.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/shopkeeper_ging.png" title="Shopkeeper Ging" aria-hidden="true">G</i><span>Shopkeeper Ging<small>Ging's Antiques</small></span></div><p>Rarer technique scrolls and the Sidestep manual, once <a href="boss-pitmaster-jax.html">Pitmaster Jax</a> is beaten.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/old_man_shen.png" title="Old Man Shen" aria-hidden="true">S</i><span>Old Man Shen<small>market by the Sparring Grounds</small></span></div><p>Every crafting material. He also <b>buys them back</b> at 40% (Sell to Shen). Ask him about <a href="#crafting">crafting</a>.</p></div>
+</div>
+<div class="fgroup">Home and pets</div>
+<div class="shops">
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/landlady_fe.png" title="Landlady Fe" aria-hidden="true">F</i><span>Landlady Fe<small>Unity Flats</small></span></div><p>Furniture for your <a href="housing.html">apartment</a>.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/animal_keeper_hana.png" title="Animal Keeper Hana" aria-hidden="true">H</i><span>Animal Keeper Hana<small>pet store by Maru's</small></span></div><p>Coats and training for your <a href="pets.html">companion</a>.</p></div>
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/clerk_huan.png" title="Clerk Huan" aria-hidden="true">H</i><span><a href="how-to-play.html#first-hour">Clerk Huan</a><small>City Hall lobby</small></span></div><p>Free Civic Pamphlets and the Welcome to Republic City book.</p></div>
+</div>
+<div class="fgroup">Back alley</div>
+<div class="shops">
+<div class="shop"><div class="grec"><i class="face el-plain" data-src="assets/npc/shady_zhen.png" title="Shady Zhen" aria-hidden="true">Z</i><span>Shady Zhen<small>Shady Zhen's Alley</small></span></div><p><b>Buys</b> mob drops, no questions asked: Triad chits, Spider-Rat pelts, <a href="boss-spider-rat-queen.html">Spider-Rat Queen</a> chitin. Also sells <a href="#papers">forged papers</a>.</p></div>
+</div>
+<p>Full price lists are in the <a href="field-guide.html#items">Field Guide</a>. Shop dialog options that open a shop start with <b style="color:#a8761a">[SHOP]</b>.</p>
+<p id="scrolls"><b>Technique scrolls.</b> Right-click one to learn its move for good, at any tier. Anyone can buy any scroll, but only its own path can learn it. <a href="weapons-master.html">Weapons Masters</a> learn from <b>manuals</b> instead, which work the same way: War Cry at TenTen (100 Yuans) and Sidestep at Ging's (175 Yuans).</p>
 
 <h3 id="teas">Jian's Teas</h3>
 <div class="tbl-wrap"><table><thead><tr><th>Tea</th><th>Yuans</th><th>Effect</th></tr></thead><tbody>
@@ -98,7 +109,7 @@
 <p>Public crafting tables stand all over the Civic District, but you have to learn a recipe before you can craft it. Vanilla Minecraft recipes work as normal. Ingredients and effects for every item are in the <a href="field-guide.html#items">Field Guide</a>.</p>
 <h3 id="basics">Learning the Basics</h3>
 <p>Ask <b>Old Man Shen</b> (market by the Sparring Grounds) about crafting. That starts the <a href="side-quests.html">Scrap Lessons</a> side quest: he gives you 12 bamboo and teaches the basic recipes.</p>
-<ul><li>Bamboo Bundle</li><li>Scrap Steel Ingot</li><li>Training Staff</li><li>Arrows, Bow and Shield</li><li>Concealed Dagger</li><li>Smoke Bomb</li></ul>
+<div class="rarity basics"><span>Bamboo Bundle</span><span>Scrap Steel Ingot</span><span>Training Staff</span><span>Arrows, Bow and Shield</span><span>Concealed Dagger</span><span>Smoke Bomb</span></div>
 <h3 id="blueprints">Blueprints</h3>
 <p>Better gear comes from blueprints. Right-click one to learn its recipe for good; the blueprint is used up, and its description shows the recipe.</p>
 <div class="tbl-wrap"><table><thead><tr><th>Blueprint</th><th>Where</th></tr></thead><tbody>
@@ -108,20 +119,17 @@
 </tbody></table></div>
 
 <h2 id="papers">Forged Papers</h2>
-<p>Regret your path? <b>Shady Zhen</b> can make a new you. Once a week, in his alley:</p>
-<div class="tbl-wrap"><table><thead><tr><th>Option</th><th>Cost</th><th>What changes</th></tr></thead><tbody>
-<tr><td data-l="Option">New Bending</td><td data-l="Cost">150 Yuans</td><td data-l="Changes">Pick new bending. Your bending starts again at <span class="gl" tabindex="0" data-tip="Your bending rank: I to start, II at 50 QP plus Quest 6, III at 250, star at 500.">Tier I</span>. Everything else stays.</td></tr>
-<tr><td data-l="Option">New Identity</td><td data-l="Cost">250 Yuans</td><td data-l="Changes">A new name, origin and bending. Your story, Quest Points, Yuans and apartment stay.</td></tr>
-<tr><td data-l="Option">A Whole New Life</td><td data-l="Cost">Free</td><td data-l="Changes">Everything is wiped and you rejoin as a brand-new citizen.</td></tr>
-</tbody></table></div>
+<p>Regret your path? <b>Shady Zhen</b> can make a new you, once a week, in his alley:</p>
+<div class="opts3">
+<div><span class="pts">150 Yuans</span><b>New Bending</b>Pick a new bending. It starts again at Tier I; everything else stays.</div>
+<div><span class="pts">250 Yuans</span><b>New Identity</b>A new name, origin and bending. Your story, Quest Points, Yuans and apartment stay.</div>
+<div><span class="pts">Free</span><b>A Whole New Life</b>Everything is wiped and you rejoin as a brand-new citizen.</div>
+</div>
 
 <h2 id="loot-boxes">Hidden Loot Boxes</h2>
-<p>Barrels and chests around the city restock every day at midnight Eastern. A stocked loot box glows: <b>green sparkles</b> are common, <b>blue dust</b> rare, <b>purple magic</b> epic.</p>
-<ul>
-  <li>The first person to open one claims it for the day. Take what you want; click the gold <b>Yuan</b> nuggets and <b>Quest Point</b> stars to cash them in.</li>
-  <li>You can claim <b>3 a day</b>.</li>
-  <li>Inside: Yuans, food, materials, now and then a weapon, Quest Points, or (epic only) a Spider Fang Dagger blueprint or a technique scroll.</li>
-</ul>
+<p>Barrels and chests around the city restock every day at midnight Eastern. A stocked one glows:</p>
+<div class="rarity"><span class="r1">Green sparkles &middot; common</span><span class="r2">Blue dust &middot; rare</span><span class="r3">Purple magic &middot; epic</span></div>
+<ul><li>The first person to open one claims it for the day. You can claim <b>3 a day</b>.</li><li>Click the gold <b>Yuan</b> nuggets and <b>Quest Point</b> stars to cash them in.</li><li>Inside: Yuans, food, crafting materials, furniture, gear and arrows, now and then Quest Points, and Weapons Master blueprints for Weapons Masters. Rarely, a technique scroll or manual for your own path; epic boxes can hold a Spider Fang Dagger blueprint.</li></ul>
 
 <div class="seealso"><span>See also</span> <a href="housing.html">Housing</a> &middot; <a href="field-guide.html">Mobs, Bosses &amp; Items</a> &middot; <a href="weapons-master.html">Weapons Master</a></div>
 </main>
@@ -129,7 +137,7 @@
 <footer class="foot">Republic City MC &middot; 130 AG &middot; Java Edition <span class="js-ver">1.21.11</span> &middot;
 <a href="https://discord.gg/sDV3UeRgCH" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://docs.google.com/forms/d/e/1FAIpQLScwG0y4fhHJuOsHGs1cWmVXj707PEQFZhoxQ46axCv9K23ASQ/viewform" target="_blank" rel="noopener">Join the team</a></footer>
 </div>
-<script src="assets/search-index.js?v=cbac6764"></script>
+<script src="assets/search-index.js?v=2d0f3de3"></script>
 <script src="assets/site.js?v=2e63bd60"></script>
 </body>
 </html>
