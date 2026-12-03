@@ -369,10 +369,10 @@ td>.cb{margin-left:0}
 @media(max-width:760px){.wiki .scols{grid-template-columns:1fr}.wiki .sbar span:nth-child(2){display:none}}
 /* Money & Crafting (2026-12-02): currency duo, shop cards, option cards, rarity chips */
 .wiki .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 22px}
-.wiki .dc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent-fill);border-radius:12px;padding:12px 16px;font-size:.9rem}
-.wiki .dc.q{border-top-color:var(--blue)}
+.wiki .ccard{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent-fill);border-radius:12px;padding:12px 16px;font-size:.9rem}
+.wiki .ccard.q{border-top-color:var(--blue)}
 .wiki .dh{font-weight:800;font-size:1.15rem;color:var(--text)}.wiki .ds{color:var(--muted);font-size:.82rem;margin-bottom:6px}
-.wiki .dc ul{margin:0;padding-left:18px}.wiki .dc li{margin:4px 0;color:var(--muted)}.wiki .dc li b{color:var(--text)}
+.wiki .ccard ul{margin:0;padding-left:18px}.wiki .ccard li{margin:4px 0;color:var(--muted)}.wiki .ccard li b{color:var(--text)}
 .wiki .shops{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 14px}
 .wiki .shop{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.86rem}
 .wiki .shop .grec{margin:0;padding:0;border:none;font-weight:700}.wiki .shop .grec small{font-weight:400}
@@ -385,3 +385,4 @@ td>.cb{margin-left:0}
 .wiki .rarity .r1{background:rgba(44,122,82,.14);color:#2c7a52}.wiki .rarity .r2{background:rgba(40,98,166,.14);color:#2862a6}.wiki .rarity .r3{background:rgba(124,58,160,.14);color:#7c3aa0}
 @media(max-width:900px){.wiki .shops,.wiki .opts3{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wiki .shops,.wiki .opts3,.wiki .duo{grid-template-columns:1fr}}
 .wiki .rarity.basics span{background:var(--card);border:1px solid var(--line);color:var(--text);font-weight:600}
+.wiki .opts3.two{grid-template-columns:1fr 1fr}
