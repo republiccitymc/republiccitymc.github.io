@@ -386,3 +386,15 @@ td>.cb{margin-left:0}
 @media(max-width:900px){.wiki .shops,.wiki .opts3{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wiki .shops,.wiki .opts3,.wiki .duo{grid-template-columns:1fr}}
 .wiki .rarity.basics span{background:var(--card);border:1px solid var(--line);color:var(--text);font-weight:600}
 .wiki .opts3.two{grid-template-columns:1fr 1fr}
+/* Pets (2026-12-03): look cards with pictures, training level strip */
+.wiki .looks{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:12px 0 8px}
+.wiki .look{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 8px 12px;text-align:center;font-size:.85rem;display:flex;flex-direction:column;align-items:center;gap:3px}
+.wiki .look img{width:100%;max-width:150px;aspect-ratio:1;border-radius:8px;image-rendering:auto;background:#ece5d6}
+.wiki .look b{color:var(--text);line-height:1.25;margin-top:4px}.wiki .lp{color:#a8761a;font-weight:700}
+.wiki .ride{font-size:.68rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:rgba(var(--fg-rgb),.07);color:var(--muted)}
+.wiki .ride.yes{background:rgba(44,122,82,.14);color:#2c7a52}
+.wiki .petlv{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:12px 0 6px}
+.wiki .petlv div{background:rgba(var(--accent-rgb),.12);border-radius:8px;padding:8px 6px;text-align:center;font-size:.78rem;color:var(--muted)}
+.wiki .petlv div:nth-child(n+2){background:rgba(var(--accent-rgb),.25)}.wiki .petlv div:last-child{background:var(--accent-fill);color:var(--on-accent)}
+.wiki .petlv b{display:block;font-size:1.2rem;color:var(--text)}
+@media(max-width:900px){.wiki .looks{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){.wiki .looks{grid-template-columns:1fr 1fr}.wiki .petlv{grid-template-columns:repeat(3,1fr)}}

@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=493102ea">
-<link rel="stylesheet" href="assets/wiki.css?v=6dbb6ae8">
+<link rel="stylesheet" href="assets/wiki.css?v=c08ddbab">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">  <symbol id="el-earth" viewBox="0 0 24 24"><path d="M2 21 8.5 8l4 7 3-5L22 21Z"/><path d="M8.5 8 10 11H7Z" fill="#fff" opacity=".35"/></symbol>  <symbol id="el-water" viewBox="0 0 24 24"><path d="M12 2.5S5 10.2 5 15a7 7 0 0 0 14 0c0-4.8-7-12.5-7-12.5Zm-3 13a3 3 0 0 0 3 3v2a5 5 0 0 1-5-5Z"/></symbol>  <symbol id="el-fire" viewBox="0 0 24 24"><path d="M12.5 2c.6 4 6.5 6.4 6.5 12.2A7 7 0 0 1 5 14.5c0-3.2 1.8-5.4 3.4-7 0 2.4 1 3.6 2.4 3.9C10.4 8 11 4.6 12.5 2Zm-.4 11.2c-1.6 1.6-2.6 2.7-2.6 4.3a2.6 2.6 0 0 0 5.2 0c0-1.7-1.3-2.8-2.6-4.3Z"/></symbol>  <symbol id="el-chi" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.6"/><circle cx="6" cy="16" r="2.6"/><circle cx="18" cy="16" r="2.6"/><path d="M12 7.6v4.6M7.9 14.2l2.6-1.6M16.1 14.2l-2.6-1.6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="12" cy="13" r="1.8"/></symbol>  <symbol id="el-wm" viewBox="0 0 24 24"><path d="M20.5 2.5 21.5 3.5 9.8 15.2l-1-1Z"/><path d="M6.2 13.2l4.6 4.6-1.4 1.4-1.6-1.6-3.1 3.1a1 1 0 0 1-1.4-1.4l3.1-3.1-1.6-1.6Z"/><path d="M3.5 2.5 2.5 3.5l11.7 11.7 1-1Z"/><path d="M17.8 13.2l-4.6 4.6 1.4 1.4 1.6-1.6 3.1 3.1a1 1 0 0 0 1.4-1.4l-3.1-3.1 1.6-1.6Z"/></symbol></svg>
@@ -63,14 +63,15 @@
 <aside class="infobox">
   <div class="ib-title plain">Companion</div>
   <dl>
-    <dt>Cost</dt><dd>Free: everyone gets a brown ostrich horse</dd>
+    <dt>Get it</dt><dd>Free, from <a href="side-quests.html">Loose in the Market</a> (after Quest 4)</dd>
     <dt>Ride it</dt><dd>Right-click it</dd>
     <dt>Training</dt><dd>1,000 <span class="gl" tabindex="0" data-tip="The city&#x27;s money. Earned from quests and mobs, spent in shops."><a href="economy.html#currency">Yuans</a></span> a level, up to 5</dd>
     <dt>Command</dt><dd><code>/pet</code></dd>
   </dl>
 </aside>
-<p class="lead">Every citizen gets a companion: a brown ostrich horse, full size, that follows you around and that you can ride. Train it and it fights beside you. Other looks are cosmetic only, so a paid look is never stronger than the free one.</p>
-<nav class="toc"><div class="th">Contents</div><ol><li><a href="#using">Your Companion</a></li><li><a href="#training">Training</a></li><li><a href="#looks">Looks</a></li></ol></nav>
+<p class="lead">Every citizen can earn a companion: a brown ostrich horse, full size, that follows you around and that you can ride. Train it and it fights beside you. Other looks are cosmetic only, so a paid look is never stronger than the free one.</p>
+<h2 id="get">Getting Yours</h2>
+<p>After Quest 4, <b>Animal Keeper Hana</b> (pet store next to Maru's butchery) has lost her ostrich horse. Help her find it in the side quest <a href="side-quests.html">Loose in the Market</a> and she lets you keep him. You also earn the <b>Stable Hand</b> title. Once he's yours, Hana sells coats and training too.</p>
 
 <h2 id="using">Your Companion</h2>
 <ul>
@@ -81,18 +82,20 @@
 </ul>
 
 <h2 id="training">Training</h2>
-<p>An untrained companion just follows you. Each level costs <b>1,000 Yuans</b> and is the same for every look. From level 1 it fights whatever you fight, and every level adds health and damage, up to level 5. Out of a fight it heals on its own.</p>
+<p>An untrained companion just follows you. From level 1 it fights whatever you fight, and each level adds health and damage. Out of a fight it heals on its own.</p>
+<div class="petlv"><div><b>0</b>Follows you</div><div><b>1</b>Fights with you</div><div><b>2</b>Stronger</div><div><b>3</b>Stronger</div><div><b>4</b>Stronger</div><div><b>5</b>Max</div></div>
+<p class="hint">Every level costs 1,000 Yuans, the same for every look.</p>
 
 <h2 id="looks">Looks</h2>
 <p>A look changes how your companion looks, nothing else: training, health and damage stay the same. Buy one from the <code>/pet</code> menu once, keep it for good, and switch any time. Companions and looks can't be traded.</p>
-<div class="tbl-wrap"><table><thead><tr><th>Look</th><th>Yuans</th><th>Rideable</th></tr></thead><tbody>
-<tr><td data-l="Look">Brown Ostrich Horse</td><td data-l="Yuans">Free</td><td data-l="Rideable">Yes</td></tr>
-<tr><td data-l="Look">White Ostrich Horse</td><td data-l="Yuans">5,000</td><td data-l="Rideable">Yes</td></tr>
-<tr><td data-l="Look">Fire Ferret</td><td data-l="Yuans">3,500</td><td data-l="Rideable">No</td></tr>
-<tr><td data-l="Look">Messenger Hawk</td><td data-l="Yuans">3,000</td><td data-l="Rideable">No</td></tr>
-<tr><td data-l="Look">Turtle-Duck</td><td data-l="Yuans">2,500</td><td data-l="Rideable">No</td></tr>
-</tbody></table></div>
-<p class="hint">Only the ostrich horse looks can be ridden. More looks are on the way.</p>
+<div class="looks">
+<div class="look"><img src="assets/pets/ostrich_brown.png" alt="Brown Ostrich Horse" loading="lazy"><b>Brown Ostrich Horse</b><span class="lp">Free</span><span class="ride yes">Rideable</span></div>
+<div class="look"><img src="assets/pets/ostrich_white.png" alt="White Ostrich Horse" loading="lazy"><b>White Ostrich Horse</b><span class="lp">5,000 Yuans</span><span class="ride yes">Rideable</span></div>
+<div class="look"><img src="assets/pets/fire_ferret.png" alt="Fire Ferret" loading="lazy"><b>Fire Ferret</b><span class="lp">3,500 Yuans</span><span class="ride">Follows only</span></div>
+<div class="look"><img src="assets/pets/messenger_hawk.png" alt="Messenger Hawk" loading="lazy"><b>Messenger Hawk</b><span class="lp">3,000 Yuans</span><span class="ride">Follows only</span></div>
+<div class="look"><img src="assets/pets/turtle_duck.png" alt="Turtle-Duck" loading="lazy"><b>Turtle-Duck</b><span class="lp">2,500 Yuans</span><span class="ride">Follows only</span></div>
+</div>
+<p class="hint">More looks are on the way.</p>
 
 <div class="seealso"><span>See also</span> <a href="economy.html">Money &amp; Crafting</a> &middot; <a href="housing.html">Housing</a> &middot; <a href="commands.html">Commands</a></div>
 </main>
@@ -100,7 +103,7 @@
 <footer class="foot">Republic City MC &middot; 130 AG &middot; Java Edition <span class="js-ver">1.21.11</span> &middot;
 <a href="https://discord.gg/sDV3UeRgCH" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://docs.google.com/forms/d/e/1FAIpQLScwG0y4fhHJuOsHGs1cWmVXj707PEQFZhoxQ46axCv9K23ASQ/viewform" target="_blank" rel="noopener">Join the team</a></footer>
 </div>
-<script src="assets/search-index.js?v=fd1ece3a"></script>
+<script src="assets/search-index.js?v=15b09306"></script>
 <script src="assets/site.js?v=2e63bd60"></script>
 </body>
 </html>
