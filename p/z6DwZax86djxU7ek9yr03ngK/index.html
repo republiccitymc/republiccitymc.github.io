@@ -1,0 +1,61 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=robots content="noindex,nofollow,noarchive"><meta name=referrer content=no-referrer><title>Player Progress</title>
+<style>
+:root{--bg:#fcfcfb;--fg:#1f1f1d;--mut:#6b6a66;--line:#e6e4df;--bar:#2a78d6;--card:#f4f3f0;--ok:#1f8a4c}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--fg:#ecebe7;--mut:#a3a19b;--line:#33322f;--bar:#3987e5;--card:#232321;--ok:#3fb26f}}
+body{background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1200px}
+h1{font-size:20px;margin:0 0 2px}h2{font-size:15px;margin:24px 0 8px}.mut{color:var(--mut)}
+.tiles{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.tile{background:var(--card);border-radius:8px;padding:10px 14px;min-width:110px}.tile b{font-size:22px;display:block}
+.fun{display:grid;grid-template-columns:minmax(110px,150px) 1fr 70px;gap:4px 10px;align-items:center}
+.tr{height:16px;background:var(--line);border-radius:0 4px 4px 0}.b{height:16px;background:var(--bar);border-radius:0 4px 4px 0}
+.row{display:contents}.row:hover span{text-decoration:underline}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:12px;display:none;max-width:280px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600;cursor:pointer;white-space:nowrap}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.on{color:var(--ok);font-weight:600}.wrap{overflow-x:auto}.q{font-size:12px;color:var(--mut);min-width:220px}.q b{color:var(--fg);font-weight:500}
+.prog{display:inline-block;width:70px;height:6px;background:var(--line);border-radius:3px;vertical-align:middle}.prog i{display:block;height:6px;background:var(--bar);border-radius:3px}
+</style></head><body><div id=app class=mut>Loading…</div><div id=tip></div>
+<script>
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const ago=t=>{const d=Date.now()/1000-t;return d<60?'now':d<3600?Math.floor(d/60)+' min ago':d<86400?Math.floor(d/3600)+' h ago':Math.floor(d/86400)+' d ago'};
+async function load(){
+  const app=document.getElementById('app');const k=location.hash.slice(1);
+  if(!k){app.textContent='This page needs its full link.';return}
+  try{
+    const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});const j=await r.json();
+    const kb=b64(k.replace(/-/g,'+').replace(/_/g,'/')+'=='.slice(0,(4-k.length%4)%4));
+    const key=await crypto.subtle.importKey('raw',kb,'AES-GCM',false,['decrypt']);
+    const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(j.iv)},key,b64(j.ct));
+    render(JSON.parse(new TextDecoder().decode(pt)),j.at);
+  }catch(e){app.textContent='Could not open the data. Check that you used the full link.'}
+}
+function render(D,at){
+  const P=D.players,S=D.stages,n=P.length,now=Date.now()/1000,tierIdx=S.length-1;
+  const reached=(p,i)=>i==tierIdx?p.qp>=50:p.stage>=i;
+  let o=`<h1>Republic City MC · Player progress</h1><div class=mut>Data from ${new Date(at*1000).toLocaleString()} · updates every 15 min while people play · staff accounts left out</div><div class=tiles>`;
+  [['registered players',n],['online at last update',P.filter(p=>p.online).length],['played in last 24 h',P.filter(p=>now-p.last<86400).length],['finished Arc 1',P.filter(p=>p.arc1).length],['Tier II or higher',P.filter(p=>p.qp>=50).length]].forEach(([k,v])=>o+=`<div class=tile><b>${v}</b><span class=mut>${k}</span></div>`);
+  o+=`</div><h2>How far players got (main story)</h2><div class=fun>`;
+  S.forEach((lab,i)=>{const c=P.filter(p=>reached(p,i)).length,w=100*c/Math.max(n,1);
+    const stop=i==tierIdx?[]:P.filter(p=>p.stage==i).map(p=>p.name).sort();
+    o+=`<div class=row data-tip="${E(lab)}: ${c} of ${n} players${stop.length?' · stopped here: '+E(stop.join(', ')):''}"><span>${E(lab)}</span><div class=tr><div class=b style="width:${w.toFixed(1)}%"></div></div><span class=mut>${c} (${w.toFixed(0)}%)</span></div>`});
+  o+=`</div><div class=mut style="margin-top:6px;font-size:12px">Hover or tap a step to see who stopped there.</div><h2>Players</h2><div class=wrap><table id=t><thead><tr>`+
+    ['Player','Seen','Element','Tier','QP','Main story','Order','Chaos','Yuans','Rank / title','Played','Working on'].map((h,i)=>`<th onclick="s(${i})">${h}</th>`).join('')+`</tr></thead><tbody>`;
+  P.sort((a,b)=>b.last-a.last).forEach(p=>{
+    const act=p.qs.filter(q=>q[2]=='active'),done=p.qs.filter(q=>q[2]=='done'),av=p.qs.filter(q=>q[2]=='available');
+    let work=act.slice(0,4).map(q=>`<b>${E(q[1])}</b>${q[3]?' · '+E(q[3]):''}`).join('<br>')||'Nothing in progress';
+    work+=`<br><span>${done.length} done${av.length?' · can start: '+E(av.slice(0,3).map(q=>q[1]).join(', '))+(av.length>3?' +'+(av.length-3):''):''}</span>`;
+    const st=p.stage>=0?S[p.stage]:'-',w=100*(p.stage+1)/(S.length-1);
+    const nm=E(p.name)+(p.nick&&p.nick!=p.name?` <span class=mut>(${E(p.nick)})</span>`:'');
+    o+=`<tr><td data-v="${E(p.name.toLowerCase())}">${nm}</td><td data-v="${-p.last}">${p.online?'<span class=on>● online</span>':ago(p.last)}</td><td>${E(p.elem)||'-'}</td><td>${p.tier}</td><td class=n>${p.qp}</td><td data-v="${p.stage}"><span class=prog><i style="width:${w.toFixed(0)}%"></i></span> ${E(st)}</td><td class=n>${p.order}</td><td class=n>${p.chaos}</td><td class=n data-v="${p.yuan}">${Math.round(p.yuan).toLocaleString()}</td><td>${E(p.rank)||'-'}${p.title?`<br><span class=mut>[${E(p.title)}]</span>`:''}</td><td class=n data-v="${p.play}">${Math.floor(p.play/3600)}h ${String(Math.floor(p.play%3600/60)).padStart(2,'0')}m</td><td class=q>${work}</td></tr>`});
+  o+=`</tbody></table></div><p class=mut style="font-size:12px">Main story = the furthest quest started. Tier comes from QP (II at 50, III at 250, ★ at 500). Rank = Roleplay Rank quests finished (a resigned rank still shows). Played = city + arena time.</p>`;
+  document.getElementById('app').className='';document.getElementById('app').innerHTML=o;
+  const tip=document.getElementById('tip');
+  document.querySelectorAll('.row').forEach(r=>{const show=e=>{tip.textContent=r.dataset.tip;tip.style.display='block';tip.style.left=Math.min(e.clientX+12,innerWidth-290)+'px';tip.style.top=(e.clientY+12)+'px'};
+    r.addEventListener('mousemove',show);r.addEventListener('click',show);r.addEventListener('mouseleave',()=>tip.style.display='none')});
+}
+let dir={};function s(i){const tb=document.querySelector('#t tbody');const r=[...tb.rows];dir[i]=!dir[i];
+r.sort((a,b)=>{let x=a.cells[i].dataset.v??a.cells[i].innerText,y=b.cells[i].dataset.v??b.cells[i].innerText;let nx=parseFloat(x),ny=parseFloat(y);
+let c=(!isNaN(nx)&&!isNaN(ny))?nx-ny:String(x).localeCompare(String(y));return dir[i]?c:-c});r.forEach(x=>tb.appendChild(x))}
+load();setInterval(load,300000);
+</script></body></html>
