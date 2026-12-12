@@ -1,0 +1,1945 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1484.63 992.08">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #dbc7a0;
+      }
+
+      .cls-3 {
+        fill: gray;
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-8);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-7);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-6);
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-9);
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-12 {
+        fill: #d69218;
+      }
+
+      .cls-13 {
+        fill: #979797;
+      }
+
+      .cls-14 {
+        fill: #969696;
+      }
+
+      .cls-15 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-16 {
+        fill: #997b45;
+      }
+
+      .cls-17, .cls-18 {
+        isolation: isolate;
+      }
+
+      .cls-19 {
+        fill: #917b50;
+      }
+
+      .cls-20 {
+        clip-path: url(#clippath-17);
+      }
+
+      .cls-21 {
+        clip-path: url(#clippath-19);
+      }
+
+      .cls-22 {
+        clip-path: url(#clippath-11);
+      }
+
+      .cls-23 {
+        clip-path: url(#clippath-16);
+      }
+
+      .cls-24 {
+        clip-path: url(#clippath-18);
+      }
+
+      .cls-25 {
+        clip-path: url(#clippath-10);
+      }
+
+      .cls-26 {
+        clip-path: url(#clippath-15);
+      }
+
+      .cls-27 {
+        clip-path: url(#clippath-13);
+      }
+
+      .cls-28 {
+        clip-path: url(#clippath-14);
+      }
+
+      .cls-29 {
+        clip-path: url(#clippath-12);
+      }
+
+      .cls-30 {
+        clip-path: url(#clippath-61);
+      }
+
+      .cls-31 {
+        clip-path: url(#clippath-67);
+      }
+
+      .cls-32 {
+        clip-path: url(#clippath-68);
+      }
+
+      .cls-33 {
+        clip-path: url(#clippath-60);
+      }
+
+      .cls-34 {
+        clip-path: url(#clippath-65);
+      }
+
+      .cls-35 {
+        clip-path: url(#clippath-62);
+      }
+
+      .cls-36 {
+        clip-path: url(#clippath-64);
+      }
+
+      .cls-37 {
+        clip-path: url(#clippath-66);
+      }
+
+      .cls-38 {
+        clip-path: url(#clippath-63);
+      }
+
+      .cls-39 {
+        clip-path: url(#clippath-76);
+      }
+
+      .cls-40 {
+        clip-path: url(#clippath-78);
+      }
+
+      .cls-41 {
+        clip-path: url(#clippath-75);
+      }
+
+      .cls-42 {
+        clip-path: url(#clippath-79);
+      }
+
+      .cls-43 {
+        clip-path: url(#clippath-50);
+      }
+
+      .cls-44 {
+        clip-path: url(#clippath-55);
+      }
+
+      .cls-45 {
+        clip-path: url(#clippath-52);
+      }
+
+      .cls-46 {
+        clip-path: url(#clippath-57);
+      }
+
+      .cls-47 {
+        clip-path: url(#clippath-54);
+      }
+
+      .cls-48 {
+        clip-path: url(#clippath-56);
+      }
+
+      .cls-49 {
+        clip-path: url(#clippath-53);
+      }
+
+      .cls-50 {
+        clip-path: url(#clippath-70);
+      }
+
+      .cls-51 {
+        clip-path: url(#clippath-77);
+      }
+
+      .cls-52 {
+        clip-path: url(#clippath-74);
+      }
+
+      .cls-53 {
+        clip-path: url(#clippath-71);
+      }
+
+      .cls-54 {
+        clip-path: url(#clippath-73);
+      }
+
+      .cls-55 {
+        clip-path: url(#clippath-72);
+      }
+
+      .cls-56 {
+        clip-path: url(#clippath-51);
+      }
+
+      .cls-57 {
+        clip-path: url(#clippath-58);
+      }
+
+      .cls-58 {
+        clip-path: url(#clippath-59);
+      }
+
+      .cls-59 {
+        clip-path: url(#clippath-31);
+      }
+
+      .cls-60 {
+        clip-path: url(#clippath-32);
+      }
+
+      .cls-61 {
+        clip-path: url(#clippath-33);
+      }
+
+      .cls-62 {
+        clip-path: url(#clippath-34);
+      }
+
+      .cls-63 {
+        clip-path: url(#clippath-35);
+      }
+
+      .cls-64 {
+        clip-path: url(#clippath-39);
+      }
+
+      .cls-65 {
+        clip-path: url(#clippath-30);
+      }
+
+      .cls-66 {
+        clip-path: url(#clippath-36);
+      }
+
+      .cls-67 {
+        clip-path: url(#clippath-37);
+      }
+
+      .cls-68 {
+        clip-path: url(#clippath-38);
+      }
+
+      .cls-69 {
+        clip-path: url(#clippath-27);
+      }
+
+      .cls-70 {
+        clip-path: url(#clippath-29);
+      }
+
+      .cls-71 {
+        clip-path: url(#clippath-26);
+      }
+
+      .cls-72 {
+        clip-path: url(#clippath-28);
+      }
+
+      .cls-73 {
+        clip-path: url(#clippath-20);
+      }
+
+      .cls-74 {
+        clip-path: url(#clippath-21);
+      }
+
+      .cls-75 {
+        clip-path: url(#clippath-22);
+      }
+
+      .cls-76 {
+        clip-path: url(#clippath-23);
+      }
+
+      .cls-77 {
+        clip-path: url(#clippath-24);
+      }
+
+      .cls-78 {
+        clip-path: url(#clippath-25);
+      }
+
+      .cls-79 {
+        clip-path: url(#clippath-69);
+      }
+
+      .cls-80 {
+        clip-path: url(#clippath-41);
+      }
+
+      .cls-81 {
+        clip-path: url(#clippath-42);
+      }
+
+      .cls-82 {
+        clip-path: url(#clippath-43);
+      }
+
+      .cls-83 {
+        clip-path: url(#clippath-44);
+      }
+
+      .cls-84 {
+        clip-path: url(#clippath-45);
+      }
+
+      .cls-85 {
+        clip-path: url(#clippath-49);
+      }
+
+      .cls-86 {
+        clip-path: url(#clippath-40);
+      }
+
+      .cls-87 {
+        clip-path: url(#clippath-46);
+      }
+
+      .cls-88 {
+        clip-path: url(#clippath-47);
+      }
+
+      .cls-89 {
+        clip-path: url(#clippath-48);
+      }
+
+      .cls-90 {
+        clip-path: url(#clippath-94);
+      }
+
+      .cls-91 {
+        clip-path: url(#clippath-80);
+      }
+
+      .cls-92 {
+        clip-path: url(#clippath-81);
+      }
+
+      .cls-93 {
+        clip-path: url(#clippath-82);
+      }
+
+      .cls-94 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-95 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-96 {
+        clip-path: url(#clippath-4);
+      }
+
+      .cls-97 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-98 {
+        clip-path: url(#clippath-7);
+      }
+
+      .cls-99 {
+        clip-path: url(#clippath-6);
+      }
+
+      .cls-100 {
+        clip-path: url(#clippath-9);
+      }
+
+      .cls-101 {
+        clip-path: url(#clippath-8);
+      }
+
+      .cls-102 {
+        clip-path: url(#clippath-5);
+      }
+
+      .cls-103 {
+        fill: #feb;
+      }
+
+      .cls-104 {
+        clip-path: url(#clippath-173);
+      }
+
+      .cls-105 {
+        fill: #4d3f27;
+      }
+
+      .cls-106 {
+        fill: #ffe27f;
+      }
+
+      .cls-107 {
+        fill: #ffe963;
+      }
+
+      .cls-108 {
+        fill: url(#linear-gradient-43);
+      }
+
+      .cls-109 {
+        fill: url(#linear-gradient-40);
+      }
+
+      .cls-110 {
+        fill: url(#linear-gradient-41);
+      }
+
+      .cls-111 {
+        fill: url(#linear-gradient-42);
+      }
+
+      .cls-112 {
+        fill: url(#linear-gradient-48);
+      }
+
+      .cls-113 {
+        fill: url(#linear-gradient-45);
+      }
+
+      .cls-114 {
+        fill: url(#linear-gradient-47);
+      }
+
+      .cls-115 {
+        fill: url(#linear-gradient-44);
+      }
+
+      .cls-116 {
+        fill: url(#linear-gradient-46);
+      }
+
+      .cls-117 {
+        fill: url(#linear-gradient-10);
+      }
+
+      .cls-118 {
+        fill: url(#linear-gradient-11);
+      }
+
+      .cls-119 {
+        fill: url(#linear-gradient-12);
+      }
+
+      .cls-120 {
+        fill: url(#linear-gradient-13);
+      }
+
+      .cls-121 {
+        fill: url(#linear-gradient-19);
+      }
+
+      .cls-122 {
+        fill: url(#linear-gradient-14);
+      }
+
+      .cls-123 {
+        fill: url(#linear-gradient-21);
+      }
+
+      .cls-124 {
+        fill: url(#linear-gradient-20);
+      }
+
+      .cls-125 {
+        fill: url(#linear-gradient-22);
+      }
+
+      .cls-126 {
+        fill: url(#linear-gradient-23);
+      }
+
+      .cls-127 {
+        fill: url(#linear-gradient-28);
+      }
+
+      .cls-128 {
+        fill: url(#linear-gradient-25);
+      }
+
+      .cls-129 {
+        fill: url(#linear-gradient-32);
+      }
+
+      .cls-130 {
+        fill: url(#linear-gradient-31);
+      }
+
+      .cls-131 {
+        fill: url(#linear-gradient-33);
+      }
+
+      .cls-132 {
+        fill: url(#linear-gradient-30);
+      }
+
+      .cls-133 {
+        fill: url(#linear-gradient-15);
+      }
+
+      .cls-134 {
+        fill: url(#linear-gradient-16);
+      }
+
+      .cls-135 {
+        fill: url(#linear-gradient-17);
+      }
+
+      .cls-136 {
+        fill: url(#linear-gradient-18);
+      }
+
+      .cls-137 {
+        fill: url(#linear-gradient-35);
+      }
+
+      .cls-138 {
+        fill: url(#linear-gradient-34);
+      }
+
+      .cls-139 {
+        fill: url(#linear-gradient-36);
+      }
+
+      .cls-140 {
+        fill: url(#linear-gradient-38);
+      }
+
+      .cls-141 {
+        fill: url(#linear-gradient-27);
+      }
+
+      .cls-142 {
+        fill: url(#linear-gradient-24);
+      }
+
+      .cls-143 {
+        fill: url(#linear-gradient-26);
+      }
+
+      .cls-144 {
+        fill: url(#linear-gradient-29);
+      }
+
+      .cls-145 {
+        fill: url(#linear-gradient-37);
+      }
+
+      .cls-146 {
+        fill: url(#linear-gradient-39);
+      }
+
+      .cls-147 {
+        fill: #6b5e45;
+      }
+
+      .cls-148 {
+        fill: #ffd955;
+      }
+
+      .cls-149 {
+        fill: #858585;
+      }
+
+      .cls-150 {
+        fill: #383838;
+      }
+
+      .cls-151 {
+        fill: #b86800;
+      }
+
+      .cls-152 {
+        fill: #bd9e6c;
+      }
+
+      .cls-153 {
+        fill: #949494;
+      }
+
+      .cls-154 {
+        fill: #73613f;
+      }
+
+      .cls-155 {
+        fill: #807560;
+      }
+
+      .cls-156 {
+        fill: #edb145;
+      }
+
+      .cls-18, .cls-157 {
+        opacity: 0;
+      }
+
+      .cls-158 {
+        fill: #9e9e9e;
+      }
+
+      .cls-159 {
+        fill: #989898;
+      }
+
+      .cls-160 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-161 {
+        fill: #999;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="754.73" y1="203.35" x2="754.73" y2="56.91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#849571"/>
+      <stop offset="1" stop-color="#fffe77"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="754.66" y1="663.69" x2="754.66" y2="588.3" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c2b192"/>
+      <stop offset="1" stop-color="#bfae90"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="754.66" y1="642.77" x2="754.66" y2="633.35" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-4" x1="754.66" y1="625.99" x2="754.66" y2="616.57" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-5" x1="754.66" y1="607.15" x2="754.66" y2="597.72" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-6" x1="537.76" y1="668.48" x2="558.88" y2="668.48" xlink:href="#linear-gradient-2"/>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M162.3,719.85l20.43,29.79c-1.29.05-2.42.11-3.47.16s-2.01.09-2.98.13-1.93.1-2.98.15-2.18.1-3.47.16l-20.89-29.77c1.34-.07,2.51-.12,3.59-.17s2.09-.1,3.1-.14c1-.05,2-.09,3.09-.14S160.97,719.91,162.3,719.85Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-7" x1="165.83" y1="750.24" x2="165.83" y2="719.85" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe27f"/>
+      <stop offset="1" stop-color="#edac5c"/>
+    </linearGradient>
+    <clipPath id="clippath-1">
+      <path class="cls-1" d="M108.57,722.38l22.3,29.74c-1.29.07-2.43.12-3.48.18s-2.02.1-2.99.15-1.95.09-3,.15c-1.05.05-2.19.11-3.48.17l-22.77-29.73c1.34-.07,2.52-.12,3.61-.18s2.1-.1,3.1-.15c1.01-.05,2.02-.1,3.11-.15S107.23,722.44,108.57,722.38Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-8" x1="113.01" y1="752.77" x2="113.01" y2="722.38" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-2">
+      <path class="cls-1" d="M215.93,681.84l18.14,30.33q-3.07,8.77-6.2,17.66t-6.35,18.08-6.5,18.52-6.66,18.96l-19.98-29.2q3.6-9.72,7.15-19.28,3.51-9.48,6.97-18.8,3.42-9.25,6.8-18.36Q212.64,690.73,215.93,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <path class="cls-1" d="M188.38,756.19l19.98,29.2c-1.35.11-2.52.22-3.62.31s-2.1.18-3.11.27-2.01.18-3.11.28c-1.09.09-2.27.2-3.61.32l-20.49-29.18c1.4-.12,2.62-.23,3.75-.33s2.18-.19,3.23-.28,2.09-.17,3.23-.27C185.76,756.41,186.98,756.31,188.38,756.19Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-9" x1="191.39" y1="786.57" x2="191.39" y2="756.19" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-4">
+      <path class="cls-1" d="M148.94,720.47l20.89,29.77q-1.87,4.88-3.75,9.81t-3.8,9.94-3.85,10.07-3.9,10.2l-22-29.11q2.1-5.21,4.18-10.37,2.08-5.15,4.13-10.24,2.05-5.08,4.08-10.1Q146.93,725.43,148.94,720.47Z"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <path class="cls-1" d="M174.42,757.39l20.49,29.18c-.71,1.96-1.32,3.68-1.9,5.27s-1.11,3.09-1.64,4.57-1.07,2.98-1.65,4.6-1.21,3.37-1.93,5.37l-21.01-28.82c.77-2.04,1.44-3.82,2.07-5.47s1.2-3.17,1.77-4.68,1.15-3.02,1.76-4.65S173.66,759.38,174.42,757.39Z"/>
+    </clipPath>
+    <clipPath id="clippath-6">
+      <path class="cls-1" d="M129.81,802.05l22.66,28.37c-1.4.2-2.63.37-3.77.53-1.14.16-2.19.31-3.25.46s-2.11.3-3.25.46-2.37.34-3.78.54l-23.22-28.34c1.47-.2,2.75-.38,3.94-.55s2.28-.31,3.38-.47c1.09-.15,2.19-.3,3.37-.46S128.35,802.25,129.81,802.05Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-10" x1="133.84" y1="832.41" x2="133.84" y2="802.05" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-7">
+      <path class="cls-1" d="M181.03,776.02l20.49,28.85q-2.6,7.39-5.22,14.87t-5.32,15.15-5.42,15.43-5.53,15.73l-22.12-27.66q3-8.08,5.95-16.05,2.94-7.92,5.83-15.74,2.88-7.77,5.73-15.44Q178.24,783.54,181.03,776.02Z"/>
+    </clipPath>
+    <clipPath id="clippath-8">
+      <path class="cls-1" d="M172.95,835.82l21.53,27.71q-1.79,5.21-3.59,10.47t-3.65,10.61-3.69,10.74-3.73,10.87l-22.69-26.78q2.03-5.58,4.03-11.12,2-5.51,3.99-10.97,1.97-5.44,3.92-10.84Q171.02,841.14,172.95,835.82Z"/>
+    </clipPath>
+    <clipPath id="clippath-9">
+      <path class="cls-1" d="M115.2,804.07l23.22,28.34q-4.16,10.87-8.39,21.93t-8.61,22.52-8.84,23.15-9.09,23.79l-25.95-26.37q4.95-12.29,9.82-24.34,4.81-11.94,9.54-23.66,4.68-11.6,9.28-22.99Q110.73,815.15,115.2,804.07Z"/>
+    </clipPath>
+    <clipPath id="clippath-10">
+      <path class="cls-1" d="M157.13,879.44l22.69,26.78q-7.56,1.66-15.14,3.36t-15.2,3.43-15.26,3.51-15.33,3.58l-25.28-26.46q8-1.85,15.98-3.66,7.97-1.81,15.92-3.59,7.93-1.77,15.85-3.51Q149.26,881.15,157.13,879.44Z"/>
+    </clipPath>
+    <clipPath id="clippath-11">
+      <path class="cls-1" d="M77.54,897.43l25.95,26.37q-7.78,1.9-15.58,3.83t-15.65,3.92-15.72,3.99-15.8,4.07l-28.7-25.99q8.26-2.1,16.5-4.16,8.22-2.07,16.41-4.09,8.18-2.03,16.33-4.01Q69.42,899.37,77.54,897.43Z"/>
+    </clipPath>
+    <clipPath id="clippath-12">
+      <path class="cls-1" d="M295.67,714.51l15.8,29.86c-1.27.05-2.39.09-3.43.13s-2,.07-2.96.1-1.91.07-2.95.11-2.16.08-3.44.13l-16.26-29.86c1.32-.05,2.48-.09,3.56-.13s2.07-.07,3.06-.11,1.99-.07,3.06-.11S294.35,714.56,295.67,714.51Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-11" x1="296.95" y1="744.84" x2="296.95" y2="714.51" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-13">
+      <path class="cls-1" d="M242.48,716.48l17.64,29.83c-1.28.06-2.4.1-3.45.14s-2,.09-2.96.13-1.93.07-2.97.12c-1.04.04-2.16.08-3.45.14l-18.1-29.83c1.33-.05,2.5-.1,3.58-.14s2.07-.08,3.07-.12,1.99-.08,3.07-.13S241.15,716.53,242.48,716.48Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-12" x1="244.66" y1="746.84" x2="244.66" y2="716.48" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-14">
+      <path class="cls-1" d="M344.47,681.84l13.84,30.33q-1.55,5.7-3.11,11.45t-3.16,11.62-3.21,11.8-3.26,11.98l-14.74-29.63q1.75-6.12,3.49-12.17,1.73-6.02,3.44-11.98,1.7-5.93,3.38-11.79Q342.81,687.62,344.47,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-15">
+      <path class="cls-1" d="M282.43,714.98l16.26,29.86q-1.27,4.18-2.55,8.38t-2.58,8.48-2.6,8.57-2.64,8.67l-17.01-29.31q1.42-4.42,2.83-8.81,1.4-4.37,2.79-8.71,1.39-4.32,2.77-8.61Q281.07,719.22,282.43,714.98Z"/>
+    </clipPath>
+    <clipPath id="clippath-16">
+      <path class="cls-1" d="M330.83,729.39l14.74,29.63q-4.87.24-9.75.49t-9.75.5-9.76.51-9.78.53l-16.15-29.61q5.06-.26,10.12-.53,5.06-.26,10.12-.52,5.06-.25,10.11-.51Q325.78,729.63,330.83,729.39Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-13" x1="317.97" y1="761.05" x2="317.97" y2="729.39" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-17">
+      <path class="cls-1" d="M312.4,746.75l15.54,29.36q-1.17,4.17-2.34,8.37t-2.37,8.47-2.4,8.55-2.42,8.64l-16.25-28.75q1.31-4.42,2.6-8.8,1.3-4.37,2.58-8.71,1.27-4.32,2.54-8.61Q311.14,751,312.4,746.75Z"/>
+    </clipPath>
+    <clipPath id="clippath-18">
+      <path class="cls-1" d="M302.16,781.39l16.25,28.75q-5.1.54-10.21,1.09t-10.22,1.1-10.24,1.12-10.25,1.13l-17.81-28.67q5.33-.58,10.65-1.16,5.32-.57,10.63-1.14,5.31-.56,10.61-1.12Q296.87,781.94,302.16,781.39Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-14" x1="289.04" y1="814.58" x2="289.04" y2="781.39" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-19">
+      <path class="cls-1" d="M259.68,785.91l17.81,28.67q-1.39,4.57-2.79,9.17t-2.82,9.27-2.85,9.38-2.88,9.48l-18.67-27.95q1.56-4.86,3.11-9.68,1.54-4.79,3.06-9.55,1.52-4.75,3.03-9.45Q258.19,790.56,259.68,785.91Z"/>
+    </clipPath>
+    <clipPath id="clippath-20">
+      <path class="cls-1" d="M311.24,797.66l16.08,28.46q-1.79,6.57-3.6,13.21t-3.65,13.43-3.71,13.66-3.78,13.88l-17.21-27.36q2.05-7.13,4.07-14.17,2.01-7.01,4-13.94,1.98-6.89,3.93-13.7Q309.32,804.36,311.24,797.66Z"/>
+    </clipPath>
+    <clipPath id="clippath-21">
+      <path class="cls-1" d="M295.37,852.94l17.21,27.36q-14.54,2.54-29.13,5.22t-29.3,5.51-29.52,5.82-29.73,6.13l-22.05-26.85q15.53-3.21,30.98-6.27,15.4-3.05,30.73-5.95,15.29-2.89,30.5-5.63Q280.25,855.54,295.37,852.94Z"/>
+    </clipPath>
+    <clipPath id="clippath-22">
+      <path class="cls-1" d="M414.68,710.86l11.71,29.92c-1.27.03-2.38.06-3.41.09s-1.99.05-2.94.08c-.95.02-1.9.05-2.93.08s-2.15.05-3.42.09l-12.17-29.91c1.32-.04,2.47-.07,3.54-.1s2.05-.05,3.04-.08,1.97-.05,3.04-.08S413.36,710.89,414.68,710.86Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-15" x1="413.96" y1="741.12" x2="413.96" y2="710.86" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-23">
+      <path class="cls-1" d="M361.86,712.35l13.53,29.89c-1.28.04-2.39.07-3.42.11s-1.99.06-2.95.09-1.91.06-2.94.09-2.15.07-3.42.11l-13.98-29.89c1.31-.04,2.47-.08,3.54-.11s2.06-.06,3.05-.09,1.98-.06,3.05-.1S360.54,712.39,361.86,712.35Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-16" x1="362.03" y1="742.64" x2="362.03" y2="712.35" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-24">
+      <path class="cls-1" d="M401.52,711.21l12.17,29.91q-.85,3.69-1.71,7.41t-1.73,7.48-1.75,7.56-1.77,7.63l-12.66-29.44q.95-3.89,1.89-7.75.94-3.85,1.88-7.68.93-3.81,1.85-7.6Q400.61,714.96,401.52,711.21Z"/>
+    </clipPath>
+    <clipPath id="clippath-25">
+      <path class="cls-1" d="M460.11,681.84l9.98,30.33q-2.03,10.23-4.1,20.64t-4.21,21.2-4.33,21.8-4.45,22.42l-11.19-28.97q2.41-11.52,4.77-22.81,2.34-11.18,4.64-22.15,2.27-10.87,4.51-21.53Q457.94,692.21,460.11,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-26">
+      <path class="cls-1" d="M441.81,769.26l11.19,28.97q-6.67.5-13.35,1.01t-13.36,1.04-13.39,1.08-13.41,1.11l-13.19-28.89q6.96-.58,13.91-1.14,6.95-.55,13.89-1.09,6.93-.54,13.86-1.06Q434.89,769.76,441.81,769.26Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-17" x1="419.65" y1="802.47" x2="419.65" y2="769.26" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-27">
+      <path class="cls-1" d="M386.3,773.58l13.19,28.89q-.92,3.99-1.85,8.01t-1.88,8.1-1.89,8.17-1.91,8.26l-13.75-28.29q1.03-4.22,2.05-8.41,1.02-4.18,2.04-8.33,1.01-4.14,2.01-8.25Q385.31,777.64,386.3,773.58Z"/>
+    </clipPath>
+    <clipPath id="clippath-28">
+      <path class="cls-1" d="M392.47,805.14l13.22,28.32q-.92,4.1-1.84,8.23t-1.85,8.31-1.88,8.4-1.89,8.48l-13.79-27.64q1.02-4.35,2.04-8.66,1.01-4.3,2.02-8.57,1-4.25,1.99-8.48Q391.48,809.32,392.47,805.14Z"/>
+    </clipPath>
+    <clipPath id="clippath-29">
+      <path class="cls-1" d="M384.44,839.24l13.79,27.64q-8.86,1.27-17.73,2.59t-17.79,2.69-17.84,2.79-17.91,2.91l-16.63-27.41q9.33-1.51,18.63-2.96,9.29-1.46,18.56-2.86,9.25-1.4,18.49-2.75Q375.23,840.53,384.44,839.24Z"/>
+    </clipPath>
+    <clipPath id="clippath-30">
+      <path class="cls-1" d="M511.44,681.84l8.27,30.33q-2.17,13.12-4.39,26.54-2.24,13.58-4.54,27.49-2.32,14.07-4.7,28.48-2.42,14.59-4.89,29.54l-9.59-28.49q2.66-15.23,5.24-30.08,2.56-14.67,5.05-28.97,2.46-14.13,4.86-27.92Q509.13,695.14,511.44,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-31">
+      <path class="cls-1" d="M562.85,681.84l6.55,30.33q-2.09,15.87-4.23,32.2-2.18,16.55-4.42,33.59-2.27,17.28-4.61,35.08-2.37,18.07-4.82,36.69l-7.85-27.99q2.63-18.99,5.18-37.4,2.51-18.12,4.95-35.71,2.4-17.32,4.73-34.13Q560.62,697.93,562.85,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-32">
+      <path class="cls-1" d="M543.47,821.74l7.85,27.99q-12.05,1.02-24.12,2.15t-24.18,2.35-24.25,2.55-24.34,2.76l-11.59-27.79q12.66-1.46,25.28-2.82,12.61-1.35,25.19-2.6,12.57-1.25,25.11-2.4Q530.95,822.78,543.47,821.74Z"/>
+    </clipPath>
+    <clipPath id="clippath-33">
+      <path class="cls-1" d="M637.85,706.89l4.11,29.98c-1.26,0-2.36.02-3.38.03-1.02,0-1.97.02-2.92.03s-1.89.02-2.91.03-2.13.02-3.39.04l-4.55-29.98c1.3-.01,2.45-.02,3.51-.04,1.06,0,2.04-.02,3.01-.03s1.96-.02,3.02-.03S636.55,706.9,637.85,706.89Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-18" x1="633.38" y1="737" x2="633.38" y2="706.89" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-34">
+      <path class="cls-1" d="M585.46,707.48l5.89,29.97c-1.26.02-2.36.03-3.38.05s-1.98.02-2.92.04-1.89.02-2.92.04-2.13.03-3.39.05l-6.34-29.97c1.31-.02,2.45-.03,3.51-.05s2.05-.03,3.03-.04c.98-.01,1.96-.03,3.02-.04S584.16,707.5,585.46,707.48Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-19" x1="581.88" y1="737.63" x2="581.88" y2="707.48" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-35">
+      <path class="cls-1" d="M678.58,681.84l2.68,30.33q-.33,6.02-.66,12.1t-.66,12.3-.68,12.49-.69,12.7l-2.87-29.59q.37-6.48.74-12.9.36-6.38.72-12.68.36-6.27.71-12.48Q678.23,687.94,678.58,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-36">
+      <path class="cls-1" d="M675.7,732.17l2.87,29.59c-1.29.02-2.42.04-3.47.05s-2.01.03-2.98.04-1.94.03-2.99.04-2.18.03-3.47.05l-3.33-29.58c1.34-.02,2.51-.04,3.6-.06s2.09-.03,3.09-.04c1-.01,2-.03,3.09-.04S674.36,732.19,675.7,732.17Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-20" x1="670.45" y1="761.94" x2="670.45" y2="732.17" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-37">
+      <path class="cls-1" d="M624.81,707.02l4.55,29.98q-.28,3.15-.56,6.33t-.57,6.38-.57,6.44-.57,6.49l-4.71-29.57q.3-3.31.61-6.6.31-3.28.61-6.54.31-3.25.61-6.48Q624.51,710.23,624.81,707.02Z"/>
+    </clipPath>
+    <clipPath id="clippath-38">
+      <path class="cls-1" d="M662.33,732.36l3.33,29.58c-.08,1.29-.15,2.43-.22,3.48s-.13,2.02-.19,3-.12,1.95-.19,3.01-.14,2.2-.22,3.51l-3.39-29.37c.09-1.33.17-2.5.24-3.57s.14-2.07.2-3.06.13-1.98.2-3.05C662.17,734.82,662.24,733.67,662.33,732.36Z"/>
+    </clipPath>
+    <clipPath id="clippath-39">
+      <path class="cls-1" d="M633.41,759.62l4.4,29.14c-1.31.04-2.45.07-3.51.1s-2.05.06-3.03.1-1.96.06-3.02.09-2.21.07-3.52.11l-4.88-29.13c1.36-.04,2.54-.08,3.64-.11s2.12-.07,3.14-.1,2.03-.06,3.13-.09S632.05,759.66,633.41,759.62Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-21" x1="628.83" y1="789.16" x2="628.83" y2="759.62" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-40">
+      <path class="cls-1" d="M619.85,760.03l4.88,29.13q-.3,3.38-.6,6.77t-.6,6.83-.62,6.89-.62,6.95l-5.06-28.64q.34-3.55.67-7.07.33-3.52.66-7.02.32-3.48.65-6.95Q619.53,763.46,619.85,760.03Z"/>
+    </clipPath>
+    <clipPath id="clippath-41">
+      <path class="cls-1" d="M674.95,745.34l2.92,29.37q-.44,8.16-.89,16.43t-.91,16.78-.93,17.14-.96,17.5l-3.19-28.13q.52-8.99,1.03-17.85.5-8.79,1-17.45.49-8.6.97-17.08Q674.48,753.63,674.95,745.34Z"/>
+    </clipPath>
+    <clipPath id="clippath-42">
+      <path class="cls-1" d="M670.99,814.43l3.19,28.13q-13.6.5-27.2,1.12t-27.24,1.39-27.29,1.65-27.36,1.91l-7.33-28.02q14.22-1.04,28.4-1.95,14.18-.91,28.33-1.68,14.14-.77,28.27-1.41Q656.88,814.93,670.99,814.43Z"/>
+    </clipPath>
+    <clipPath id="clippath-43">
+      <path class="cls-1" d="M1301.94,717.56l-18.56,29.81q-1.54-4.49-3.08-8.95t-3.03-8.85-3.01-8.75-2.97-8.65l17.71-30.33q1.59,4.37,3.18,8.77,1.6,4.42,3.22,8.88,1.62,4.47,3.25,8.98Q1300.29,712.99,1301.94,717.56Z"/>
+    </clipPath>
+    <clipPath id="clippath-44">
+      <path class="cls-1" d="M1315.26,718.11l-19.03,29.8c-1.29-.05-2.41-.1-3.46-.14s-2-.09-2.97-.13-1.93-.08-2.97-.12-2.17-.09-3.45-.15l18.56-29.81c1.33.05,2.5.1,3.58.14s2.08.09,3.08.13,1.99.08,3.08.13S1313.92,718.05,1315.26,718.11Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-22" x1="1299.32" y1="747.91" x2="1299.32" y2="717.56" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-45">
+      <path class="cls-1" d="M1422.61,723.04l-22.77,29.73c-1.3-.06-2.43-.12-3.49-.17s-2.02-.11-3-.15-1.94-.1-2.99-.15-2.19-.11-3.48-.18l22.3-29.74c1.34.06,2.51.12,3.6.18,1.09.05,2.1.1,3.11.15,1,.05,2.01.1,3.1.15S1421.26,722.97,1422.61,723.04Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-23" x1="1404.74" y1="752.77" x2="1404.74" y2="722.38" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-46">
+      <path class="cls-1" d="M1385.23,761.15l-22,29.11q-3.91-10.22-7.75-20.27t-7.56-19.75-7.36-19.27-7.19-18.8l19.86-30.33q3.81,9.45,7.69,19.06,3.91,9.7,7.89,19.56,4.02,9.95,8.1,20.08Q1381.03,750.75,1385.23,761.15Z"/>
+    </clipPath>
+    <clipPath id="clippath-47">
+      <path class="cls-1" d="M1344.21,796.23l-21.01,28.49q-3.52-10.04-6.99-19.91t-6.82-19.43-6.66-18.96-6.5-18.51l19.03-29.8q3.45,9.32,6.96,18.8,3.55,9.56,7.15,19.28,3.63,9.8,7.33,19.77Q1340.42,786.01,1344.21,796.23Z"/>
+    </clipPath>
+    <clipPath id="clippath-48">
+      <path class="cls-1" d="M1373.28,800.05l-22.1,28.42c-2.81-.39-5.26-.72-7.54-1.03s-4.37-.59-6.47-.87c-2.1-.29-4.2-.56-6.46-.86s-4.72-.63-7.51-.99l21.01-28.49c2.9.38,5.44.7,7.8,1.01,2.36.31,4.53.59,6.71.88,2.18.28,4.37.57,6.73.89C1367.82,799.32,1370.37,799.66,1373.28,800.05Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-24" x1="1348.24" y1="828.47" x2="1348.24" y2="796.23" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-49">
+      <path class="cls-1" d="M1446.88,810.49l-24.91,28.21q-3.56-.54-7.12-1.08t-7.12-1.06-7.1-1.06-7.1-1.04l23.78-28.29q3.68.52,7.37,1.06,3.7.53,7.39,1.07,3.7.54,7.4,1.09Q1443.18,809.94,1446.88,810.49Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-25" x1="1420.21" y1="838.7" x2="1420.21" y2="806.17" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-50">
+      <path class="cls-1" d="M1390.21,843.77l-23.31,27.55q-2.02-5.49-4.01-10.93t-3.95-10.78-3.91-10.64-3.85-10.5l22.1-28.42q2.07,5.34,4.15,10.71,2.09,5.41,4.2,10.86,2.12,5.47,4.26,11Q1388.04,838.17,1390.21,843.77Z"/>
+    </clipPath>
+    <clipPath id="clippath-51">
+      <path class="cls-1" d="M1392.2,886.35l-23.97,26.63q-2.03-5.68-4.05-11.3t-4.01-11.16-3.95-11-3.9-10.86l22.71-27.61q2.09,5.52,4.21,11.1,2.12,5.6,4.26,11.24,2.15,5.68,4.32,11.41Q1390,880.55,1392.2,886.35Z"/>
+    </clipPath>
+    <clipPath id="clippath-52">
+      <path class="cls-1" d="M1472.75,905.32l-27.31,26.19q-9.75-2.44-19.46-4.83t-19.36-4.69-19.24-4.57-19.15-4.44l23.97-26.63q9.97,2.25,19.97,4.55,10.02,2.31,20.07,4.68,10.08,2.37,20.2,4.8Q1462.57,902.82,1472.75,905.32Z"/>
+    </clipPath>
+    <clipPath id="clippath-53">
+      <path class="cls-1" d="M1208.77,714.05l-15.34,29.87c-1.28-.05-2.4-.08-3.43-.12s-2-.07-2.95-.1-1.92-.07-2.95-.1-2.15-.08-3.43-.12l14.89-29.87c1.32.04,2.48.08,3.55.11s2.06.07,3.05.1,1.99.07,3.06.11S1207.45,714,1208.77,714.05Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-26" x1="1194.72" y1="743.92" x2="1194.72" y2="713.61" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-54">
+      <path class="cls-1" d="M1261.92,715.97l-17.18,29.84c-1.28-.05-2.4-.1-3.44-.14s-2-.07-2.97-.11-1.92-.07-2.96-.11-2.16-.08-3.44-.13l16.72-29.85c1.33.05,2.49.09,3.57.13s2.07.08,3.06.12,1.99.07,3.07.11C1259.43,715.87,1260.59,715.92,1261.92,715.97Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-27" x1="1246.93" y1="745.81" x2="1246.93" y2="715.47" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-55">
+      <path class="cls-1" d="M1173.53,728.75l-14.28,29.64q-1.57-5.94-3.12-11.82t-3.07-11.64-3.03-11.46-2.98-11.3l13.42-30.33q1.59,5.7,3.19,11.46,1.61,5.78,3.24,11.63,1.63,5.87,3.28,11.81Q1171.85,722.71,1173.53,728.75Z"/>
+    </clipPath>
+    <clipPath id="clippath-56">
+      <path class="cls-1" d="M1200.41,730.05l-15.21,29.63c-2.6-.14-4.87-.25-6.98-.36s-4.05-.2-6-.3c-1.95-.09-3.89-.19-6-.29-2.11-.11-4.38-.21-6.97-.34l14.28-29.64c2.68.12,5.03.23,7.22.34,2.18.1,4.2.2,6.21.3,2.02.1,4.04.2,6.22.3S1197.72,729.92,1200.41,730.05Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-28" x1="1179.83" y1="759.68" x2="1179.83" y2="728.75" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-57">
+      <path class="cls-1" d="M1267.9,733.68l-17.58,29.57c-.57-1.76-1.06-3.3-1.52-4.73-.45-1.42-.87-2.73-1.29-4.04s-.83-2.61-1.29-4.02-.93-2.93-1.48-4.65l17.18-29.84c.59,1.75,1.11,3.29,1.59,4.72s.93,2.76,1.38,4.09.9,2.66,1.38,4.1C1266.76,730.33,1267.29,731.89,1267.9,733.68Z"/>
+    </clipPath>
+    <clipPath id="clippath-58">
+      <path class="cls-1" d="M1295.03,735.28l-18.54,29.54c-2.62-.16-4.91-.3-7.04-.43-2.13-.13-4.09-.25-6.06-.37s-3.92-.23-6.05-.36c-2.12-.12-4.41-.26-7.02-.41l17.58-29.57c2.71.16,5.08.3,7.28.42s4.24.25,6.27.37c2.04.12,4.07.24,6.28.37C1289.93,734.98,1292.31,735.12,1295.03,735.28Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-29" x1="1272.67" y1="764.82" x2="1272.67" y2="733.68" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-59">
+      <path class="cls-1" d="M1240.86,819.65l-17.54,28.03q-3.97-13.76-7.84-27.22t-7.59-26.35-7.35-25.5-7.11-24.69l15.34-29.87q3.77,12.41,7.63,25.09,3.9,12.82,7.88,25.93,4.03,13.26,8.15,26.82Q1236.6,805.61,1240.86,819.65Z"/>
+    </clipPath>
+    <clipPath id="clippath-60">
+      <path class="cls-1" d="M1237.49,855.54l-17.8,27.3q-1.32-4.74-2.64-9.45t-2.61-9.33-2.59-9.24-2.55-9.13l16.99-28.07q1.37,4.64,2.75,9.31,1.39,4.7,2.79,9.43,1.4,4.75,2.81,9.53Q1236.06,850.7,1237.49,855.54Z"/>
+    </clipPath>
+    <clipPath id="clippath-61">
+      <path class="cls-1" d="M1313.82,869.79l-20.8,26.99q-9.24-1.86-18.45-3.66t-18.37-3.54-18.29-3.43-18.22-3.31l17.8-27.3q9.47,1.67,18.96,3.39,9.51,1.72,19.04,3.5,9.54,1.78,19.12,3.62Q1304.2,867.89,1313.82,869.79Z"/>
+    </clipPath>
+    <clipPath id="clippath-62">
+      <path class="cls-1" d="M1147.99,841.31l-14.35,27.6q-4.96-21.44-9.76-42.16-4.71-20.37-9.28-40.07-4.48-19.39-8.83-38.15-4.28-18.47-8.42-36.36l11.7-30.33q4.43,18.15,9.01,36.89,4.65,19.06,9.47,38.77,4.89,20.05,9.96,40.81Q1142.65,819.43,1147.99,841.31Z"/>
+    </clipPath>
+    <clipPath id="clippath-63">
+      <path class="cls-1" d="M1192.42,848.03l-16.04,27.46q-5.36-.86-10.72-1.7t-10.69-1.66-10.68-1.63-10.65-1.59l14.35-27.6q5.53.81,11.07,1.63,5.55.82,11.1,1.66,5.56.84,11.12,1.7Q1186.85,847.16,1192.42,848.03Z"/>
+    </clipPath>
+    <clipPath id="clippath-64">
+      <path class="cls-1" d="M1063.51,709.88l-10.36,29.93c-1.28-.03-2.39-.05-3.43-.08s-1.99-.05-2.95-.07c-.95-.02-1.91-.04-2.94-.07s-2.15-.05-3.43-.08l9.91-29.93c1.32.03,2.48.05,3.55.08,1.07.02,2.06.04,3.05.07s1.98.04,3.05.07S1062.19,709.85,1063.51,709.88Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-30" x1="1051.96" y1="739.81" x2="1051.96" y2="709.58" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-65">
+      <path class="cls-1" d="M1069.61,738.99l-10.77,29.48q-.72-3.64-1.44-7.26t-1.43-7.2-1.42-7.13-1.4-7.07l10.36-29.93q.75,3.58,1.51,7.17.75,3.61,1.51,7.25.77,3.64,1.53,7.31Q1068.83,735.29,1069.61,738.99Z"/>
+    </clipPath>
+    <clipPath id="clippath-66">
+      <path class="cls-1" d="M1110.1,741.02l-12.19,29.45q-4.89-.27-9.78-.52t-9.77-.51-9.76-.49-9.76-.48l10.77-29.48q5.05.24,10.11.49,5.05.24,10.11.5,5.07.25,10.13.51Q1105.03,740.75,1110.1,741.02Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-31" x1="1084.47" y1="770.47" x2="1084.47" y2="738.99" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-67">
+      <path class="cls-1" d="M1082.54,800.73l-11.65,28.4q-.78-3.93-1.56-7.84t-1.54-7.76-1.53-7.69-1.51-7.61l11.19-28.97q.81,3.86,1.63,7.75.82,3.9,1.64,7.83.82,3.94,1.65,7.91Q1081.7,796.73,1082.54,800.73Z"/>
+    </clipPath>
+    <clipPath id="clippath-68">
+      <path class="cls-1" d="M1031.51,826.98l-9.97,27.89q-3.2-19.37-6.3-38.14-3.06-18.49-6.02-36.43-2.92-17.66-5.75-34.81-2.79-16.9-5.5-33.32l8.26-30.33q2.9,16.65,5.89,33.8,3.03,17.42,6.16,35.38,3.18,18.25,6.46,37.07Q1028.07,807.22,1031.51,826.98Z"/>
+    </clipPath>
+    <clipPath id="clippath-69">
+      <path class="cls-1" d="M1133.21,839.22l-13.78,27.64q-12.33-1.7-24.61-3.31t-24.52-3.1-24.42-2.9-24.34-2.68l9.97-27.89q12.63,1.32,25.28,2.74,12.67,1.43,25.37,2.96,12.72,1.53,25.47,3.16Q1120.4,837.48,1133.21,839.22Z"/>
+    </clipPath>
+    <clipPath id="clippath-70">
+      <path class="cls-1" d="M912.57,707.24l-5.22,29.97c-1.27-.02-2.38-.03-3.41-.04s-1.99-.03-2.94-.04-1.9-.02-2.93-.03c-1.03-.01-2.14-.02-3.41-.04l4.77-29.97c1.32.01,2.46.03,3.53.04s2.05.02,3.04.03,1.97.02,3.04.04S911.26,707.22,912.57,707.24Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-32" x1="903.62" y1="737.21" x2="903.62" y2="707.09" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-71">
+      <path class="cls-1" d="M915.38,733.51l-5.4,29.57q-.34-3.28-.67-6.55t-.66-6.49-.65-6.44-.65-6.39l5.22-29.97q.35,3.23.69,6.48.35,3.26.7,6.54.36,3.29.71,6.6Q915.02,730.18,915.38,733.51Z"/>
+    </clipPath>
+    <clipPath id="clippath-72">
+      <path class="cls-1" d="M955.44,734.59l-6.79,29.55q-4.84-.14-9.67-.28t-9.67-.28-9.67-.25-9.66-.25l5.4-29.57q5.01.12,10.01.25,5.01.13,10.01.26,5.01.14,10.02.28Q950.43,734.44,955.44,734.59Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-33" x1="932.71" y1="764.14" x2="932.71" y2="733.51" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-73">
+      <path class="cls-1" d="M921.32,788.92l-5.81,28.62q-.36-3.52-.71-7.01t-.71-6.96-.7-6.89-.7-6.84l5.6-29.12q.37,3.47.75,6.96.37,3.5.75,7.02.38,3.53.76,7.08Q920.93,785.34,921.32,788.92Z"/>
+    </clipPath>
+    <clipPath id="clippath-74">
+      <path class="cls-1" d="M867.88,815.22l-3.96,28.12q-1.19-17.69-2.34-34.88-1.14-16.95-2.25-33.43-1.09-16.26-2.15-32.07-1.05-15.6-2.07-30.79l3.33-30.33q1.08,15.4,2.21,31.24,1.13,16.06,2.3,32.58,1.19,16.76,2.41,34.01Q866.6,797.18,867.88,815.22Z"/>
+    </clipPath>
+    <clipPath id="clippath-75">
+      <path class="cls-1" d="M967.04,821.16l-7.59,28q-11.98-.92-23.95-1.75t-23.9-1.56-23.85-1.36-23.83-1.15l3.96-28.12q12.36.53,24.72,1.17,12.38.65,24.76,1.39,12.4.74,24.81,1.59Q954.59,820.21,967.04,821.16Z"/>
+    </clipPath>
+    <clipPath id="clippath-76">
+      <path class="cls-1" d="M811.53,813.48l-1.91,28.16q-.56-17.45-1.11-34.4-.55-16.73-1.08-32.99-.52-16.05-1.03-31.66-.5-15.41-.98-30.42l1.61-30.33q.52,15.22,1.05,30.86.54,15.85,1.1,32.16.57,16.54,1.15,33.57Q810.92,795.7,811.53,813.48Z"/>
+    </clipPath>
+    <clipPath id="clippath-77">
+      <path class="cls-1" d="M853.73,814.67l-3.44,28.13q-5.09-.18-10.17-.34t-10.17-.3-10.16-.28-10.17-.24l1.91-28.16q5.28.12,10.55.25,5.27.14,10.55.28,5.27.15,10.55.31Q848.45,814.49,853.73,814.67Z"/>
+    </clipPath>
+    <clipPath id="clippath-78">
+      <path class="cls-1" d="M755.61,681.84l.11,30.33q0,2.98-.02,5.97t0,6.01-.02,6.06-.01,6.1l-.12-29.98q.01-3.11.02-6.2,0-3.08.01-6.14,0-3.06.01-6.1Q755.6,684.86,755.61,681.84Z"/>
+    </clipPath>
+    <clipPath id="clippath-79">
+      <path class="cls-1" d="M755.55,706.33l.12,29.98c-1.26,0-2.37,0-3.39,0s-1.97.01-2.91.01-1.89,0-2.91,0c-1.02,0-2.13,0-3.38,0l-.56-29.98c1.3,0,2.44,0,3.5,0s2.04,0,3.01,0,1.96,0,3.02,0S754.25,706.33,755.55,706.33Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-34" x1="749.09" y1="736.33" x2="749.09" y2="706.33" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-80">
+      <path class="cls-1" d="M703.24,706.45l1.89,29.98c-1.26,0-2.37.01-3.39.02s-1.97,0-2.91.01-1.89.01-2.91.02-2.13,0-3.39.01l-2.33-29.98c1.31,0,2.45,0,3.51-.01s2.03-.01,3.01-.02,1.95,0,3.01-.01S701.93,706.45,703.24,706.45Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-35" x1="697.66" y1="736.49" x2="697.66" y2="706.45" xlink:href="#linear-gradient-7"/>
+    <clipPath id="clippath-81">
+      <path class="cls-1" d="M742.52,706.34l.56,29.99q-.1,9.24-.21,18.62t-.21,19.09-.21,19.55-.22,20.06l-.62-28.7q.12-10.29.24-20.41.12-10.03.23-19.89.11-9.78.22-19.39Q742.41,715.72,742.52,706.34Z"/>
+    </clipPath>
+    <clipPath id="clippath-82">
+      <path class="cls-1" d="M797.51,813.24l-1.4,28.16q-4.39-.05-8.78-.09t-8.77-.07-8.78-.04-8.77-.02q-9.16,0-18.32.06-9.15.06-18.31.18-9.16.12-18.33.3-9.16.18-18.34.42l-2.67-28.15q9.51-.24,19.03-.42,9.5-.19,19.01-.31,9.5-.12,19-.18,9.51-.06,19.01-.06,4.55,0,9.1.01,4.55.02,9.11.05,4.55.02,9.1.07Q792.96,813.19,797.51,813.24Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-36" x1="827.67" y1="909.77" x2="827.67" y2="862.36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#071510"/>
+      <stop offset="1" stop-color="#9e4c00"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-37" x1="855.75" y1="930.74" x2="855.75" y2="883.94" xlink:href="#linear-gradient-36"/>
+    <linearGradient id="linear-gradient-38" x1="617.86" y1="909.77" x2="617.86" y2="862.36" xlink:href="#linear-gradient-36"/>
+    <linearGradient id="linear-gradient-39" x1="762.2" y1="909.77" x2="762.2" y2="862.36" xlink:href="#linear-gradient-36"/>
+    <linearGradient id="linear-gradient-40" x1="668.21" y1="952.28" x2="668.21" y2="906.13" xlink:href="#linear-gradient-36"/>
+    <linearGradient id="linear-gradient-41" x1="708.55" y1="952.28" x2="708.55" y2="906.13" xlink:href="#linear-gradient-36"/>
+    <linearGradient id="linear-gradient-42" x1="687.4" y1="959.36" x2="687.4" y2="928.96" xlink:href="#linear-gradient-36"/>
+    <clipPath id="clippath-94">
+      <path class="cls-1" d="M1310.59,866.96c-1.18-.98-1.93-1.3-3.51-1.51,0,0-.77-2.29-1.55-4.58-3.46-10.28-6.94-20.54-9.42-27.93l3.77-4.46q5.18,15.37,10.39,30.79,1.77,5.23,3.55,10.53L1310.59,866.96Z"/>
+    </clipPath>
+    <clipPath id="clippath-173">
+      <path class="cls-1" d="M171.6,836.95c-.38.34-.95.85-1.11,1.61-.1.53-.04.96.08,1.62.09.49.13.72.16,1.09,0,0-.5.08-.98.17l-.84-4.93c1.22-.21,2.54-.44,4.04-.69C172.95,835.82,171.6,836.95,171.6,836.95Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-43" x1="742.4" y1="913.63" x2="742.4" y2="681.84" gradientUnits="userSpaceOnUse">
+      <stop offset=".47" stop-color="#e0a741"/>
+      <stop offset=".66" stop-color="#ffb955"/>
+      <stop offset="1" stop-color="#e0a741"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-44" x1="833.59" y1="952.45" x2="833.59" y2="841.37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff4c6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-45" x1="685.39" x2="685.39" xlink:href="#linear-gradient-44"/>
+    <linearGradient id="linear-gradient-46" x1="833.78" y1="982.08" x2="833.78" y2="952.45" xlink:href="#linear-gradient-44"/>
+    <linearGradient id="linear-gradient-47" x1="630.93" y1="982.08" x2="630.93" y2="952.45" xlink:href="#linear-gradient-44"/>
+    <linearGradient id="linear-gradient-48" x1="742.39" y1="982.08" x2="742.39" y2="952.45" xlink:href="#linear-gradient-44"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <polygon class="cls-147" points="637.17 203.35 563.87 203.35 624.86 336.2 637.17 203.35"/>
+      <polygon class="cls-147" points="874.26 203.35 947.55 203.35 886.56 336.2 874.26 203.35"/>
+      <g>
+        <polygon class="cls-2" points="784 73.54 727.37 73.54 728.38 28.74 782.99 28.74 784 73.54"/>
+        <polygon class="cls-156" points="789.54 31.12 721.84 31.12 742.43 0 768.94 0 789.54 31.12"/>
+        <polygon class="cls-151" points="721.84 31.12 722.75 36.99 788.49 36.99 789.54 31.12 721.84 31.12"/>
+        <path class="cls-15" d="M754.73,56.91c-84.1,0-153.17,64.31-160.74,146.44h321.49C907.91,121.22,838.84,56.91,754.73,56.91Z"/>
+        <g>
+          <polygon class="cls-152" points="1015.76 640.8 227.98 640.8 302.66 336.11 1208.66 336.11 1283.25 640.8 1015.76 640.8"/>
+          <polygon class="cls-16" points="881.17 640.8 500.96 640.8 537 336.11 974.27 336.11 1010.27 640.8 881.17 640.8"/>
+          <polygon class="cls-2" points="981.2 305.16 1032.67 305.16 1071.96 630.93 1016.98 630.93 981.2 305.16"/>
+          <polygon class="cls-2" points="530.67 305.16 479.2 305.16 439.92 630.93 494.9 630.93 530.67 305.16"/>
+          <polygon class="cls-152" points="981.2 305.16 971.66 314.94 1007.23 640.8 1016.98 630.93 981.2 305.16"/>
+          <polygon class="cls-2" points="302.92 336.11 220.59 336.11 155.61 630.93 242.29 630.93 302.92 336.11"/>
+          <polygon class="cls-152" points="302.92 336.11 310.93 345.89 253.86 640.8 242.29 630.93 302.92 336.11"/>
+          <polygon class="cls-2" points="1208.54 336.11 1300.7 336.11 1371.32 630.93 1274.81 630.93 1208.54 336.11"/>
+          <polygon class="cls-152" points="1208.54 336.11 1197.23 345.89 1263.24 640.8 1274.81 630.93 1208.54 336.11"/>
+          <polygon class="cls-152" points="530.67 305.16 540.21 314.94 504.64 640.8 494.9 630.93 530.67 305.16"/>
+          <polygon class="cls-152" points="675.63 372.09 561.86 372.09 531.92 638.51 645.69 638.51 675.63 372.09"/>
+          <polygon class="cls-2" points="682.31 382.71 667.58 357.8 574.14 357.8 552.29 382.71 580.76 382.71 588.15 374.78 650.24 374.78 655.14 382.71 682.31 382.71"/>
+          <polygon class="cls-152" points="831.9 372.09 945.67 372.09 975.61 638.51 861.84 638.51 831.9 372.09"/>
+          <polygon class="cls-2" points="825.22 382.71 839.95 357.8 933.39 357.8 955.24 382.71 926.77 382.71 919.38 374.78 857.29 374.78 852.39 382.71 825.22 382.71"/>
+          <polygon class="cls-2" points="323.12 351.94 457.92 351.94 448.48 410.98 312.41 410.98 323.12 351.94"/>
+          <polygon class="cls-16" points="297.26 410.98 466.44 410.98 464.35 428.34 293.98 428.34 297.26 410.98"/>
+          <polygon class="cls-2" points="265.9 577.06 253.86 640.8 439.92 641.19 446.41 577.06 265.9 577.06"/>
+          <polygon class="cls-2" points="304.09 577.06 329.19 428.34 351.78 428.34 327.93 577.06 304.09 577.06"/>
+          <polygon class="cls-2" points="372.38 577.06 397.48 428.34 420.08 428.34 396.23 577.06 372.38 577.06"/>
+          <polygon class="cls-103" points="268.19 640.83 278.85 592.94 312.41 592.94 304.09 641.19 268.19 640.83"/>
+          <polygon class="cls-103" points="323.89 640.83 334.55 592.94 368.11 592.94 359.79 641.19 323.89 640.83"/>
+          <polygon class="cls-103" points="379.59 640.83 390.25 592.94 423.81 592.94 415.49 641.19 379.59 640.83"/>
+          <polygon class="cls-2" points="1188.9 351.94 1054.09 351.94 1063.54 410.98 1199.61 410.98 1188.9 351.94"/>
+          <polygon class="cls-16" points="1214.76 410.98 1045.58 410.98 1047.67 428.34 1218.04 428.34 1214.76 410.98"/>
+          <polygon class="cls-2" points="1246.12 577.06 1258.16 640.8 1072.1 641.19 1065.6 577.06 1246.12 577.06"/>
+          <polygon class="cls-2" points="1207.93 577.06 1182.83 428.34 1160.23 428.34 1184.08 577.06 1207.93 577.06"/>
+          <polygon class="cls-2" points="1139.64 577.06 1114.54 428.34 1091.94 428.34 1115.79 577.06 1139.64 577.06"/>
+          <polygon class="cls-103" points="1243.83 640.83 1233.17 592.94 1199.61 592.94 1207.93 641.19 1243.83 640.83"/>
+          <polygon class="cls-103" points="1188.13 640.83 1177.47 592.94 1143.91 592.94 1152.23 641.19 1188.13 640.83"/>
+          <polygon class="cls-103" points="1132.43 640.83 1121.77 592.94 1088.21 592.94 1096.53 641.19 1132.43 640.83"/>
+        </g>
+        <g>
+          <polygon class="cls-2" points="820.2 356.14 624.84 356.14 635.32 198.7 876.05 198.7 886.54 356.14 820.2 356.14"/>
+          <polygon class="cls-152" points="812.31 356.14 640.83 356.14 650.04 224.73 861.33 224.73 870.54 356.14 812.31 356.14"/>
+          <polygon class="cls-2" points="783.59 285.94 726.95 285.94 727.97 241.13 782.57 241.13 783.59 285.94"/>
+          <polygon class="cls-2" points="793.81 308.34 716.73 308.34 718.11 263.53 792.43 263.53 793.81 308.34"/>
+          <polygon class="cls-156" points="789.12 243.52 721.42 243.52 742.02 212.4 768.52 212.4 789.12 243.52"/>
+          <polygon class="cls-151" points="721.42 243.52 722.34 249.39 788.08 249.39 789.12 243.52 721.42 243.52"/>
+        </g>
+        <g>
+          <polygon class="cls-152" points="1373.7 584.05 1243.16 584.05 1297.07 528.84 1373.7 584.05"/>
+          <polygon class="cls-150" points="1275.22 642.13 1363.64 642.13 1352.18 584.05 1263.76 584.05 1275.22 642.13"/>
+          <polygon class="cls-152" points="1314.87 642.13 1323.99 642.13 1312.53 584.05 1303.41 584.05 1314.87 642.13"/>
+          <polygon class="cls-152" points="1341.32 642.13 1350.44 642.13 1338.98 584.05 1329.86 584.05 1341.32 642.13"/>
+          <polygon class="cls-152" points="1288.42 642.13 1297.54 642.13 1286.08 584.05 1276.96 584.05 1288.42 642.13"/>
+        </g>
+        <g>
+          <polygon class="cls-152" points="815.41 379.75 694.06 379.75 697.71 324.13 811.76 324.13 815.41 379.75"/>
+          <polygon class="cls-2" points="700.78 324.13 689.44 324.13 683.77 484.32 695.11 484.32 700.78 324.13"/>
+          <polygon class="cls-2" points="734.04 324.13 722.7 324.13 719.87 484.32 731.21 484.32 734.04 324.13"/>
+          <polygon class="cls-2" points="809.8 324.13 821.14 324.13 826.81 484.32 815.47 484.32 809.8 324.13"/>
+          <polygon class="cls-2" points="776.54 324.13 787.88 324.13 790.72 484.32 779.38 484.32 776.54 324.13"/>
+          <polygon class="cls-2" points="695.47 324.13 621.54 324.13 609.85 484.32 683.78 484.32 695.47 324.13"/>
+          <polygon class="cls-152" points="690.15 346.8 635.84 346.8 627.26 475.7 681.57 475.7 690.15 346.8"/>
+          <polygon class="cls-16" points="693.57 351.94 686 339.89 641.4 339.89 631.5 351.94 645.09 351.94 648.45 348.11 678.09 348.11 680.6 351.94 693.57 351.94"/>
+          <polygon class="cls-2" points="815.9 324.13 889.83 324.13 901.52 484.32 827.59 484.32 815.9 324.13"/>
+          <polygon class="cls-152" points="821.22 346.8 875.53 346.8 884.11 475.7 829.81 475.7 821.22 346.8"/>
+          <polygon class="cls-16" points="817.8 351.94 825.37 339.89 869.97 339.89 879.87 351.94 866.28 351.94 862.92 348.11 833.28 348.11 830.77 351.94 817.8 351.94"/>
+          <path class="cls-103" d="M717.68,379.75h-15.12l1.64-39.93c.15-3.6,3.48-6.5,7.45-6.5h0c3.96,0,7.11,2.9,7.02,6.5L717.68,379.75Z"/>
+          <path class="cls-103" d="M792.46,379.75h15.12s-1.64-39.93-1.64-39.93c-.15-3.6-3.48-6.5-7.45-6.5h0c-3.96,0-7.11,2.9-7.02,6.5L792.46,379.75Z"/>
+          <rect class="cls-2" x="733.61" y="326.97" width="43.37" height="52.12" rx="21.68" ry="21.68"/>
+        </g>
+        <g>
+          <polygon class="cls-152" points="140.72 582.72 271.26 582.72 217.35 527.51 140.72 582.72"/>
+          <polygon class="cls-150" points="239.21 640.8 150.79 640.8 162.25 582.72 250.67 582.72 239.21 640.8"/>
+          <polygon class="cls-152" points="199.56 640.8 190.44 640.8 201.9 582.72 211.02 582.72 199.56 640.8"/>
+          <polygon class="cls-152" points="173.11 640.8 163.99 640.8 175.45 582.72 184.57 582.72 173.11 640.8"/>
+          <polygon class="cls-152" points="226.01 640.8 216.89 640.8 228.35 582.72 237.47 582.72 226.01 640.8"/>
+        </g>
+        <rect class="cls-103" x="740.9" y="335.72" width="28.79" height="34.61" rx="14.4" ry="14.4"/>
+        <polygon class="cls-2" points="621.54 324.13 622.37 313.52 755.3 266.82 887.55 313.33 889.83 324.13 621.54 324.13"/>
+        <polygon class="cls-152" points="646.34 314.3 755.69 277.42 858.71 314.3 646.34 314.3"/>
+        <rect class="cls-103" x="746.91" y="289.57" width="17.55" height="17.55" transform="translate(432.3 -446.97) rotate(45)"/>
+        <polygon class="cls-16" points="646.34 314.3 755.69 277.42 858.71 314.3 845.03 314.3 755.69 282.09 658.83 314.3 646.34 314.3"/>
+        <g>
+          <polygon class="cls-2" points="631.5 193.14 656.08 193.14 654.34 224.73 628.83 224.73 631.5 193.14"/>
+          <polygon class="cls-16" points="628.83 224.73 632.86 235.66 633.18 230.89 656.08 230.89 654.34 224.73 628.83 224.73"/>
+          <polygon class="cls-152" points="656.08 193.14 658.05 202.62 656.08 230.89 654.34 224.73 656.08 193.14"/>
+        </g>
+        <g>
+          <polygon class="cls-152" points="388.28 577.12 518.82 577.12 464.9 521.92 388.28 577.12"/>
+          <polygon class="cls-150" points="486.76 635.2 398.34 635.2 409.8 577.12 498.22 577.12 486.76 635.2"/>
+          <polygon class="cls-152" points="447.11 635.2 437.99 635.2 449.45 577.12 458.57 577.12 447.11 635.2"/>
+          <polygon class="cls-152" points="420.66 635.2 411.54 635.2 423 577.12 432.12 577.12 420.66 635.2"/>
+          <polygon class="cls-152" points="473.56 635.2 464.44 635.2 475.9 577.12 485.02 577.12 473.56 635.2"/>
+        </g>
+        <g>
+          <polygon class="cls-2" points="879.79 193.14 855.22 193.14 856.96 224.73 882.47 224.73 879.79 193.14"/>
+          <polygon class="cls-16" points="882.47 224.73 878.44 235.66 878.12 230.89 855.22 230.89 856.96 224.73 882.47 224.73"/>
+          <polygon class="cls-152" points="855.22 193.14 853.25 202.62 855.22 230.89 856.96 224.73 855.22 193.14"/>
+        </g>
+        <g>
+          <polygon class="cls-154" points="505.5 672.71 437.13 630.93 159 630.93 146.06 638.84 143.88 645.79 139.02 645.79 134.45 650.95 128.08 649.83 90.64 672.71 505.5 672.71"/>
+          <polygon class="cls-105" points="496.16 683.42 99.98 683.42 90.64 672.71 505.5 672.71 496.16 683.42"/>
+        </g>
+        <polygon class="cls-156" points="666.39 199.51 622.18 199.51 638.68 179.19 655.99 179.19 666.39 199.51"/>
+        <polygon class="cls-151" points="622.18 199.51 624.62 203.35 666.39 203.35 666.39 199.51 622.18 199.51"/>
+        <polygon class="cls-156" points="846.74 199.51 890.95 199.51 874.44 179.19 857.13 179.19 846.74 199.51"/>
+        <polygon class="cls-151" points="890.95 199.51 888.51 203.35 846.74 203.35 846.74 199.51 890.95 199.51"/>
+        <g>
+          <polygon class="cls-152" points="471.53 577.12 602.08 577.12 548.16 521.92 471.53 577.12"/>
+          <polygon class="cls-150" points="570.02 635.2 481.6 635.2 493.06 577.12 581.48 577.12 570.02 635.2"/>
+          <polygon class="cls-152" points="530.37 635.2 521.25 635.2 532.71 577.12 541.83 577.12 530.37 635.2"/>
+          <polygon class="cls-152" points="503.92 635.2 494.8 635.2 506.26 577.12 515.38 577.12 503.92 635.2"/>
+          <polygon class="cls-152" points="556.82 635.2 547.7 635.2 559.16 577.12 568.28 577.12 556.82 635.2"/>
+        </g>
+        <g>
+          <polygon class="cls-152" points="1122.77 575.07 992.22 575.07 1046.14 519.86 1122.77 575.07"/>
+          <polygon class="cls-150" points="1024.28 633.15 1112.7 633.15 1101.24 575.07 1012.82 575.07 1024.28 633.15"/>
+          <polygon class="cls-152" points="1063.93 633.15 1073.05 633.15 1061.59 575.07 1052.47 575.07 1063.93 633.15"/>
+          <polygon class="cls-152" points="1090.38 633.15 1099.5 633.15 1088.04 575.07 1078.92 575.07 1090.38 633.15"/>
+          <polygon class="cls-152" points="1037.48 633.15 1046.6 633.15 1035.14 575.07 1026.02 575.07 1037.48 633.15"/>
+        </g>
+        <g>
+          <polygon class="cls-105" points="644.26 683.42 357.67 683.42 352.24 668.5 649.69 668.5 644.26 683.42"/>
+          <polygon class="cls-19" points="649.69 668.5 597.34 612.74 404.59 612.74 394.95 623.01 392.83 632.13 389.42 632.13 385.73 638.98 381.36 637.49 352.24 668.5 649.69 668.5"/>
+        </g>
+        <g>
+          <polygon class="cls-154" points="1030.68 672.71 1099.05 630.93 1377.18 630.93 1390.12 638.84 1392.29 645.79 1397.16 645.79 1401.73 650.95 1408.1 649.83 1445.54 672.71 1030.68 672.71"/>
+          <polygon class="cls-105" points="1040.02 683.42 1436.2 683.42 1445.54 672.71 1030.68 672.71 1040.02 683.42"/>
+        </g>
+        <g>
+          <polygon class="cls-152" points="1039.51 575.07 908.96 575.07 962.88 519.86 1039.51 575.07"/>
+          <polygon class="cls-150" points="941.02 633.15 1029.44 633.15 1017.98 575.07 929.56 575.07 941.02 633.15"/>
+          <polygon class="cls-152" points="980.67 633.15 989.79 633.15 978.33 575.07 969.21 575.07 980.67 633.15"/>
+          <polygon class="cls-152" points="1007.12 633.15 1016.24 633.15 1004.78 575.07 995.66 575.07 1007.12 633.15"/>
+          <polygon class="cls-152" points="954.22 633.15 963.34 633.15 951.88 575.07 942.76 575.07 954.22 633.15"/>
+        </g>
+        <g>
+          <polygon class="cls-2" points="901.84 588.3 607.48 588.3 616.33 467.38 892.99 467.38 901.84 588.3"/>
+          <polygon class="cls-152" points="788.92 588.3 720.39 588.3 722.45 467.38 786.86 467.38 788.92 588.3"/>
+          <polygon class="cls-16" points="726.87 588.3 713.91 588.3 716.19 476.03 728.42 476.03 726.87 588.3"/>
+          <path class="cls-103" d="M769.18,588.3h-29.05l.63-86.74c.06-7.82,6.28-14.12,13.9-14.12h0c7.62,0,13.84,6.3,13.9,14.12L769.18,588.3Z"/>
+          <path class="cls-103" d="M837.72,588.3h-29.06l-2.33-77.65c-.21-7,5.8-12.64,13.42-12.64h0c7.62,0,14.06,5.64,14.38,12.64L837.72,588.3Z"/>
+          <path class="cls-103" d="M880.03,588.3h-29.05l-4.16-77.65c-.37-7,5.5-12.64,13.12-12.64h0c7.62,0,14.19,5.64,14.68,12.64L880.03,588.3Z"/>
+          <path class="cls-103" d="M658.34,588.3h-29.05l5.41-77.65c.49-7,7.06-12.64,14.68-12.64h0c7.62,0,13.49,5.64,13.12,12.64L658.34,588.3Z"/>
+          <path class="cls-103" d="M700.65,588.3h-29.05l3.58-77.65c.33-7,6.76-12.64,14.38-12.64h0c7.62,0,13.63,5.64,13.42,12.64L700.65,588.3Z"/>
+          <polygon class="cls-16" points="795.4 588.3 782.44 588.3 780.89 476.03 793.13 476.03 795.4 588.3"/>
+          <polygon class="cls-156" points="917.07 467.38 592.25 467.38 633.09 400.18 876.22 400.18 917.07 467.38"/>
+          <polygon class="cls-156" points="861.36 434.88 647.96 434.88 689.85 375.56 819.46 375.56 861.36 434.88"/>
+          <polygon class="cls-2" points="797.15 465.47 712.16 465.47 713.68 416.12 795.63 416.12 797.15 465.47"/>
+          <polygon class="cls-156" points="815.33 479.13 693.99 479.13 722.84 444.95 786.48 444.95 815.33 479.13"/>
+          <polygon class="cls-156" points="819.69 417.59 689.63 417.59 729.2 357.8 780.12 357.8 819.69 417.59"/>
+          <polygon class="cls-151" points="647.96 434.88 651.63 447.89 712.63 447.89 712.63 434.88 647.96 434.88"/>
+          <polygon class="cls-151" points="861.2 434.88 857.52 447.89 796.53 447.89 796.21 434.88 861.2 434.88"/>
+          <polygon class="cls-12" points="647.96 434.88 653.41 407.99 671.6 400.18 647.96 434.88"/>
+          <polygon class="cls-12" points="861.36 434.88 837.72 400.18 858.75 409.01 861.36 434.88"/>
+          <polygon class="cls-151" points="689.63 417.59 691.39 428.87 817.68 428.87 819.69 417.59 689.63 417.59"/>
+          <polygon class="cls-12" points="689.63 417.59 717.88 374.9 692.13 394.85 689.63 417.59"/>
+          <polygon class="cls-12" points="819.54 417.59 791.28 374.9 817.04 394.85 819.54 417.59"/>
+        </g>
+        <g>
+          <polygon class="cls-105" points="891.92 683.42 1178.51 683.42 1183.94 668.5 886.49 668.5 891.92 683.42"/>
+          <polygon class="cls-19" points="886.49 668.5 938.84 612.74 1131.59 612.74 1141.23 623.01 1143.35 632.13 1146.76 632.13 1150.45 638.98 1154.82 637.49 1183.94 668.5 886.49 668.5"/>
+        </g>
+        <g>
+          <polygon class="cls-11" points="1021.38 663.69 949.11 588.3 560.21 588.3 545.57 603.57 545.57 616.57 538.97 616.57 535.07 625.99 526.02 623.96 487.93 663.69 1021.38 663.69"/>
+          <g>
+            <polygon class="cls-2" points="911.81 663.69 597.51 663.69 603.25 642.77 906.07 642.77 911.81 663.69"/>
+            <polygon class="cls-2" points="886.13 642.77 623.19 642.77 627.82 623.34 881.49 623.34 886.13 642.77"/>
+            <polygon class="cls-2" points="858.85 623.34 650.47 623.34 654.01 605.22 855.3 605.22 858.85 623.34"/>
+            <polygon class="cls-2" points="834.16 605.22 675.16 605.22 677.78 588.3 831.54 588.3 834.16 605.22"/>
+          </g>
+          <g>
+            <polygon class="cls-105" points="1004.23 681.1 505.09 681.1 487.93 663.69 1021.38 663.69 1004.23 681.1"/>
+            <polygon class="cls-155" points="901.7 681.1 607.61 681.1 597.51 663.69 911.81 663.69 901.7 681.1"/>
+          </g>
+          <rect class="cls-10" x="618.2" y="633.35" width="272.91" height="9.42"/>
+          <rect class="cls-9" x="625.11" y="616.57" width="259.1" height="9.42"/>
+          <rect class="cls-6" x="650.47" y="597.72" width="208.39" height="9.42"/>
+          <polygon class="cls-155" points="554.04 604.85 561.6 594.07 588.97 594.07 582.04 602.44 564.2 602.44 562.46 604.85 554.04 604.85"/>
+          <polygon class="cls-155" points="561.72 612.74 566.43 604.85 575.97 608.79 561.72 612.74"/>
+          <polygon class="cls-7" points="537.76 663.69 551.68 673.27 558.88 663.69 537.76 663.69"/>
+          <polygon class="cls-105" points="537.76 663.69 549.81 650.12 558.88 663.69 548.32 667.17 537.76 663.69"/>
+          <polygon class="cls-155" points="554.85 648.15 560.06 653.65 568.59 648.15 561.72 643.5 554.85 648.15"/>
+        </g>
+        <polygon class="cls-2" points="314.86 265.88 237.27 265.88 220.7 336.2 302.92 336.2 314.86 265.88"/>
+        <polygon class="cls-152" points="314.86 265.88 332.54 277.87 321.94 347.89 302.92 336.2 314.86 265.88"/>
+        <polygon class="cls-151" points="592.25 467.38 613.97 499.61 615.47 479.13 693.99 479.13 703.91 467.38 592.25 467.38"/>
+        <polygon class="cls-151" points="693.99 479.13 696.71 489.51 811.31 489.51 815.33 479.13 693.99 479.13"/>
+        <polygon class="cls-151" points="917.07 467.38 805.41 467.38 815.33 479.13 894.02 479.13 894.88 493.26 917.07 467.38"/>
+        <polygon class="cls-151" points="718.83 420.75 726.77 410.01 741.6 415.38 745.46 413.02 753.62 418.6 718.83 420.75"/>
+        <polygon class="cls-156" points="723.25 419.49 731.36 425.12 740.87 420.75 744.16 423.23 749.19 418.88 723.25 419.49"/>
+        <polygon class="cls-2" points="494.9 307.35 500.96 262.61 519.55 262.61 514.69 309.95 494.9 307.35"/>
+        <polygon class="cls-152" points="519.55 262.61 526.44 273.44 524.38 305.16 515.18 305.16 519.55 262.61"/>
+        <polygon class="cls-2" points="328.02 205.96 250.43 205.96 235.66 259.5 317.88 259.5 328.02 205.96"/>
+        <polygon class="cls-152" points="328.02 205.96 345.7 217.95 336.89 271.19 317.88 259.5 328.02 205.96"/>
+        <polygon class="cls-156" points="340.69 207.61 237.97 207.61 289.89 162.58 330.1 162.58 340.69 207.61"/>
+        <polygon class="cls-151" points="237.97 207.61 241.08 216.1 338.13 216.1 340.69 207.61 237.97 207.61"/>
+        <path class="cls-103" d="M276.18,274.36h0c-14.65,0-28.85,10.29-31.7,22.98l-7.25,32.25h53.09s7.24-32.25,7.24-32.25C300.42,284.65,290.84,274.36,276.18,274.36Z"/>
+        <polygon class="cls-2" points="237.27 265.88 227.98 248.38 327.93 248.38 314.86 265.88 237.27 265.88"/>
+        <polygon class="cls-152" points="327.93 248.38 351.78 271.07 332.54 277.87 314.86 265.88 327.93 248.38"/>
+        <polygon class="cls-156" points="543.55 278.22 474.44 278.22 500.25 246.45 527.3 246.45 543.55 278.22"/>
+        <polygon class="cls-151" points="474.44 278.22 478.26 284.21 543.55 284.21 543.55 278.22 474.44 278.22"/>
+        <polygon class="cls-151" points="330.1 162.58 345.7 183.4 359.24 230.1 340.69 207.61 330.1 162.58"/>
+        <polygon class="cls-151" points="338.13 216.1 326.1 216.1 339.56 231.42 359.24 230.1 340.69 207.61 338.13 216.1"/>
+        <polygon class="cls-152" points="237.97 248.38 240.47 242.05 321.18 242.05 319.99 248.38 237.97 248.38"/>
+        <polygon class="cls-152" points="302.92 336.11 206.44 336.11 217.1 351.94 302.92 351.94 302.92 336.11"/>
+        <polygon class="cls-2" points="1206.64 265.88 1284.22 265.88 1300.79 336.2 1218.57 336.2 1206.64 265.88"/>
+        <polygon class="cls-152" points="1206.64 265.88 1188.95 277.87 1199.56 347.89 1218.57 336.2 1206.64 265.88"/>
+        <polygon class="cls-2" points="1193.48 205.96 1271.06 205.96 1285.84 259.5 1203.61 259.5 1193.48 205.96"/>
+        <polygon class="cls-152" points="1193.48 205.96 1175.79 217.95 1184.6 271.19 1203.61 259.5 1193.48 205.96"/>
+        <polygon class="cls-156" points="1180.8 207.61 1283.53 207.61 1231.61 162.58 1191.39 162.58 1180.8 207.61"/>
+        <polygon class="cls-151" points="1283.53 207.61 1280.41 216.1 1183.36 216.1 1180.8 207.61 1283.53 207.61"/>
+        <path class="cls-103" d="M1245.31,274.36h0c14.66,0,28.85,10.29,31.7,22.98l7.25,32.25h-53.08s-7.25-32.25-7.25-32.25C1221.08,284.65,1230.65,274.36,1245.31,274.36Z"/>
+        <polygon class="cls-2" points="1284.22 265.88 1293.51 248.38 1193.56 248.38 1206.64 265.88 1284.22 265.88"/>
+        <polygon class="cls-152" points="1193.56 248.38 1169.71 271.07 1188.95 277.87 1206.64 265.88 1193.56 248.38"/>
+        <polygon class="cls-151" points="1191.39 162.58 1175.79 183.4 1162.26 230.1 1180.8 207.61 1191.39 162.58"/>
+        <polygon class="cls-151" points="1183.36 216.1 1195.4 216.1 1181.94 231.42 1162.26 230.1 1180.8 207.61 1183.36 216.1"/>
+        <polygon class="cls-152" points="1283.53 248.38 1281.02 242.05 1200.31 242.05 1201.51 248.38 1283.53 248.38"/>
+        <polygon class="cls-152" points="1188.95 336.11 1315.06 336.11 1304.39 351.94 1212.54 351.94 1188.95 336.11"/>
+        <polygon class="cls-151" points="478.26 284.21 489.05 305.16 495.19 305.16 498.08 283.88 478.26 284.21"/>
+        <polygon class="cls-151" points="543.55 278.22 543.55 305.16 524.38 305.16 525.8 282.08 543.55 278.22"/>
+        <g>
+          <polygon class="cls-2" points="1016.68 307.35 1010.62 262.61 992.03 262.61 996.89 309.95 1016.68 307.35"/>
+          <polygon class="cls-152" points="992.03 262.61 985.15 273.44 987.2 305.16 996.4 305.16 992.03 262.61"/>
+          <polygon class="cls-156" points="968.03 278.22 1037.14 278.22 1011.33 246.45 984.28 246.45 968.03 278.22"/>
+          <polygon class="cls-151" points="1037.14 278.22 1033.32 284.21 968.03 284.21 968.03 278.22 1037.14 278.22"/>
+          <polygon class="cls-151" points="1033.32 284.21 1022.53 305.16 1016.39 305.16 1013.5 283.88 1033.32 284.21"/>
+          <polygon class="cls-151" points="968.03 278.22 968.03 305.16 987.2 305.16 985.78 282.08 968.03 278.22"/>
+        </g>
+      </g>
+      <g>
+        <path class="cls-106" d="M0,916.21l27.62-63.33,12.93-2.63,2.65-.53,48.88-114.23-8.45-11.05,22.94-52.6h115.04l8.14,13.63,4.83-13.63h336.34l8.62,39.92-19.36,147.25-8.02.68c-7.91.68-16,1.4-24.03,2.14-8,.75-16.11,1.54-24.1,2.35-7.99.81-16.12,1.66-24.18,2.54-8.02.88-16.18,1.81-24.26,2.76l-7.49.87-15.67-37.57,4.68-23.31q-5.01.38-10.03.78-6.68.53-13.36,1.08-3.07.25-6.13.5l-.32,1.38,8.92,19.1-9.71,43.49-6.83.98q-8.83,1.26-17.68,2.58t-17.73,2.68-17.79,2.79-17.86,2.9l-6.67,1.1-.9-1.47-.46,1.7-6.26,1.09c-9.65,1.69-19.42,3.44-29.04,5.2-9.65,1.78-19.49,3.63-29.22,5.5-9.72,1.87-19.62,3.83-29.43,5.8-9.81,1.98-19.79,4.04-29.65,6.11l-5.94,1.25-2.33-2.84-1.24,3.61-5.48,1.21q-7.54,1.66-15.1,3.35-7.58,1.7-15.17,3.42-7.6,1.74-15.23,3.5-7.63,1.77-15.29,3.57l-5.57,1.31-3.02-3.16-1.63,4.28-5.1,1.25q-7.76,1.9-15.54,3.83-7.79,1.94-15.61,3.91-7.83,1.97-15.69,3.98-7.87,2.01-15.77,4.06l-5.22,1.36L0,916.21ZM335.97,769.89l.1-.38-.3.02L335.97,769.89Z"/>
+        <path class="cls-106" d="M565.17,744.37q2.14-16.33,4.23-32.2l-6.55-30.33h-38.51q-2.18,13.18-4.41,26.68c-.16.92-.31,1.85-.46,2.77l-8.03-29.45h-38.52q-2.4,11.96-4.85,24.19l-7.96-24.19h-102.83q-1.05,3.79-2.12,7.61t-2.14,7.69c-.19.71-.39,1.43-.59,2.14l-7.96-17.44h-102.82q-1.53,4.31-3.06,8.64-1.55,4.35-3.1,8.74-1.56,4.4-3.13,8.84c-.09.26-.19.53-.28.79l-16.15-27.01h-102.82q-2.19,5.03-4.4,10.09-2.22,5.09-4.46,10.23-2.25,5.16-4.52,10.37-2.28,5.23-4.58,10.51l8.43,11.01q-4.3,10.03-8.66,20.22-7.01,16.39-14.23,33.25-7.32,17.1-14.85,34.71-7.65,17.86-15.52,36.26c-1.56.31-2.92.58-4.19.84-1.26.25-2.43.49-3.6.72-1.18.24-2.35.48-3.62.74-1.27.25-2.64.53-4.2.85q-2.76,6.32-5.54,12.7-2.8,6.41-5.62,12.89-2.84,6.52-5.71,13.1-2.89,6.61-5.8,13.29l28.7,25.99q7.92-2.05,15.8-4.07,7.88-2.01,15.72-3.99,7.84-1.97,15.65-3.92,7.8-1.93,15.58-3.83,2.72-7.12,5.41-14.16l9.99,10.46q7.67-1.81,15.33-3.58,7.64-1.77,15.26-3.51,7.61-1.73,15.2-3.43,7.58-1.7,15.14-3.36,1.87-5.46,3.73-10.87c.5-1.46,1-2.91,1.5-4.37l9.85,12q14.91-3.14,29.74-6.13,14.79-2.98,29.51-5.82,14.68-2.83,29.3-5.51,14.6-2.68,29.13-5.22,1.9-6.98,3.78-13.88c.38-1.4.75-2.78,1.13-4.17l9.47,15.61q8.97-1.48,17.91-2.91,8.93-1.42,17.84-2.79,8.91-1.37,17.79-2.69,8.87-1.32,17.73-2.59.95-4.26,1.89-8.48.94-4.22,1.88-8.4.93-4.17,1.85-8.31.92-4.13,1.84-8.23l-8.94-19.15c.3-1.27.59-2.55.89-3.83q.93-4.02,1.85-8.01,6.71-.56,13.41-1.11,6.7-.55,13.39-1.08,6.68-.53,13.36-1.04,4.94-.38,9.86-.75-3.29,16.41-6.67,33.26l11.59,27.79q12.18-1.43,24.34-2.76,12.14-1.32,24.25-2.55,12.1-1.23,24.18-2.35,12.07-1.13,24.12-2.15,2.45-18.62,4.82-36.69,2.34-17.8,4.61-35.08Q562.99,760.92,565.17,744.37ZM348.83,747.04q1.61-5.93,3.21-11.8,1.32-4.86,2.63-9.68l2.3,4.92c-.51,1.86-1.01,3.71-1.51,5.58q-3.27,12.11-6.61,24.47-3.37,12.5-6.82,25.26-3.48,12.91-7.04,26.1c-1.44.18-2.7.34-3.87.49s-2.26.28-3.34.42c-1.08.14-2.17.28-3.34.43-1.17.15-2.44.31-3.88.5-.03.09-.06.19-.08.28l-2.18-3.85s.07-.01.11-.02q1.22-4.33,2.42-8.64,1.2-4.29,2.4-8.55,1.19-4.25,2.37-8.47,1.17-4.2,2.34-8.37l-8.34-15.76q3.23-.17,6.47-.34,4.88-.25,9.75-.5,4.88-.25,9.75-.49Q347.21,753,348.83,747.04ZM299.22,747.65q-.71.05-1.42.1c.18-.58.36-1.16.53-1.73L299.22,747.65ZM221.52,747.91q3.2-9.11,6.35-18.08,1.68-4.77,3.34-9.5l6.33,10.44q-2.2,6.35-4.42,12.77-4.79,13.86-9.7,28.05-4.97,14.37-10.06,29.09-5.15,14.9-10.43,30.18c-1.49.24-2.8.45-4.01.65-1.21.19-2.32.38-3.44.56-1.12.18-2.24.36-3.45.56-.09.02-.19.03-.28.05q2.28-6.5,4.55-12.94,2.62-7.48,5.22-14.87l-8.76-12.33c.09-.24.17-.46.25-.7.57-1.59,1.19-3.31,1.9-5.27,1.34-.12,2.52-.23,3.61-.32,1.1-.1,2.1-.19,3.11-.28,1.01-.09,2.02-.18,3.11-.27,1.1-.09,2.27-.2,3.62-.31q3.36-9.56,6.66-18.96Q218.3,757.1,221.52,747.91Z"/>
+        <path class="cls-106" d="M547.59,821.26l5.18-39.94,13.82-.81,3.99-33.12-8.32-39.32,4.7-36.23h120.77l3.55,40.16-3.23,59.65h-.44s.29,2.84.29,2.84l-4.23,77.74-9.12.33c-9.03.33-18.15.7-27.11,1.11-9.03.42-18.17.88-27.15,1.38-9.03.5-18.17,1.06-27.19,1.65-9.05.59-18.22,1.23-27.27,1.9l-8.31.62L547.59,821.26Z"/>
+        <path class="cls-106" d="M652.87,681.84h-77.12q-.42,3.18-.83,6.38t-.83,6.42-.84,6.48-.85,6.54l6.33,29.97c1.15-.02,2.16-.03,3.1-.05q-.6,5.01-1.21,10.07-1.25,10.35-2.52,20.9-1.28,10.64-2.59,21.47c-1.38.08-2.6.14-3.73.21-1.12.06-2.17.12-3.21.18-1.04.06-2.08.12-3.21.19-1.13.06-2.35.13-3.73.22q-.48,3.66-.96,7.34-.48,3.7-.96,7.42-.48,3.73-.97,7.48-.49,3.77-.98,7.55l7.33,28.02q13.69-1.02,27.36-1.91,13.65-.89,27.29-1.65,13.62-.76,27.24-1.39,13.6-.62,27.2-1.12.48-8.81.96-17.5.47-8.63.93-17.14.46-8.44.91-16.78.45-8.27.89-16.43l-1.29-12.92c.63,0,1.28-.02,1.99-.03q.35-6.38.69-12.7.34-6.28.68-12.49.33-6.18.66-12.3.33-6.08.66-12.1l-2.68-30.33H652.87Z"/>
+        <path class="cls-106" d="M1443.01,941.21q-9.72-2.44-19.41-4.81t-19.31-4.69-19.2-4.55-19.09-4.44l-5.33-1.22-19.68-54.81,9.38-11.4-6.51-17.73s-5.93-.8-8.02-1.08c-2.09-.28-4.18-.56-6.44-.86l-13.59-1.79-25.42-72.35-8.59,13.69-3.03-.19,13.9,42.25,4.77.74,9.98,1.57,17.59,52.12-27.86,36.15-6.1-1.22q-9.22-1.86-18.4-3.65-9.17-1.8-18.32-3.53-9.13-1.74-18.23-3.42-9.1-1.68-18.17-3.31l-6.18-1.11-10.74-38.4-19.45,33.27-6.76-1.08q-5.35-.85-10.69-1.69-5.34-.83-10.66-1.66-5.33-.82-10.65-1.62-5.32-.81-10.62-1.59l-6.74-1-.09-.39-.18.35-7.11-.99c-8.16-1.13-16.42-2.24-24.54-3.3-8.1-1.06-16.32-2.1-24.43-3.09-8.13-1-16.32-1.97-24.34-2.89-8.06-.92-16.22-1.82-24.26-2.68l-7.57-.8-25.17-152.36,10.84-39.81h284.59l.03.09.05-.09h63.95l.23.58.38-.58h63.37l22.94,52.6-8.46,11.05,32.89,76.88-19.02,21.54,3.98,9.68,6.03,1.17,9.4,1.84,25.68,61.19-36.25,34.76L1443.01,941.21ZM1200.75,840.5l6.84-11.3-17.06-59.24-8.94-.45L1200.75,840.5Z"/>
+        <path class="cls-106" d="M1467.39,892.56q-2.65-6.32-5.27-12.58t-5.2-12.38-5.13-12.21c-1.55-.31-2.9-.57-4.16-.82-1.26-.24-2.42-.47-3.58-.69-1.16-.23-2.31-.45-3.57-.69-1.25-.25-2.61-.51-4.15-.8q-2.44-5.94-4.86-11.81c-1.18-2.89-2.37-5.75-3.55-8.62l18.96-21.47q-4.96-11.6-9.83-22.97-4.82-11.27-9.55-22.33-4.69-10.95-9.29-21.7-2.03-4.74-4.04-9.43l8.44-11.02q-2.3-5.28-4.58-10.51-2.28-5.21-4.53-10.37-2.24-5.14-4.46-10.23-2.21-5.06-4.4-10.09h-51.41l-7.99,12.2q-2.43-6.13-4.83-12.2h-51.41l-8.02,13.75c-.09-.24-.18-.49-.26-.74q-2.32-6.54-4.61-13.01h-115.64l-8.01,18.11q-2.46-9.13-4.88-18.11h-38.53l-8,20.76c-.5-2.13-1.01-4.27-1.51-6.39q-1.7-7.23-3.38-14.37h-89.93l-8.26,30.33q2.71,16.42,5.5,33.32,2.83,17.15,5.75,34.81,2.96,17.94,6.02,36.43,3.1,18.77,6.3,38.14,12.16,1.29,24.34,2.68,12.2,1.4,24.42,2.9,12.24,1.5,24.52,3.1,12.28,1.61,24.61,3.31l9.38-18.82q2.4,10.35,4.83,20.87,5.33.79,10.65,1.59,5.34.81,10.68,1.63,5.34.82,10.69,1.66,5.36.84,10.72,1.7l16.04-27.46q-6.17-22.89-12.13-44.94-5.84-21.67-11.48-42.56c-.15-.57-.31-1.13-.46-1.7,1.32.07,2.6.13,3.87.19,1.95.1,3.89.2,6,.3,2.11.11,4.38.22,6.98.36l8.1-15.77s.08,0,.13,0q3.52,12.23,7.11,24.7,3.64,12.62,7.35,25.5,3.75,13.03,7.59,26.35c.97,3.37,1.95,6.77,2.93,10.18l-9.11,15.05q1.27,4.55,2.55,9.13,1.29,4.6,2.59,9.24,1.3,4.65,2.61,9.33,1.32,4.71,2.64,9.45,9.11,1.63,18.22,3.31,9.14,1.69,18.29,3.43,9.17,1.75,18.37,3.54,9.21,1.8,18.45,3.66l20.8-26.99q-1.78-5.29-3.55-10.53-1.76-5.21-3.5-10.39-1.74-5.15-3.47-10.26-1.72-5.09-3.42-10.14c-1.48-.23-2.78-.43-3.98-.62-1.2-.19-2.31-.36-3.42-.53-1.11-.17-2.22-.35-3.42-.53-1.2-.19-2.5-.38-3.97-.61q-4.86-14.76-9.6-29.17-4.69-14.24-9.26-28.14c-.53-1.6-1.05-3.18-1.57-4.77,1.55.09,3.12.19,4.79.29,2.13.13,4.42.27,7.04.43l10.85-17.28c.85.03,1.66.07,2.46.1.97.04,1.93.08,2.97.13,1.05.04,2.17.09,3.46.14q3.22,9.19,6.5,18.51,3.3,9.41,6.66,18.96,3.38,9.64,6.82,19.43,3.47,9.87,6.99,19.91c2.79.36,5.24.69,7.51.99,2.27.3,4.36.57,6.46.86,2.1.28,4.2.56,6.47.87,2.28.31,4.73.64,7.54,1.03q1.92,5.23,3.85,10.5,1.95,5.3,3.91,10.64c.92,2.53,1.85,5.07,2.79,7.61l-9.41,11.44q1.94,5.4,3.9,10.86,1.97,5.48,3.95,11,2,5.56,4.01,11.16,2.02,5.62,4.05,11.3,9.56,2.19,19.15,4.44,9.6,2.26,19.24,4.57,9.66,2.32,19.36,4.69,9.71,2.39,19.46,4.83l27.31-26.19Q1470.06,898.91,1467.39,892.56ZM1066.95,792.53q-1.67-8.34-3.33-16.59c-.49-2.44-.98-4.87-1.46-7.3q3.22.15,6.44.31,3.66.18,7.32.37L1066.95,792.53ZM1096.69,770.8q-5.19-.39-10.38-.78-3.87-.29-7.74-.57,4.78.25,9.56.5,4.89.25,9.78.52l8.3-20.05q2.46,10.65,4.98,21.51-2.05-.17-4.11-.33Q1101.89,771.2,1096.69,770.8Z"/>
+        <path class="cls-106" d="M958.68,859.13c-7.93-.61-15.96-1.2-23.87-1.75-7.93-.55-15.94-1.07-23.82-1.55-7.89-.48-15.89-.93-23.77-1.35-7.9-.42-15.89-.8-23.74-1.15l-8.94-.4-9.47-140.97,4.4-40.12h107.65l8.47,63.22-4.01,17.44,6.38.29,9.26,69.04-10.28,37.94L958.68,859.13Z"/>
+        <path class="cls-106" d="M963.03,791.24q-.98-7.32-1.95-14.55t-1.92-14.29q-5-.23-10.01-.45l6.29-27.36q-.91-6.81-1.81-13.54-.9-6.68-1.79-13.29-.88-6.58-1.75-13.07-.86-6.46-1.72-12.85h-89.93l-3.33,30.33q1.02,15.19,2.07,30.79,1.06,15.82,2.15,32.07,1.11,16.48,2.25,33.43,1.15,17.19,2.34,34.88,11.91.53,23.83,1.15,11.92.63,23.85,1.36,11.94.73,23.9,1.56,11.97.83,23.95,1.75l7.59-28q-1.02-7.6-2.02-15.1Q964.02,798.6,963.03,791.24ZM908,743.6q.33,3.21.65,6.44.33,3.23.66,6.49.33,3.27.67,6.55,3.91.1,7.82.2l-4.85,25.24c-.59-.03-1.19-.06-1.82-.09-1.14-.05-2.35-.11-3.75-.17q-1.04-10.64-2.06-21.1-1.02-10.36-2.02-20.55-.46-4.75-.92-9.46c.5,0,1.02.01,1.56.02,1.03.01,2.14.02,3.41.04Q907.67,740.39,908,743.6Z"/>
+        <path class="cls-106" d="M849.94,852.79q-5.07-.17-10.14-.33t-10.13-.31-10.14-.27-10.13-.24l-9.47-.22-4.52-139.35,2.13-40.23h57.41l8.82,143.13-4.67,38.14L849.94,852.79Z"/>
+        <path class="cls-106" d="M849.46,745.4q-1.01-16.45-2-32.44-.97-15.78-1.92-31.12h-38.51l-1.61,30.33q.48,15.01.98,30.42.51,15.61,1.03,31.66.53,16.26,1.08,32.99.55,16.95,1.11,34.4,5.08.11,10.17.24t10.16.28,10.17.3,10.17.34l3.44-28.13q-1.1-17.96-2.18-35.39Q850.49,762.09,849.46,745.4Z"/>
+        <path class="cls-106" d="M675.01,814.23l1.84-38.33,13.69-.28,1.14-29.12-8.39.05-3.11-39.89,1.22-25.29.45-9.53h83.72l.15,40.3-.08,34.16-12.67.02-.17,14.98h2.6q5.15,0,10.29.01t10.29.04,10.29.05,10.29.08l9.66.09,1.3,51.79-1.9,38.16-9.63-.12q-4.38-.05-8.75-.09-4.37-.04-8.74-.07-4.38-.03-8.75-.04-4.37-.02-8.74-.02-9.13,0-18.25.06-9.13.06-18.25.18-9.13.12-18.26.3-9.14.18-18.28.41l-9.33.25L675.01,814.23Z"/>
+        <path class="cls-106" d="M796.98,792.09q-.13-5.21-.25-10.37t-.26-10.24q-5.14-.04-10.27-.08-5.13-.03-10.27-.05-5.13-.03-10.26-.04-5.14-.01-10.27-.01c0,1.35,0,2.53,0,3.63,0,1.1-.01,2.12-.01,3.14,0,1.03,0,2.05-.01,3.16,0,1.11,0,2.31,0,3.68-1.38,0-2.59,0-3.7,0s-2.15.01-3.18.01c-1.04,0-2.07.01-3.19.02-.86,0-1.77,0-2.77,0q.06-5.47.12-10.9.11-9.62.21-19.09.11-9.38.21-18.62c1.25,0,2.36,0,3.38,0,1.02,0,1.96,0,2.91,0,.94,0,1.89-.01,2.91-.01,1.02,0,2.13,0,3.39,0q0-3.07,0-6.11.02-3.04.02-6.06,0-3.01.01-6.01,0-2.99.02-5.97l-.11-30.33h-64.22q-.15,3.04-.3,6.09-.14,3.07-.29,6.15-.15,3.08-.3,6.19-.15,3.11-.3,6.24l2.33,29.98c1.26,0,2.37,0,3.39-.01,1.02,0,1.97-.01,2.91-.02.94,0,1.89,0,2.91-.01.11,0,.22,0,.33,0q-.16,4.23-.33,8.48-.38,9.91-.77,19.99-.4,10.17-.8,20.51c-1.38.03-2.59.05-3.71.07s-2.15.04-3.18.06c-1.03.03-2.06.05-3.18.07s-2.33.05-3.71.08q-.16,3.48-.33,6.98-.17,3.5-.34,7.03-.17,3.55-.34,7.11-.17,3.57-.34,7.16l2.67,28.15q9.18-.24,18.34-.42,9.17-.18,18.33-.3,9.16-.12,18.31-.18,9.16-.06,18.32-.06,4.38,0,8.77.02,4.39.01,8.78.04,4.39.03,8.77.07,4.39.04,8.78.09l1.4-28.16q-.13-5.34-.26-10.64Q797.11,797.32,796.98,792.09Z"/>
+      </g>
+      <g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-160">
+              <path class="cls-5" d="M162.3,719.85l20.43,29.79c-1.29.05-2.42.11-3.47.16s-2.01.09-2.98.13-1.93.1-2.98.15-2.18.1-3.47.16l-20.89-29.77c1.34-.07,2.51-.12,3.59-.17s2.09-.1,3.1-.14c1-.05,2-.09,3.09-.14S160.97,719.91,162.3,719.85"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-94">
+              <path class="cls-4" d="M108.57,722.38l22.3,29.74c-1.29.07-2.43.12-3.48.18s-2.02.1-2.99.15-1.95.09-3,.15c-1.05.05-2.19.11-3.48.17l-22.77-29.73c1.34-.07,2.52-.12,3.61-.18s2.1-.1,3.1-.15c1.01-.05,2.02-.1,3.11-.15S107.23,722.44,108.57,722.38"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-97">
+              <g class="cls-18">
+                <path class="cls-153" d="M215.93,681.84l18.14,30.33q-3.07,8.77-6.2,17.66t-6.35,18.08-6.5,18.52-6.66,18.96l-19.98-29.2q3.6-9.72,7.15-19.28,3.51-9.48,6.97-18.8,3.42-9.25,6.8-18.36Q212.64,690.73,215.93,681.84"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-95">
+              <path class="cls-8" d="M188.38,756.19l19.98,29.2c-1.35.11-2.52.22-3.62.31s-2.1.18-3.11.27-2.01.18-3.11.28c-1.09.09-2.27.2-3.61.32l-20.49-29.18c1.4-.12,2.62-.23,3.75-.33s2.18-.19,3.23-.28,2.09-.17,3.23-.27C185.76,756.41,186.98,756.31,188.38,756.19"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-96">
+              <g class="cls-18">
+                <path class="cls-153" d="M148.94,720.47l20.89,29.77q-1.87,4.88-3.75,9.81t-3.8,9.94-3.85,10.07-3.9,10.2l-22-29.11q2.1-5.21,4.18-10.37,2.08-5.15,4.13-10.24,2.05-5.08,4.08-10.1Q146.93,725.43,148.94,720.47"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-102">
+              <g class="cls-18">
+                <path class="cls-153" d="M174.42,757.39l20.49,29.18c-.71,1.96-1.32,3.68-1.9,5.27s-1.11,3.09-1.64,4.57-1.07,2.98-1.65,4.6-1.21,3.37-1.93,5.37l-21.01-28.82c.77-2.04,1.44-3.82,2.07-5.47s1.2-3.17,1.77-4.68,1.15-3.02,1.76-4.65S173.66,759.38,174.42,757.39"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-99">
+              <path class="cls-117" d="M129.81,802.05l22.66,28.37c-1.4.2-2.63.37-3.77.53-1.14.16-2.19.31-3.25.46s-2.11.3-3.25.46-2.37.34-3.78.54l-23.22-28.34c1.47-.2,2.75-.38,3.94-.55s2.28-.31,3.38-.47c1.09-.15,2.19-.3,3.37-.46S128.35,802.25,129.81,802.05"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-98">
+              <g class="cls-18">
+                <path class="cls-153" d="M181.03,776.02l20.49,28.85q-2.6,7.39-5.22,14.87t-5.32,15.15-5.42,15.43-5.53,15.73l-22.12-27.66q3-8.08,5.95-16.05,2.94-7.92,5.83-15.74,2.88-7.77,5.73-15.44Q178.24,783.54,181.03,776.02"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-101">
+              <g class="cls-18">
+                <path class="cls-153" d="M172.95,835.82l21.53,27.71q-1.79,5.21-3.59,10.47t-3.65,10.61-3.69,10.74-3.73,10.87l-22.69-26.78q2.03-5.58,4.03-11.12,2-5.51,3.99-10.97,1.97-5.44,3.92-10.84Q171.02,841.14,172.95,835.82"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-100">
+              <g class="cls-18">
+                <path class="cls-153" d="M115.2,804.07l23.22,28.34q-4.16,10.87-8.39,21.93t-8.61,22.52-8.84,23.15-9.09,23.79l-25.95-26.37q4.95-12.29,9.82-24.34,4.81-11.94,9.54-23.66,4.68-11.6,9.28-22.99Q110.73,815.15,115.2,804.07"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-25">
+              <g class="cls-17">
+                <path class="cls-151" d="M157.13,879.44l22.69,26.78q-7.56,1.66-15.14,3.36t-15.2,3.43-15.26,3.51-15.33,3.58l-25.28-26.46q8-1.85,15.98-3.66,7.97-1.81,15.92-3.59,7.93-1.77,15.85-3.51Q149.26,881.15,157.13,879.44"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M157.91,838.39c1.51-.26,2.82-.49,4.05-.7s2.35-.4,3.48-.6c1.13-.19,2.25-.38,3.48-.59s2.53-.43,4.03-.68q-1.93,5.32-3.88,10.69t-3.92,10.84-3.99,10.97-4.03,11.12q-7.87,1.71-15.77,3.44-7.92,1.74-15.85,3.51-7.95,1.78-15.92,3.59-7.98,1.81-15.98,3.66,4.75-12.04,9.43-23.86,4.62-11.71,9.17-23.21,4.5-11.38,8.92-22.56,4.38-11.08,8.68-21.96c-1.46.2-2.73.37-3.92.54s-2.28.31-3.37.46c-1.1.16-2.2.31-3.38.47s-2.47.35-3.94.55q-4.47,11.08-9.02,22.37-4.6,11.39-9.28,22.99-4.73,11.72-9.54,23.66-4.87,12.05-9.82,24.34-8.12,1.94-16.26,3.93-8.15,1.98-16.33,4.01-8.19,2.02-16.41,4.09-8.24,2.06-16.5,4.16l5.8-13.29q2.87-6.58,5.71-13.1l5.62-12.89q2.78-6.38,5.54-12.7c1.56-.32,2.93-.6,4.2-.85s2.44-.5,3.62-.74,2.34-.47,3.6-.72,2.63-.53,4.19-.84q7.88-18.4,15.52-36.26,7.53-17.61,14.85-34.71,7.22-16.86,14.23-33.25,6.92-16.17,13.65-31.89c-1.34.06-2.51.12-3.6.18s-2.1.1-3.11.15c-1,.05-2.01.1-3.1.15s-2.27.11-3.61.18q2.3-5.28,4.58-10.51,2.27-5.21,4.52-10.37,2.24-5.14,4.46-10.23l4.4-10.09h102.82q-3.29,8.89-6.63,17.91-3.38,9.11-6.8,18.36-3.46,9.32-6.97,18.8-3.55,9.56-7.15,19.28c-1.4.12-2.62.22-3.75.32-1.14.1-2.18.18-3.23.27s-2.09.18-3.23.28-2.35.21-3.75.33c-.76,1.99-1.42,3.74-2.04,5.37s-1.19,3.14-1.76,4.65-1.15,3.03-1.77,4.68-1.3,3.43-2.07,5.47c1.42-.16,2.67-.29,3.83-.42s2.23-.24,3.3-.36c1.07-.11,2.13-.23,3.29-.35,1.16-.13,2.41-.26,3.83-.41q-2.79,7.52-5.61,15.14-2.85,7.67-5.73,15.44-2.89,7.82-5.83,15.74Q160.91,830.31,157.91,838.39ZM146.49,759.87q2.03-5.12,4.03-10.2,2-5.06,3.98-10.07,1.98-4.99,3.93-9.93,1.95-4.93,3.87-9.82c-1.33.06-2.5.12-3.58.17s-2.09.09-3.09.14c-1.01.04-2.01.09-3.1.14s-2.25.1-3.59.17q-2.01,4.96-4.02,9.97-2.03,5.02-4.08,10.1-2.05,5.09-4.13,10.24-2.08,5.16-4.18,10.37c1.39-.13,2.61-.24,3.75-.35s2.18-.2,3.23-.29,2.09-.2,3.23-.3S145.1,760,146.49,759.87"/>
+          <g class="cls-17">
+            <g class="cls-22">
+              <path class="cls-151" d="M77.54,897.43l25.95,26.37q-7.78,1.9-15.58,3.83t-15.65,3.92-15.72,3.99-15.8,4.07l-28.7-25.99q8.26-2.1,16.5-4.16,8.22-2.07,16.41-4.09,8.18-2.03,16.33-4.01Q69.42,899.37,77.54,897.43"/>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-29">
+              <path class="cls-118" d="M295.67,714.51l15.8,29.86c-1.27.05-2.39.09-3.43.13s-2,.07-2.96.1-1.91.07-2.95.11-2.16.08-3.44.13l-16.26-29.86c1.32-.05,2.48-.09,3.56-.13s2.07-.07,3.06-.11,1.99-.07,3.06-.11S294.35,714.56,295.67,714.51"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-27">
+              <path class="cls-119" d="M242.48,716.48l17.64,29.83c-1.28.06-2.4.1-3.45.14s-2,.09-2.96.13-1.93.07-2.97.12c-1.04.04-2.16.08-3.45.14l-18.1-29.83c1.33-.05,2.5-.1,3.58-.14s2.07-.08,3.07-.12,1.99-.08,3.07-.13S241.15,716.53,242.48,716.48"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-28">
+              <g class="cls-18">
+                <path class="cls-153" d="M344.47,681.84l13.84,30.33q-1.55,5.7-3.11,11.45t-3.16,11.62-3.21,11.8-3.26,11.98l-14.74-29.63q1.75-6.12,3.49-12.17,1.73-6.02,3.44-11.98,1.7-5.93,3.38-11.79Q342.81,687.62,344.47,681.84"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-26">
+              <g class="cls-18">
+                <path class="cls-153" d="M282.43,714.98l16.26,29.86q-1.27,4.18-2.55,8.38t-2.58,8.48-2.6,8.57-2.64,8.67l-17.01-29.31q1.42-4.42,2.83-8.81,1.4-4.37,2.79-8.71,1.39-4.32,2.77-8.61Q281.07,719.22,282.43,714.98"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-23">
+              <path class="cls-120" d="M330.83,729.39l14.74,29.63q-4.87.24-9.75.49t-9.75.5-9.76.51-9.78.53l-16.15-29.61q5.06-.26,10.12-.53,5.06-.26,10.12-.52,5.06-.25,10.11-.51Q325.78,729.63,330.83,729.39"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-20">
+              <g class="cls-18">
+                <path class="cls-153" d="M312.4,746.75l15.54,29.36q-1.17,4.17-2.34,8.37t-2.37,8.47-2.4,8.55-2.42,8.64l-16.25-28.75q1.31-4.42,2.6-8.8,1.3-4.37,2.58-8.71,1.27-4.32,2.54-8.61Q311.14,751,312.4,746.75"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-24">
+              <path class="cls-122" d="M302.16,781.39l16.25,28.75q-5.1.54-10.21,1.09t-10.22,1.1-10.24,1.12-10.25,1.13l-17.81-28.67q5.33-.58,10.65-1.16,5.32-.57,10.63-1.14,5.31-.56,10.61-1.12Q296.87,781.94,302.16,781.39"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-21">
+              <g class="cls-18">
+                <path class="cls-153" d="M259.68,785.91l17.81,28.67q-1.39,4.57-2.79,9.17t-2.82,9.27-2.85,9.38-2.88,9.48l-18.67-27.95q1.56-4.86,3.11-9.68,1.54-4.79,3.06-9.55,1.52-4.75,3.03-9.45Q258.19,790.56,259.68,785.91"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-73">
+              <g class="cls-18">
+                <path class="cls-153" d="M311.24,797.66l16.08,28.46q-1.79,6.57-3.6,13.21t-3.65,13.43-3.71,13.66-3.78,13.88l-17.21-27.36q2.05-7.13,4.07-14.17,2.01-7.01,4-13.94,1.98-6.89,3.93-13.7Q309.32,804.36,311.24,797.66"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-74">
+              <g class="cls-17">
+                <path class="cls-151" d="M295.37,852.94l17.21,27.36q-14.54,2.54-29.13,5.22t-29.3,5.51-29.52,5.82-29.73,6.13l-22.05-26.85q15.53-3.21,30.98-6.27,15.4-3.05,30.73-5.95,15.29-2.89,30.5-5.63Q280.25,855.54,295.37,852.94"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M344.47,681.84q-1.66,5.78-3.33,11.61t-3.38,11.79-3.44,11.98-3.49,12.17q-5.05.24-10.1.49-5.05.25-10.11.51-5.06.26-10.12.52-5.06.27-10.12.53c.53-1.71,1-3.2,1.43-4.58s.83-2.66,1.23-3.93.79-2.54,1.22-3.91c.43-1.36.89-2.83,1.41-4.51-1.32.05-2.48.09-3.56.12s-2.07.08-3.06.11-1.99.07-3.06.11-2.24.08-3.56.13q-1.36,4.24-2.73,8.52-1.38,4.29-2.77,8.61-1.39,4.34-2.79,8.71-1.41,4.39-2.83,8.81,5.15-.37,10.29-.74,5.15-.37,10.28-.73,5.14-.36,10.27-.71,5.12-.35,10.25-.7-1.26,4.25-2.52,8.52-1.27,4.29-2.54,8.61-1.28,4.34-2.58,8.71-1.29,4.38-2.6,8.8-5.29.55-10.59,1.1-5.3.56-10.61,1.12-5.31.57-10.63,1.14-5.32.58-10.65,1.16-1.49,4.65-3,9.34-1.51,4.7-3.03,9.45-1.52,4.76-3.06,9.55-1.55,4.82-3.11,9.68c1.47-.22,2.76-.41,3.96-.59s2.29-.34,3.39-.5c1.11-.17,2.21-.33,3.4-.5,1.19-.18,2.47-.36,3.94-.57.59-1.91,1.11-3.58,1.6-5.12s.92-2.95,1.36-4.37.88-2.82,1.36-4.35.98-3.16,1.57-5.03q5.41-.68,10.82-1.34,5.41-.67,10.81-1.33,5.39-.65,10.78-1.3,5.39-.64,10.77-1.27-1.92,6.7-3.87,13.47-1.95,6.81-3.93,13.7-1.99,6.93-4,13.94-2.02,7.04-4.07,14.17-15.12,2.6-30.31,5.34-15.21,2.74-30.5,5.63-15.33,2.9-30.73,5.95-15.45,3.06-30.98,6.27,1.94-5.49,3.87-10.92,1.91-5.41,3.81-10.78,1.89-5.34,3.77-10.63,1.86-5.28,3.71-10.51c1.5-.24,2.8-.46,4.02-.66s2.33-.38,3.45-.56,2.23-.37,3.44-.56,2.52-.41,4.01-.65q5.28-15.28,10.43-30.18,5.09-14.72,10.06-29.09,4.91-14.19,9.7-28.05,4.74-13.69,9.36-27.06c-1.33.05-2.49.1-3.57.14s-2.08.09-3.07.13-2,.08-3.07.12-2.25.09-3.58.14q1.59-4.49,3.17-8.95,1.57-4.44,3.13-8.84,1.55-4.39,3.1-8.74,1.53-4.33,3.06-8.64H344.47Z"/>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-75">
+              <path class="cls-133" d="M414.68,710.86l11.71,29.92c-1.27.03-2.38.06-3.41.09s-1.99.05-2.94.08c-.95.02-1.9.05-2.93.08s-2.15.05-3.42.09l-12.17-29.91c1.32-.04,2.47-.07,3.54-.1s2.05-.05,3.04-.08,1.97-.05,3.04-.08S413.36,710.89,414.68,710.86"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-76">
+              <path class="cls-134" d="M361.86,712.35l13.53,29.89c-1.28.04-2.39.07-3.42.11s-1.99.06-2.95.09-1.91.06-2.94.09-2.15.07-3.42.11l-13.98-29.89c1.31-.04,2.47-.08,3.54-.11s2.06-.06,3.05-.09,1.98-.06,3.05-.1S360.54,712.39,361.86,712.35"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-77">
+              <g class="cls-18">
+                <path class="cls-153" d="M401.52,711.21l12.17,29.91q-.85,3.69-1.71,7.41t-1.73,7.48-1.75,7.56-1.77,7.63l-12.66-29.44q.95-3.89,1.89-7.75.94-3.85,1.88-7.68.93-3.81,1.85-7.6Q400.61,714.96,401.52,711.21"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-78">
+              <g class="cls-18">
+                <path class="cls-153" d="M460.11,681.84l9.98,30.33q-2.03,10.23-4.1,20.64t-4.21,21.2-4.33,21.8-4.45,22.42l-11.19-28.97q2.41-11.52,4.77-22.81,2.34-11.18,4.64-22.15,2.27-10.87,4.51-21.53Q457.94,692.21,460.11,681.84"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-71">
+              <path class="cls-135" d="M441.81,769.26l11.19,28.97q-6.67.5-13.35,1.01t-13.36,1.04-13.39,1.08-13.41,1.11l-13.19-28.89q6.96-.58,13.91-1.14,6.95-.55,13.89-1.09,6.93-.54,13.86-1.06Q434.89,769.76,441.81,769.26"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-69">
+              <g class="cls-18">
+                <path class="cls-153" d="M386.3,773.58l13.19,28.89q-.92,3.99-1.85,8.01t-1.88,8.1-1.89,8.17-1.91,8.26l-13.75-28.29q1.03-4.22,2.05-8.41,1.02-4.18,2.04-8.33,1.01-4.14,2.01-8.25Q385.31,777.64,386.3,773.58"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-72">
+              <g class="cls-18">
+                <path class="cls-153" d="M392.47,805.14l13.22,28.32q-.92,4.1-1.84,8.23t-1.85,8.31-1.88,8.4-1.89,8.48l-13.79-27.64q1.02-4.35,2.04-8.66,1.01-4.3,2.02-8.57,1-4.25,1.99-8.48Q391.48,809.32,392.47,805.14"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-70">
+              <g class="cls-17">
+                <path class="cls-151" d="M384.44,839.24l13.79,27.64q-8.86,1.27-17.73,2.59t-17.79,2.69-17.84,2.79-17.91,2.91l-16.63-27.41q9.33-1.51,18.63-2.96,9.29-1.46,18.56-2.86,9.25-1.4,18.49-2.75Q375.23,840.53,384.44,839.24"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M441.81,769.26q-6.92.5-13.85,1.03t-13.86,1.06-13.89,1.09-13.91,1.14q-.99,4.06-1.99,8.15-1,4.11-2.01,8.25-1.02,4.15-2.04,8.33-1.02,4.19-2.05,8.41c1.42-.16,2.67-.3,3.83-.43s2.23-.25,3.3-.37,2.14-.23,3.3-.36,2.4-.26,3.83-.42q-.99,4.18-1.98,8.39-.99,4.23-1.99,8.48-1.01,4.27-2.02,8.57-1.02,4.31-2.04,8.66-9.21,1.29-18.43,2.64-9.24,1.35-18.49,2.75-9.27,1.4-18.56,2.86-9.3,1.45-18.63,2.96,1.31-4.68,2.6-9.33,1.29-4.63,2.57-9.23,1.28-4.58,2.54-9.13,1.26-4.53,2.52-9.03c1.44-.19,2.71-.35,3.88-.5s2.26-.29,3.34-.43,2.17-.28,3.34-.42c1.17-.15,2.43-.31,3.87-.49q3.56-13.19,7.04-26.1,3.45-12.76,6.82-25.26,3.34-12.36,6.61-24.47,3.23-11.98,6.4-23.71c-1.32.04-2.47.07-3.54.1s-2.06.07-3.05.1-1.98.06-3.05.09-2.23.07-3.54.11q1.09-3.94,2.18-7.85,1.09-3.89,2.16-7.76,1.08-3.86,2.14-7.69,1.07-3.82,2.12-7.61h102.83q-2.17,10.37-4.38,20.93-2.24,10.66-4.51,21.53-2.3,10.97-4.64,22.15Q444.22,757.74,441.81,769.26ZM401.52,711.21q-.91,3.75-1.83,7.52-.92,3.79-1.85,7.6-.94,3.83-1.88,7.68-.94,3.86-1.89,7.75c1.35-.07,2.53-.14,3.63-.2s2.11-.12,3.12-.17,2.03-.11,3.12-.17,2.28-.12,3.63-.19q.9-3.84,1.8-7.66.9-3.8,1.79-7.58.88-3.76,1.76-7.5.88-3.73,1.76-7.43c-1.32.03-2.47.06-3.54.09s-2.05.06-3.04.08-1.97.05-3.04.08S402.84,711.17,401.52,711.21"/>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-65">
+              <g class="cls-18">
+                <path class="cls-153" d="M511.44,681.84l8.27,30.33q-2.17,13.12-4.39,26.54-2.24,13.58-4.54,27.49-2.32,14.07-4.7,28.48-2.42,14.59-4.89,29.54l-9.59-28.49q2.66-15.23,5.24-30.08,2.56-14.67,5.05-28.97,2.46-14.13,4.86-27.92Q509.13,695.14,511.44,681.84"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-59">
+              <g class="cls-18">
+                <path class="cls-153" d="M562.85,681.84l6.55,30.33q-2.09,15.87-4.23,32.2-2.18,16.55-4.42,33.59-2.27,17.28-4.61,35.08-2.37,18.07-4.82,36.69l-7.85-27.99q2.63-18.99,5.18-37.4,2.51-18.12,4.95-35.71,2.4-17.32,4.73-34.13Q560.62,697.93,562.85,681.84"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M562.85,681.84q-2.23,16.1-4.52,32.66-2.33,16.82-4.73,34.13-2.44,17.59-4.95,35.71-2.55,18.41-5.18,37.4-12.52,1.04-25.05,2.19t-25.11,2.4-25.19,2.6-25.28,2.82q4.11-20.46,8.08-40.25,3.91-19.47,7.69-38.31,3.72-18.55,7.32-36.51,3.55-17.69,6.99-34.84h38.52q-2.31,13.3-4.69,26.92-2.4,13.79-4.86,27.92-2.49,14.3-5.05,28.97-2.58,14.85-5.24,30.08c1.41-.12,2.65-.21,3.79-.31s2.2-.17,3.26-.25,2.11-.17,3.26-.26,2.37-.18,3.78-.29q2.49-15.07,4.92-29.77,2.4-14.52,4.75-28.68,2.31-14,4.57-27.65,2.23-13.5,4.41-26.68H562.85Z"/>
+          <g class="cls-17">
+            <g class="cls-60">
+              <path class="cls-151" d="M543.47,821.74l7.85,27.99q-12.05,1.02-24.12,2.15t-24.18,2.35-24.25,2.55-24.34,2.76l-11.59-27.79q12.66-1.46,25.28-2.82,12.61-1.35,25.19-2.6,12.57-1.25,25.11-2.4Q530.95,822.78,543.47,821.74"/>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-61">
+              <path class="cls-136" d="M637.85,706.89l4.11,29.98c-1.26,0-2.36.02-3.38.03-1.02,0-1.97.02-2.92.03s-1.89.02-2.91.03-2.13.02-3.39.04l-4.55-29.98c1.3-.01,2.45-.02,3.51-.04,1.06,0,2.04-.02,3.01-.03s1.96-.02,3.02-.03S636.55,706.9,637.85,706.89"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-62">
+              <path class="cls-121" d="M585.46,707.48l5.89,29.97c-1.26.02-2.36.03-3.38.05s-1.98.02-2.92.04-1.89.02-2.92.04-2.13.03-3.39.05l-6.34-29.97c1.31-.02,2.45-.03,3.51-.05s2.05-.03,3.03-.04c.98-.01,1.96-.03,3.02-.04S584.16,707.5,585.46,707.48"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-63">
+              <g class="cls-18">
+                <path class="cls-153" d="M678.58,681.84l2.68,30.33q-.33,6.02-.66,12.1t-.66,12.3-.68,12.49-.69,12.7l-2.87-29.59q.37-6.48.74-12.9.36-6.38.72-12.68.36-6.27.71-12.48Q678.23,687.94,678.58,681.84"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-66">
+              <path class="cls-124" d="M675.7,732.17l2.87,29.59c-1.29.02-2.42.04-3.47.05s-2.01.03-2.98.04-1.94.03-2.99.04-2.18.03-3.47.05l-3.33-29.58c1.34-.02,2.51-.04,3.6-.06s2.09-.03,3.09-.04c1-.01,2-.03,3.09-.04S674.36,732.19,675.7,732.17"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-67">
+              <g class="cls-18">
+                <path class="cls-153" d="M624.81,707.02l4.55,29.98q-.28,3.15-.56,6.33t-.57,6.38-.57,6.44-.57,6.49l-4.71-29.57q.3-3.31.61-6.6.31-3.28.61-6.54.31-3.25.61-6.48Q624.51,710.23,624.81,707.02"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-68">
+              <g class="cls-18">
+                <path class="cls-153" d="M662.33,732.36l3.33,29.58c-.08,1.29-.15,2.43-.22,3.48s-.13,2.02-.19,3-.12,1.95-.19,3.01-.14,2.2-.22,3.51l-3.39-29.37c.09-1.33.17-2.5.24-3.57s.14-2.07.2-3.06.13-1.98.2-3.05C662.17,734.82,662.24,733.67,662.33,732.36"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-64">
+              <path class="cls-123" d="M633.41,759.62l4.4,29.14c-1.31.04-2.45.07-3.51.1s-2.05.06-3.03.1-1.96.06-3.02.09-2.21.07-3.52.11l-4.88-29.13c1.36-.04,2.54-.08,3.64-.11s2.12-.07,3.14-.1,2.03-.06,3.13-.09S632.05,759.66,633.41,759.62"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-86">
+              <g class="cls-18">
+                <path class="cls-153" d="M619.85,760.03l4.88,29.13q-.3,3.38-.6,6.77t-.6,6.83-.62,6.89-.62,6.95l-5.06-28.64q.34-3.55.67-7.07.33-3.52.66-7.02.32-3.48.65-6.95Q619.53,763.46,619.85,760.03"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-80">
+              <g class="cls-18">
+                <path class="cls-153" d="M674.95,745.34l2.92,29.37q-.44,8.16-.89,16.43t-.91,16.78-.93,17.14-.96,17.5l-3.19-28.13q.52-8.99,1.03-17.85.5-8.79,1-17.45.49-8.6.97-17.08Q674.48,753.63,674.95,745.34"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-81">
+              <g class="cls-17">
+                <path class="cls-151" d="M670.99,814.43l3.19,28.13q-13.6.5-27.2,1.12t-27.24,1.39-27.29,1.65-27.36,1.91l-7.33-28.02q14.22-1.04,28.4-1.95,14.18-.91,28.33-1.68,14.14-.77,28.27-1.41Q656.88,814.93,670.99,814.43"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M675.7,732.17c-1.34.02-2.51.04-3.59.05s-2.09.03-3.09.04c-1,.01-2.01.03-3.09.04s-2.26.04-3.6.06c-.09,1.31-.16,2.46-.24,3.53-.07,1.07-.13,2.06-.2,3.05s-.13,1.98-.2,3.06-.15,2.24-.24,3.57c1.35-.03,2.53-.05,3.63-.07s2.11-.03,3.12-.05,2.03-.04,3.12-.05,2.28-.04,3.63-.06q-.47,8.29-.96,16.71t-.97,17.08-1,17.45-1.03,17.85q-14.11.5-28.23,1.14-14.13.64-28.27,1.41-14.15.77-28.33,1.68-14.18.91-28.4,1.95.49-3.78.98-7.55.49-3.75.97-7.48.48-3.72.96-7.42.48-3.68.95-7.34c1.39-.09,2.61-.16,3.74-.22s2.17-.13,3.21-.19,2.09-.12,3.21-.18,2.35-.13,3.73-.21q1.31-10.83,2.59-21.47,1.27-10.55,2.52-20.9,1.24-10.27,2.45-20.35,1.21-10,2.39-19.82c-1.3.02-2.44.03-3.5.05s-2.04.03-3.02.04c-.98.01-1.96.03-3.03.04s-2.2.03-3.51.05q.43-3.28.85-6.54.42-3.25.84-6.48.42-3.22.83-6.42.42-3.2.83-6.38h102.83q-.35,6.11-.71,12.27-.35,6.21-.71,12.48-.36,6.31-.72,12.68Q676.07,725.69,675.7,732.17ZM631.06,787.4q.3-3.53.6-7.04.29-3.5.58-6.97.3-3.47.59-6.92.29-3.43.58-6.85c-1.36.04-2.55.07-3.65.11s-2.11.06-3.13.09-2.03.06-3.14.1-2.28.07-3.64.11q-.32,3.43-.64,6.89-.33,3.47-.65,6.95-.33,3.5-.66,7.02-.33,3.52-.67,7.07c1.39-.06,2.6-.11,3.72-.16s2.16-.09,3.2-.13,2.07-.09,3.2-.13S629.68,787.45,631.06,787.4M635.67,732.8q.28-3.29.55-6.56.28-3.26.55-6.5.27-3.24.54-6.45.28-3.21.54-6.4c-1.3.01-2.44.02-3.5.03s-2.04.02-3.02.03-1.95.02-3.01.03c-1.06.02-2.21.03-3.51.04q-.3,3.21-.6,6.43-.3,3.23-.61,6.48-.3,3.26-.61,6.54-.31,3.29-.61,6.6c1.33-.03,2.49-.05,3.57-.08s2.08-.04,3.07-.06c1-.02,2-.04,3.08-.06C633.18,732.85,634.34,732.83,635.67,732.8"/>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-82">
+              <g class="cls-18">
+                <path class="cls-149" d="M1301.94,717.56l-18.56,29.81q-1.54-4.49-3.08-8.95t-3.03-8.85-3.01-8.75-2.97-8.65l17.71-30.33q1.59,4.37,3.18,8.77,1.6,4.42,3.22,8.88,1.62,4.47,3.25,8.98Q1300.29,712.99,1301.94,717.56"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-83">
+              <path class="cls-125" d="M1315.26,718.11l-19.03,29.8c-1.29-.05-2.41-.1-3.46-.14s-2-.09-2.97-.13-1.93-.08-2.97-.12-2.17-.09-3.45-.15l18.56-29.81c1.33.05,2.5.1,3.58.14s2.08.09,3.08.13,1.99.08,3.08.13S1313.92,718.05,1315.26,718.11"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-84">
+              <g class="cls-17">
+                <path class="cls-126" d="M1422.61,723.04l-22.77,29.73c-1.3-.06-2.43-.12-3.49-.17s-2.02-.11-3-.15-1.94-.1-2.99-.15-2.19-.11-3.48-.18l22.3-29.74c1.34.06,2.51.12,3.6.18,1.09.05,2.1.1,3.11.15,1,.05,2.01.1,3.1.15S1421.26,722.97,1422.61,723.04"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-87">
+              <g class="cls-18">
+                <path class="cls-149" d="M1385.23,761.15l-22,29.11q-3.91-10.22-7.75-20.27t-7.56-19.75-7.36-19.27-7.19-18.8l19.86-30.33q3.81,9.45,7.69,19.06,3.91,9.7,7.89,19.56,4.02,9.95,8.1,20.08Q1381.03,750.75,1385.23,761.15"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-88">
+              <g class="cls-18">
+                <path class="cls-149" d="M1344.21,796.23l-21.01,28.49q-3.52-10.04-6.99-19.91t-6.82-19.43-6.66-18.96-6.5-18.51l19.03-29.8q3.45,9.32,6.96,18.8,3.55,9.56,7.15,19.28,3.63,9.8,7.33,19.77Q1340.42,786.01,1344.21,796.23"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-89">
+              <path class="cls-142" d="M1373.28,800.05l-22.1,28.42c-2.81-.39-5.26-.72-7.54-1.03s-4.37-.59-6.47-.87c-2.1-.29-4.2-.56-6.46-.86s-4.72-.63-7.51-.99l21.01-28.49c2.9.38,5.44.7,7.8,1.01,2.36.31,4.53.59,6.71.88,2.18.28,4.37.57,6.73.89C1367.82,799.32,1370.37,799.66,1373.28,800.05"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-85">
+              <path class="cls-128" d="M1446.88,810.49l-24.91,28.21q-3.56-.54-7.12-1.08t-7.12-1.06-7.1-1.06-7.1-1.04l23.78-28.29q3.68.52,7.37,1.06,3.7.53,7.39,1.07,3.7.54,7.4,1.09Q1443.18,809.94,1446.88,810.49"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-43">
+              <g class="cls-18">
+                <path class="cls-149" d="M1390.21,843.77l-23.31,27.55q-2.02-5.49-4.01-10.93t-3.95-10.78-3.91-10.64-3.85-10.5l22.1-28.42q2.07,5.34,4.15,10.71,2.09,5.41,4.2,10.86,2.12,5.47,4.26,11Q1388.04,838.17,1390.21,843.77"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-56">
+              <g class="cls-18">
+                <path class="cls-149" d="M1392.2,886.35l-23.97,26.63q-2.03-5.68-4.05-11.3t-4.01-11.16-3.95-11-3.9-10.86l22.71-27.61q2.09,5.52,4.21,11.1,2.12,5.6,4.26,11.24,2.15,5.68,4.32,11.41Q1390,880.55,1392.2,886.35"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M1404.64,681.84q2.19,5.03,4.4,10.09t4.46,10.23,4.53,10.37,4.58,10.51c-1.35-.07-2.52-.12-3.62-.18s-2.1-.1-3.1-.15c-1.01-.05-2.02-.1-3.11-.15-1.09-.06-2.26-.12-3.6-.18q4.47,10.46,9.03,21.11,4.6,10.75,9.29,21.7,4.73,11.06,9.55,22.33,4.87,11.37,9.83,22.97-3.7-.55-7.41-1.1-3.7-.55-7.4-1.09-3.69-.54-7.39-1.07-3.69-.54-7.37-1.06,2.31,5.62,4.65,11.31,2.35,5.7,4.72,11.47,2.39,5.79,4.79,11.63,2.42,5.87,4.86,11.81c1.54.29,2.9.55,4.15.8s2.41.46,3.57.69,2.32.45,3.58.69,2.61.51,4.16.82q2.55,6.07,5.13,12.21,2.58,6.16,5.2,12.38,2.62,6.26,5.27,12.58,2.67,6.35,5.36,12.76-10.18-2.5-20.31-4.94-10.12-2.43-20.2-4.8-10.06-2.37-20.07-4.68-10-2.3-19.97-4.55-2.2-5.8-4.38-11.55-2.17-5.73-4.32-11.41-2.14-5.64-4.26-11.24-2.12-5.58-4.21-11.1c1.52.27,2.84.51,4.07.72s2.37.43,3.51.63c1.14.2,2.28.41,3.51.63s2.57.47,4.09.74q-2.17-5.6-4.32-11.15-2.14-5.53-4.26-11-2.11-5.45-4.2-10.86-2.08-5.38-4.15-10.71c-2.91-.39-5.46-.73-7.83-1.04-2.36-.32-4.55-.61-6.73-.89-2.18-.29-4.35-.57-6.71-.88-2.36-.31-4.9-.63-7.8-1.01q-3.79-10.22-7.51-20.27-3.7-9.97-7.33-19.77-3.6-9.72-7.15-19.28-3.51-9.48-6.96-18.8c-1.34-.06-2.5-.11-3.58-.15s-2.08-.09-3.08-.13-2-.08-3.08-.13-2.25-.09-3.58-.14q-1.65-4.57-3.29-9.09-1.63-4.51-3.25-8.98-1.62-4.46-3.22-8.88-1.59-4.4-3.18-8.77h51.41q3.68,9.31,7.42,18.77,3.78,9.54,7.61,19.25,3.88,9.79,7.81,19.74,3.97,10.05,8.02,20.27c1.39.12,2.61.23,3.74.34s2.18.2,3.23.29,2.1.2,3.23.3,2.36.22,3.76.35q-4.2-10.4-8.32-20.61-4.08-10.13-8.1-20.08-3.98-9.86-7.89-19.56-3.88-9.61-7.69-19.06H1404.64Z"/>
+          <g class="cls-17">
+            <g class="cls-45">
+              <path class="cls-151" d="M1472.75,905.32l-27.31,26.19q-9.75-2.44-19.46-4.83t-19.36-4.69-19.24-4.57-19.15-4.44l23.97-26.63q9.97,2.25,19.97,4.55,10.02,2.31,20.07,4.68,10.08,2.37,20.2,4.8Q1462.57,902.82,1472.75,905.32"/>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-49">
+              <path class="cls-143" d="M1208.77,714.05l-15.34,29.87c-1.28-.05-2.4-.08-3.43-.12s-2-.07-2.95-.1-1.92-.07-2.95-.1-2.15-.08-3.43-.12l14.89-29.87c1.32.04,2.48.08,3.55.11s2.06.07,3.05.1,1.99.07,3.06.11S1207.45,714,1208.77,714.05"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-47">
+              <path class="cls-141" d="M1261.92,715.97l-17.18,29.84c-1.28-.05-2.4-.1-3.44-.14s-2-.07-2.97-.11-1.92-.07-2.96-.11-2.16-.08-3.44-.13l16.72-29.85c1.33.05,2.49.09,3.57.13s2.07.08,3.06.12,1.99.07,3.07.11C1259.43,715.87,1260.59,715.92,1261.92,715.97"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-44">
+              <g class="cls-18">
+                <path class="cls-149" d="M1173.53,728.75l-14.28,29.64q-1.57-5.94-3.12-11.82t-3.07-11.64-3.03-11.46-2.98-11.3l13.42-30.33q1.59,5.7,3.19,11.46,1.61,5.78,3.24,11.63,1.63,5.87,3.28,11.81Q1171.85,722.71,1173.53,728.75"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-48">
+              <path class="cls-127" d="M1200.41,730.05l-15.21,29.63c-2.6-.14-4.87-.25-6.98-.36s-4.05-.2-6-.3c-1.95-.09-3.89-.19-6-.29-2.11-.11-4.38-.21-6.97-.34l14.28-29.64c2.68.12,5.03.23,7.22.34,2.18.1,4.2.2,6.21.3,2.02.1,4.04.2,6.22.3S1197.72,729.92,1200.41,730.05"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-46">
+              <g class="cls-18">
+                <path class="cls-149" d="M1267.9,733.68l-17.58,29.57c-.57-1.76-1.06-3.3-1.52-4.73-.45-1.42-.87-2.73-1.29-4.04s-.83-2.61-1.29-4.02-.93-2.93-1.48-4.65l17.18-29.84c.59,1.75,1.11,3.29,1.59,4.72s.93,2.76,1.38,4.09.9,2.66,1.38,4.1C1266.76,730.33,1267.29,731.89,1267.9,733.68"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-57">
+              <path class="cls-144" d="M1295.03,735.28l-18.54,29.54c-2.62-.16-4.91-.3-7.04-.43-2.13-.13-4.09-.25-6.06-.37s-3.92-.23-6.05-.36c-2.12-.12-4.41-.26-7.02-.41l17.58-29.57c2.71.16,5.08.3,7.28.42s4.24.25,6.27.37c2.04.12,4.07.24,6.28.37C1289.93,734.98,1292.31,735.12,1295.03,735.28"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-58">
+              <g class="cls-18">
+                <path class="cls-149" d="M1240.86,819.65l-17.54,28.03q-3.97-13.76-7.84-27.22t-7.59-26.35-7.35-25.5-7.11-24.69l15.34-29.87q3.77,12.41,7.63,25.09,3.9,12.82,7.88,25.93,4.03,13.26,8.15,26.82Q1236.6,805.61,1240.86,819.65"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-33">
+              <g class="cls-18">
+                <path class="cls-149" d="M1237.49,855.54l-17.8,27.3q-1.32-4.74-2.64-9.45t-2.61-9.33-2.59-9.24-2.55-9.13l16.99-28.07q1.37,4.64,2.75,9.31,1.39,4.7,2.79,9.43,1.4,4.75,2.81,9.53Q1236.06,850.7,1237.49,855.54"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M1276.11,681.84q2.29,6.47,4.61,13.01t4.68,13.24,4.77,13.47,4.86,13.72c-2.72-.16-5.1-.3-7.3-.44-2.21-.13-4.24-.25-6.28-.37-2.03-.12-4.07-.24-6.27-.37s-4.57-.26-7.28-.42c-.61-1.79-1.14-3.35-1.63-4.8-.48-1.44-.93-2.77-1.38-4.1s-.9-2.66-1.38-4.09-1-2.97-1.59-4.72c-1.33-.05-2.49-.1-3.57-.14-1.08-.04-2.07-.08-3.07-.11s-1.99-.08-3.06-.12-2.24-.08-3.57-.13q4.27,12.97,8.64,26.24,4.42,13.42,8.94,27.16,4.57,13.91,9.26,28.14,4.74,14.41,9.6,29.17c1.47.23,2.77.42,3.97.61s2.31.36,3.42.53,2.22.34,3.42.53,2.5.39,3.98.62q1.7,5.05,3.42,10.14,1.73,5.11,3.47,10.26,1.74,5.18,3.5,10.39,1.77,5.24,3.55,10.53-9.62-1.9-19.21-3.74-9.58-1.84-19.12-3.62-9.54-1.78-19.04-3.5-9.49-1.72-18.96-3.39-1.43-4.84-2.85-9.65-1.41-4.78-2.81-9.53-1.4-4.73-2.79-9.43-1.38-4.67-2.75-9.31c1.46.2,2.73.37,3.91.54,1.18.16,2.27.31,3.37.46s2.18.31,3.37.47c1.19.17,2.46.35,3.92.56q-4.26-14.04-8.43-27.76-4.12-13.56-8.15-26.82-3.98-13.11-7.88-25.93-3.86-12.69-7.63-25.09c-1.32-.05-2.48-.09-3.55-.12s-2.06-.07-3.06-.11-1.98-.06-3.05-.1-2.23-.07-3.55-.11c.48,1.62.9,3.05,1.3,4.38s.75,2.56,1.11,3.79.73,2.47,1.13,3.82c.4,1.34.82,2.79,1.31,4.45-2.69-.13-5.04-.25-7.23-.36s-4.2-.2-6.22-.3c-2.01-.1-4.03-.2-6.21-.3-2.19-.11-4.54-.22-7.22-.34q-1.68-6.04-3.35-12.01-1.65-5.94-3.28-11.81-1.63-5.85-3.24-11.63-1.6-5.76-3.19-11.46H1276.11Z"/>
+          <g class="cls-17">
+            <g class="cls-30">
+              <g class="cls-17">
+                <path class="cls-151" d="M1313.82,869.79l-20.8,26.99q-9.24-1.86-18.45-3.66t-18.37-3.54-18.29-3.43-18.22-3.31l17.8-27.3q9.47,1.67,18.96,3.39,9.51,1.72,19.04,3.5,9.54,1.78,19.12,3.62Q1304.2,867.89,1313.82,869.79"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-35">
+              <g class="cls-18">
+                <path class="cls-149" d="M1147.99,841.31l-14.35,27.6q-4.96-21.44-9.76-42.16-4.71-20.37-9.28-40.07-4.48-19.39-8.83-38.15-4.28-18.47-8.42-36.36l11.7-30.33q4.43,18.15,9.01,36.89,4.65,19.06,9.47,38.77,4.89,20.05,9.96,40.81Q1142.65,819.43,1147.99,841.31"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M1147.58,681.84q5.08,18.84,10.34,38.33,5.35,19.83,10.89,40.36,5.64,20.9,11.49,42.56,5.95,22.06,12.12,44.94-5.57-.87-11.14-1.73t-11.12-1.7-11.1-1.66-11.07-1.63q-5.34-21.88-10.5-43-5.07-20.76-9.96-40.81-4.82-19.71-9.47-38.77-4.58-18.75-9.01-36.89H1147.58Z"/>
+          <g class="cls-17">
+            <g class="cls-38">
+              <g class="cls-17">
+                <path class="cls-151" d="M1192.42,848.03l-16.04,27.46q-5.36-.86-10.72-1.7t-10.69-1.66-10.68-1.63-10.65-1.59l14.35-27.6q5.53.81,11.07,1.63,5.55.82,11.1,1.66,5.56.84,11.12,1.7Q1186.85,847.16,1192.42,848.03"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-36">
+              <path class="cls-132" d="M1063.51,709.88l-10.36,29.93c-1.28-.03-2.39-.05-3.43-.08s-1.99-.05-2.95-.07c-.95-.02-1.91-.04-2.94-.07s-2.15-.05-3.43-.08l9.91-29.93c1.32.03,2.48.05,3.55.08,1.07.02,2.06.04,3.05.07s1.98.04,3.05.07S1062.19,709.85,1063.51,709.88"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-34">
+              <g class="cls-18">
+                <path class="cls-149" d="M1069.61,738.99l-10.77,29.48q-.72-3.64-1.44-7.26t-1.43-7.2-1.42-7.13-1.4-7.07l10.36-29.93q.75,3.58,1.51,7.17.75,3.61,1.51,7.25.77,3.64,1.53,7.31Q1068.83,735.29,1069.61,738.99"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-37">
+              <path class="cls-130" d="M1110.1,741.02l-12.19,29.45q-4.89-.27-9.78-.52t-9.77-.51-9.76-.49-9.76-.48l10.77-29.48q5.05.24,10.11.49,5.05.24,10.11.5,5.07.25,10.13.51Q1105.03,740.75,1110.1,741.02"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-31">
+              <g class="cls-18">
+                <path class="cls-149" d="M1082.54,800.73l-11.65,28.4q-.78-3.93-1.56-7.84t-1.54-7.76-1.53-7.69-1.51-7.61l11.19-28.97q.81,3.86,1.63,7.75.82,3.9,1.64,7.83.82,3.94,1.65,7.91Q1081.7,796.73,1082.54,800.73"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-32">
+              <g class="cls-18">
+                <path class="cls-149" d="M1031.51,826.98l-9.97,27.89q-3.2-19.37-6.3-38.14-3.06-18.49-6.02-36.43-2.92-17.66-5.75-34.81-2.79-16.9-5.5-33.32l8.26-30.33q2.9,16.65,5.89,33.8,3.03,17.42,6.16,35.38,3.18,18.25,6.46,37.07Q1028.07,807.22,1031.51,826.98"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M1096.16,681.84q1.68,7.14,3.38,14.37t3.45,14.65,3.52,14.93,3.59,15.23q-5.07-.27-10.14-.53-5.06-.26-10.13-.51-5.06-.26-10.11-.5-5.06-.25-10.11-.49-.78-3.7-1.55-7.38-.76-3.67-1.53-7.31-.76-3.64-1.51-7.25-.76-3.59-1.51-7.17c-1.32-.03-2.47-.06-3.55-.08s-2.06-.05-3.05-.07-1.98-.05-3.05-.07c-1.07-.03-2.23-.05-3.55-.08q2.14,10.64,4.31,21.49,2.2,10.95,4.44,22.11,2.26,11.27,4.56,22.76,2.33,11.61,4.7,23.44c1.42.13,2.66.25,3.82.36s2.22.21,3.29.31,2.13.2,3.29.31,2.4.23,3.82.37q-.84-4-1.68-7.98-.83-3.97-1.65-7.91-.83-3.93-1.64-7.83-.82-3.89-1.63-7.75,5.19.38,10.37.76,5.19.39,10.38.78,5.2.4,10.39.8,5.2.41,10.41.82,1.89,8.04,3.81,16.19,1.93,8.2,3.89,16.52,1.97,8.38,3.97,16.87,2.01,8.55,4.05,17.22-12.81-1.74-25.58-3.38-12.75-1.63-25.47-3.16-12.7-1.53-25.37-2.96-12.65-1.42-25.28-2.74-3.44-19.76-6.77-38.89-3.28-18.83-6.46-37.07-3.13-17.96-6.16-35.38-2.99-17.15-5.89-33.8H1096.16Z"/>
+          <g class="cls-17">
+            <g class="cls-79">
+              <g class="cls-17">
+                <path class="cls-151" d="M1133.21,839.22l-13.78,27.64q-12.33-1.7-24.61-3.31t-24.52-3.1-24.42-2.9-24.34-2.68l9.97-27.89q12.63,1.32,25.28,2.74,12.67,1.43,25.37,2.96,12.72,1.53,25.47,3.16Q1120.4,837.48,1133.21,839.22"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-50">
+              <path class="cls-129" d="M912.57,707.24l-5.22,29.97c-1.27-.02-2.38-.03-3.41-.04s-1.99-.03-2.94-.04-1.9-.02-2.93-.03c-1.03-.01-2.14-.02-3.41-.04l4.77-29.97c1.32.01,2.46.03,3.53.04s2.05.02,3.04.03,1.97.02,3.04.04S911.26,707.22,912.57,707.24"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-53">
+              <g class="cls-18">
+                <path class="cls-149" d="M915.38,733.51l-5.4,29.57q-.34-3.28-.67-6.55t-.66-6.49-.65-6.44-.65-6.39l5.22-29.97q.35,3.23.69,6.48.35,3.26.7,6.54.36,3.29.71,6.6Q915.02,730.18,915.38,733.51"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-55">
+              <path class="cls-131" d="M955.44,734.59l-6.79,29.55q-4.84-.14-9.67-.28t-9.67-.28-9.67-.25-9.66-.25l5.4-29.57q5.01.12,10.01.25,5.01.13,10.01.26,5.01.14,10.02.28Q950.43,734.44,955.44,734.59"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-54">
+              <g class="cls-18">
+                <path class="cls-149" d="M921.32,788.92l-5.81,28.62q-.36-3.52-.71-7.01t-.71-6.96-.7-6.89-.7-6.84l5.6-29.12q.37,3.47.75,6.96.37,3.5.75,7.02.38,3.53.76,7.08Q920.93,785.34,921.32,788.92"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-52">
+              <g class="cls-18">
+                <path class="cls-149" d="M867.88,815.22l-3.96,28.12q-1.19-17.69-2.34-34.88-1.14-16.95-2.25-33.43-1.09-16.26-2.15-32.07-1.05-15.6-2.07-30.79l3.33-30.33q1.08,15.4,2.21,31.24,1.13,16.06,2.3,32.58,1.19,16.76,2.41,34.01Q866.6,797.18,867.88,815.22"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M948.37,681.84q.85,6.39,1.72,12.85t1.75,13.07,1.79,13.29,1.81,13.54q-5.01-.15-10.02-.29-5.01-.14-10.02-.28-5-.13-10.01-.26-5-.13-10.01-.25-.36-3.33-.71-6.65-.35-3.31-.71-6.6-.35-3.28-.7-6.54-.34-3.25-.69-6.48c-1.31-.02-2.46-.03-3.53-.04s-2.06-.03-3.04-.04-1.97-.02-3.04-.03-2.21-.03-3.53-.04q.95,9.67,1.91,19.5.98,9.93,1.96,20.02,1,10.19,2.02,20.55,1.02,10.46,2.06,21.1c1.4.06,2.61.12,3.75.17s2.17.1,3.22.15c1.04.05,2.09.1,3.22.16s2.35.11,3.75.18q-.39-3.58-.77-7.14-.38-3.55-.76-7.08-.38-3.52-.75-7.02-.38-3.49-.75-6.96,5.1.19,10.21.39,5.11.2,10.21.4,5.11.21,10.23.44,5.11.22,10.22.45.96,7.1,1.92,14.29.97,7.23,1.95,14.55.99,7.36,1.99,14.82,1,7.5,2.02,15.1-12.45-.95-24.87-1.79-12.41-.85-24.81-1.59-12.38-.74-24.76-1.39-12.36-.64-24.72-1.17-1.28-18.04-2.52-35.55-1.22-17.25-2.41-34.01-1.17-16.53-2.3-32.58-1.13-15.84-2.21-31.24H948.37Z"/>
+          <g class="cls-17">
+            <g class="cls-41">
+              <g class="cls-17">
+                <path class="cls-151" d="M967.04,821.16l-7.59,28q-11.98-.92-23.95-1.75t-23.9-1.56-23.85-1.36-23.83-1.15l3.96-28.12q12.36.53,24.72,1.17,12.38.65,24.76,1.39,12.4.74,24.81,1.59Q954.59,820.21,967.04,821.16"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-39">
+              <g class="cls-18">
+                <path class="cls-149" d="M811.53,813.48l-1.91,28.16q-.56-17.45-1.11-34.4-.55-16.73-1.08-32.99-.52-16.05-1.03-31.66-.5-15.41-.98-30.42l1.61-30.33q.52,15.22,1.05,30.86.54,15.85,1.1,32.16.57,16.54,1.15,33.57Q810.92,795.7,811.53,813.48"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M845.54,681.84q.95,15.35,1.92,31.12.99,15.99,2,32.44,1.03,16.7,2.09,33.88,1.08,17.43,2.18,35.39-5.28-.18-10.55-.35t-10.55-.31-10.55-.28-10.55-.25q-.6-17.78-1.2-35.05-.58-17.03-1.15-33.57-.56-16.31-1.1-32.16-.53-15.64-1.05-30.86H845.54Z"/>
+          <g class="cls-17">
+            <g class="cls-51">
+              <g class="cls-17">
+                <path class="cls-151" d="M853.73,814.67l-3.44,28.13q-5.09-.18-10.17-.34t-10.17-.3-10.16-.28-10.17-.24l1.91-28.16q5.28.12,10.55.25,5.27.14,10.55.28,5.27.15,10.55.31Q848.45,814.49,853.73,814.67"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="cls-17">
+          <g class="cls-17">
+            <g class="cls-40">
+              <g class="cls-18">
+                <path class="cls-153" d="M755.61,681.84l.11,30.33q0,2.98-.02,5.97t0,6.01-.02,6.06-.01,6.1l-.12-29.98q.01-3.11.02-6.2,0-3.08.01-6.14,0-3.06.01-6.1Q755.6,684.86,755.61,681.84"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-42">
+              <path class="cls-138" d="M755.55,706.33l.12,29.98c-1.26,0-2.37,0-3.39,0s-1.97.01-2.91.01-1.89,0-2.91,0c-1.02,0-2.13,0-3.38,0l-.56-29.98c1.3,0,2.44,0,3.5,0s2.04,0,3.01,0,1.96,0,3.02,0S754.25,706.33,755.55,706.33"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-91">
+              <path class="cls-137" d="M703.24,706.45l1.89,29.98c-1.26,0-2.37.01-3.39.02s-1.97,0-2.91.01-1.89.01-2.91.02-2.13,0-3.39.01l-2.33-29.98c1.31,0,2.45,0,3.51-.01s2.03-.01,3.01-.02,1.95,0,3.01-.01S701.93,706.45,703.24,706.45"/>
+            </g>
+          </g>
+          <g class="cls-17">
+            <g class="cls-92">
+              <g class="cls-18">
+                <path class="cls-153" d="M742.52,706.34l.56,29.99q-.1,9.24-.21,18.62t-.21,19.09-.21,19.55-.22,20.06l-.62-28.7q.12-10.29.24-20.41.12-10.03.23-19.89.11-9.78.22-19.39Q742.41,715.72,742.52,706.34"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-150" d="M755.61,681.84q0,3.02-.02,6.05t0,6.1-.02,6.14-.02,6.2c-1.3,0-2.44,0-3.5,0s-2.04,0-3.02,0-1.95,0-3.01,0-2.2.01-3.5.01q-.11,9.38-.22,18.92-.11,9.61-.22,19.39-.11,9.86-.23,19.89-.12,10.12-.24,20.41c1.38,0,2.58,0,3.7-.01,1.12,0,2.15-.01,3.19-.02s2.06,0,3.18,0,2.32,0,3.69,0c0-1.38,0-2.58,0-3.69v-3.16c.02-1.02.02-2.04.02-3.14,0-1.1,0-2.28.01-3.63q5.13,0,10.27.01,5.13.01,10.26.04,5.14.02,10.27.05,5.13.04,10.27.08.13,5.1.26,10.24.13,5.16.25,10.37.13,5.23.27,10.51.13,5.3.26,10.64-4.55-.05-9.11-.09-4.55-.05-9.1-.07-4.56-.03-9.11-.05-4.55,0-9.1,0-9.5,0-19.01.05-9.5.06-19,.18-9.51.12-19.01.31-9.52.18-19.03.42.17-3.59.34-7.16.17-3.56.34-7.11.17-3.53.34-7.03.17-3.5.33-6.98c1.38-.03,2.59-.06,3.71-.08s2.15-.04,3.18-.07,2.07-.04,3.18-.06c1.12-.02,2.33-.04,3.71-.07q.4-10.34.8-20.51.39-10.08.77-19.99.39-9.82.76-19.48.37-9.58.74-19c-1.31,0-2.45,0-3.51.02s-2.03,0-3.01.01-1.95.01-3.01.02-2.2,0-3.51.01q.15-3.13.3-6.24.15-3.11.3-6.19.15-3.08.29-6.15.15-3.05.3-6.09H755.61Z"/>
+          <g class="cls-17">
+            <g class="cls-93">
+              <g class="cls-17">
+                <path class="cls-151" d="M797.51,813.24l-1.4,28.16q-4.39-.05-8.78-.09t-8.77-.07-8.78-.04-8.77-.02q-9.16,0-18.32.06-9.15.06-18.31.18-9.16.12-18.33.3-9.16.18-18.34.42l-2.67-28.15q9.51-.24,19.03-.42,9.5-.19,19.01-.31,9.5-.12,19-.18,9.51-.06,19.01-.06,4.55,0,9.1.01,4.55.02,9.11.05,4.55.02,9.1.07Q792.96,813.19,797.51,813.24"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <polygon points="772.93 992.08 770.06 889.24 772.74 831.37 884.4 831.37 889.01 884.33 887.04 896.13 890.04 896.13 895.02 953.42 883.99 992.08 772.93 992.08"/>
+        <path d="M880.87,906.13h-5.63l3.7-22.19-3.71-42.57h-92.94l-2.22,47.97,2.58,92.74h93.79l8.46-29.63L880.87,906.13ZM826.67,928.96l-1-19.19h5.72l1.07,19.19H826.67Z"/>
+        <polygon points="706.14 992.08 704.84 969.36 672.91 969.36 671.27 992.08 600.81 992.08 589.77 953.42 592.77 918.96 606.66 918.96 597.67 862.72 600.4 831.37 671.81 831.37 673.75 852.36 684.25 852.36 685.98 873.94 691.65 873.94 692.22 852.36 705.63 852.36 706 831.37 778.79 831.37 779.33 862.43 777.52 918.96 780.31 918.96 780.9 952.65 778.65 992.08 706.14 992.08"/>
+        <polygon points="756.4 928.96 756.23 909.77 767.81 909.77 769.33 862.36 768.96 841.37 715.82 841.37 715.46 862.36 701.96 862.36 701.39 883.94 676.75 883.94 675.02 862.36 664.63 862.36 662.69 841.37 609.57 841.37 607.74 862.36 615.32 909.77 617.44 909.77 615.94 928.96 601.94 928.96 599.89 952.45 608.35 982.08 661.97 982.08 664.11 952.28 675.27 952.28 676.23 959.36 702.69 959.36 703.22 952.28 713.89 952.28 713.89 952.45 715.58 982.08 769.2 982.08 770.9 952.45 770.49 928.96 756.4 928.96"/>
+      </g>
+      <g>
+        <g class="cls-17">
+          <polygon class="cls-139" points="836.7 862.36 831.39 909.77 818.64 909.77 823.19 862.36 836.7 862.36"/>
+          <g class="cls-157">
+            <polygon class="cls-3" points="838.01 883.94 832.56 930.74 831.39 909.77 836.7 862.36 838.01 883.94"/>
+          </g>
+          <polygon class="cls-145" points="878.94 883.94 871.15 930.74 832.56 930.74 838.01 883.94 878.94 883.94"/>
+          <g class="cls-157">
+            <polygon class="cls-3" points="840.76 928.96 835 959.36 833.76 952.28 839.37 906.13 840.76 928.96"/>
+          </g>
+          <g class="cls-157">
+            <polygon class="cls-3" points="785.19 952.45 782.65 982.08 780.07 889.34 782.29 841.37 785.19 952.45"/>
+          </g>
+          <polygon class="cls-148" points="875.23 841.37 878.94 883.94 838.01 883.94 836.7 862.36 823.19 862.36 826.67 928.96 840.76 928.96 839.37 906.13 880.87 906.13 884.9 952.45 785.19 952.45 782.29 841.37 875.23 841.37"/>
+          <polygon class="cls-151" points="884.9 952.45 876.44 982.08 782.65 982.08 785.19 952.45 884.9 952.45"/>
+        </g>
+        <g class="cls-17">
+          <polygon class="cls-140" points="621.16 862.36 627.98 909.77 615.32 909.77 607.74 862.36 621.16 862.36"/>
+          <g class="cls-157">
+            <polygon class="cls-159" points="662.69 841.37 667.12 889.34 666.15 909.77 661.6 862.36 662.69 841.37"/>
+          </g>
+          <polygon class="cls-146" points="769.33 862.36 767.81 909.77 755.06 909.77 755.82 862.36 769.33 862.36"/>
+          <g class="cls-157">
+            <polygon class="cls-13" points="675.02 862.36 678.81 909.77 677.97 930.74 674.08 883.94 675.02 862.36"/>
+          </g>
+          <polygon class="cls-109" points="673.11 906.13 677.12 952.28 664.11 952.28 659.31 906.13 673.11 906.13"/>
+          <polygon class="cls-110" points="714.7 906.13 716.3 952.28 703.22 952.28 700.81 906.13 714.7 906.13"/>
+          <polygon class="cls-111" points="700.22 928.96 702.69 959.36 676.23 959.36 672.12 928.96 700.22 928.96"/>
+          <g class="cls-157">
+            <polygon class="cls-14" points="700.81 906.13 703.22 952.28 702.69 959.36 700.22 928.96 700.81 906.13"/>
+          </g>
+          <g class="cls-157">
+            <polygon class="cls-159" points="659.31 906.13 664.11 952.28 661.97 982.08 656.89 952.45 659.31 906.13"/>
+          </g>
+          <polygon class="cls-151" points="656.89 952.45 661.97 982.08 608.35 982.08 599.89 952.45 656.89 952.45"/>
+          <polygon class="cls-148" points="768.96 841.37 769.33 862.36 755.82 862.36 756.4 928.96 770.49 928.96 770.9 952.45 713.89 952.45 714.7 906.13 700.81 906.13 700.22 928.96 672.12 928.96 673.11 906.13 659.31 906.13 656.89 952.45 599.89 952.45 601.94 928.96 615.94 928.96 621.16 862.36 607.74 862.36 609.57 841.37 662.69 841.37 661.6 862.36 675.02 862.36 674.08 883.94 701.39 883.94 701.96 862.36 715.46 862.36 715.82 841.37 768.96 841.37"/>
+          <polygon class="cls-151" points="770.9 952.45 769.2 982.08 715.58 982.08 713.89 952.45 770.9 952.45"/>
+        </g>
+      </g>
+      <g>
+        <g class="cls-17">
+          <path class="cls-1" d="M1432.73,856.8l3.6-4.41c5.47,1.04,9.99,1.93,15.46,3l-3.58,4.39C1445.38,859.24,1440.84,858.35,1432.73,856.8Z"/>
+          <path class="cls-1" d="M1381.78,847.33c-.26-.42-.75-1.2-1.41-1.81-.34-.33-.34-.33-5.34-4.47,5.37.95,9.82,1.75,15.18,2.73l7.89,6.52C1386.91,848.26,1381.79,847.34,1381.78,847.33Z"/>
+          <g class="cls-17">
+            <g class="cls-90">
+              <g class="cls-17">
+                <path class="cls-158" d="M1306.62,864.09l6.94,4.95s.01.03.02.04l-6.97-5.02S1306.62,864.08,1306.62,864.09"/>
+                <path class="cls-161" d="M1306.61,864.06l6.97,5.02s0,.02,0,.04l-6.99-5.1S1306.6,864.04,1306.61,864.06"/>
+                <path class="cls-153" d="M1306.59,864.02l7,5.1s0,.02.01.03l-7.02-5.17S1306.59,864,1306.59,864.02"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-1" d="M1281.3,830.66l3.79-4.48c5.23.8,9.56,1.47,14.79,2.3l-3.77,4.46C1293.89,832.6,1289.55,831.93,1281.3,830.66Z"/>
+          <path class="cls-1" d="M1232.58,823.53c-.52-.79-.82-1.15-1.45-1.75-1.39-1.31-3.38-2.92-4.84-4.17,5.15.72,9.42,1.31,14.58,2.04l7.06,6.05C1237.37,824.21,1232.59,823.54,1232.58,823.53Z"/>
+          <path class="cls-1" d="M1064.15,804.01l4.17-4.63c5.03.47,9.19.87,14.22,1.35l6.29,5.63C1077.04,805.23,1072.87,804.83,1064.15,804.01Z"/>
+          <path class="cls-1" d="M1082.2,774.73l-6.26-5.47q20.78,1.51,41.54,3.17l-4.03,4.69C1103.25,776.31,1089.42,775.26,1082.2,774.73Z"/>
+          <path class="cls-1" d="M1367.75,764.58l3.52-4.71c4.93.44,9.02.82,13.96,1.28l7.71,5.73C1379.83,765.67,1375.74,765.29,1367.75,764.58Z"/>
+          <path class="cls-1" d="M1115.42,686.84l-6.37-5q19.27,0,38.52,0l-3.83,5C1134.74,686.84,1121.89,686.84,1115.42,686.84Z"/>
+          <path class="cls-1" d="M1360.63,686.84l-7.41-5q25.72,0,51.43,0l-3.28,5C1387.5,686.84,1370.37,686.84,1360.63,686.84Z"/>
+          <path class="cls-1" d="M1012.18,686.84l-5.95-5q44.96,0,89.92,0l-3.96,5C1066.18,686.84,1036.2,686.84,1012.18,686.84Z"/>
+          <path class="cls-1" d="M1296.13,686.84l-7.12-5q25.7,0,51.4,0l-3.4,5C1323.28,686.84,1306.14,686.84,1296.13,686.84Z"/>
+          <path class="cls-1" d="M1167.05,686.84l-6.58-5q57.82,0,115.64,0l-3.54,5C1237.56,686.84,1199.01,686.84,1167.05,686.84Z"/>
+        </g>
+        <g class="cls-17">
+          <path class="cls-1" d="M902.82,793.07l4.56-4.8c4.93.21,9.01.41,13.94.65l5.6,5.29C916.16,793.68,912.07,793.49,902.82,793.07Z"/>
+          <path class="cls-1" d="M923.88,765.93l-5.58-5.2q20.42.74,40.86,1.67l-4.4,4.8C945.34,766.79,931.72,766.22,923.88,765.93Z"/>
+          <path class="cls-1" d="M863.8,686.84l-5.36-5q44.97,0,89.93,0l-4.38,5C918.39,686.84,888.42,686.84,863.8,686.84Z"/>
+        </g>
+        <g class="cls-17">
+          <path class="cls-1" d="M812.2,686.84l-5.17-5q19.25,0,38.51,0l-4.7,5C832.71,686.84,819.86,686.84,812.2,686.84Z"/>
+        </g>
+        <g class="cls-17">
+          <path class="cls-1" d="M691.17,790.6l-4.78-4.89c4.87-.11,8.9-.19,13.77-.28l4.81,4.91C695.4,790.53,691.36,790.61,691.17,790.6Z"/>
+          <path class="cls-1" d="M736.56,789.98l5.06-5.03c4.86-.02,8.89-.03,13.75-.04l4.99,4.99C750.53,789.92,746.49,789.93,736.56,789.98Z"/>
+          <path class="cls-1" d="M760.39,776.3l-5-5q20.55,0,41.08.18l-4.87,4.96C782.76,776.38,769.06,776.31,760.39,776.3Z"/>
+          <path class="cls-1" d="M696.15,686.84l-4.76-5q32.1,0,64.21,0l-5.01,5C734.2,686.84,712.79,686.84,696.15,686.84Z"/>
+        </g>
+        <g class="cls-17">
+          <path class="cls-1" d="M38.26,866.02l-3.55-4.38c5.52-1.12,10.09-2.05,15.61-3.15l3.56,4.39C45.8,864.5,41.22,865.43,38.26,866.02Z"/>
+          <g class="cls-17">
+            <g class="cls-104">
+              <g class="cls-17">
+                <path class="cls-158" d="M170.43,841.32l.63-5.18s.02,0,.03,0l-.69,5.18S170.42,841.32,170.43,841.32"/>
+                <path class="cls-161" d="M170.4,841.32l.69-5.18s.02,0,.03,0l-.75,5.19S170.39,841.32,170.4,841.32"/>
+                <path class="cls-153" d="M170.37,841.33l.75-5.2s.02,0,.03,0l-.81,5.2S170.36,841.33,170.37,841.33"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-1" d="M191.74,837.75l-3.73-4.46c5.27-.86,9.64-1.58,14.91-2.43l3.75,4.46C198.46,836.65,194.09,837.37,191.74,837.75Z"/>
+          <path class="cls-1" d="M240.27,830.06l7.21-6.13c5.19-.77,9.5-1.41,14.69-2.17l3.83,4.5C257.71,827.47,253.4,828.11,240.27,830.06Z"/>
+          <path class="cls-1" d="M324.48,818.26l-3.93-4.53c5.11-.66,9.33-1.2,14.44-1.84l3.95,4.55C330.52,817.49,326.28,818.04,324.48,818.26Z"/>
+          <path class="cls-1" d="M387.82,809.26c-.42.38-.78.72-1.37,1.58,0,0-4.58.51-14.8,1.65l6.56-5.77c5.04-.56,9.21-1.02,14.25-1.58C392.46,805.14,387.82,809.26,387.82,809.26Z"/>
+          <path class="cls-1" d="M271.87,807.47l-3.81-4.56q21.58-2.72,43.18-5.25l-6.88,5.84C297.43,804.32,283.04,806.08,271.87,807.47Z"/>
+          <path class="cls-1" d="M485.57,801.22l6.03-5.49c4.98-.4,9.1-.72,14.09-1.11l4.3,4.68C501.1,799.99,496.97,800.32,485.57,801.22Z"/>
+          <path class="cls-1" d="M566.05,795.56l-4.42-4.75c4.9-.29,8.98-.52,13.88-.79l4.47,4.76C570.9,795.29,566.81,795.52,566.05,795.56Z"/>
+          <path class="cls-1" d="M611.72,793.2l5.52-5.24c4.88-.21,8.93-.38,13.82-.56l4.61,4.84C626.38,792.59,622.33,792.75,611.72,793.2Z"/>
+          <path class="cls-1" d="M176.33,779.68c-.75.61-1.18,1.04-1.87,2.07,0,0-4.79.52-15.25,1.66l7.57-5.85c5.03-.55,9.21-1,14.25-1.54C181.03,776.02,176.33,779.68,176.33,779.68Z"/>
+          <path class="cls-1" d="M124.82,766.88l7.7-5.73c4.94-.46,9.03-.83,13.97-1.28l3.52,4.7C142.01,765.3,137.92,765.67,124.82,766.88Z"/>
+          <path class="cls-1" d="M264.29,755.17l7.02-5.53q20.55-1.52,41.09-2.88l-6.84,5.47C299.06,752.67,285.36,753.63,264.29,755.17Z"/>
+          <path class="cls-1" d="M670.25,749.85c-.3.3-.31.31-.54.58,0,0-4.08.06-13.6.24l5.34-5.1c4.77-.09,8.72-.15,13.5-.23C674.95,745.34,670.25,749.85,670.25,749.85Z"/>
+          <path class="cls-1" d="M387.6,747.13l6.46-5.37c4.78-.27,8.73-.47,13.51-.73l4.01,4.8C403.06,746.28,399.11,746.49,387.6,747.13Z"/>
+          <path class="cls-1" d="M616.88,738.19l5.5-5.12c4.69-.1,8.59-.17,13.29-.26l4.6,4.91C631.07,737.9,627.17,737.97,616.88,738.19Z"/>
+          <path class="cls-1" d="M528.58,686.84l-4.24-5q19.25,0,38.51,0l-5.74,5C550.02,686.84,537.17,686.84,528.58,686.84Z"/>
+          <path class="cls-1" d="M116.39,686.84l-3.28-5q51.41,0,102.83,0l-7.19,5C181.66,686.84,147.38,686.84,116.39,686.84Z"/>
+          <path class="cls-1" d="M477.01,686.84l-4.1-5q19.27,0,38.53,0l-5.94,5C498.6,686.84,485.76,686.84,477.01,686.84Z"/>
+          <path class="cls-1" d="M580.14,686.84l-4.39-5q25.7,0,51.41,0h51.41l-5.29,5c-11.84,0-28.98,0-46.12,0H580.14Z"/>
+          <path class="cls-1" d="M245.18,686.84l-3.53-5q51.41,0,102.81,0l-6.63,5C310.19,686.84,275.92,686.84,245.18,686.84Z"/>
+          <path class="cls-1" d="M361.08,686.84l-3.8-5q51.41,0,102.82,0l-6.15,5C425.83,686.84,391.55,686.84,361.08,686.84Z"/>
+          <path class="cls-103" d="M1451.79,855.39l-3.58,4.39c-2.83-.54-7.37-1.43-15.48-2.98l3.6-4.41C1441.8,853.43,1446.33,854.32,1451.79,855.39ZM1375.03,841.05l7.79,6.46c-3.31-.58,1.15.22,15.28,2.79l-7.89-6.52C1384.85,842.8,1380.4,842,1375.03,841.05ZM1281.3,830.66c8.25,1.27,12.59,1.94,14.81,2.28l3.77-4.46c-5.23-.83-9.56-1.5-14.79-2.3L1281.3,830.66ZM1226.29,817.61l6.99,6.02c-2.53-.35,1.74.25,14.65,2.07l-7.06-6.05C1235.71,818.92,1231.44,818.33,1226.29,817.61ZM1068.32,799.38l-4.17,4.63c8.72.82,12.89,1.22,24.68,2.35l-6.29-5.63C1077.51,800.25,1073.35,799.85,1068.32,799.38ZM1082.2,774.73c7.22.53,21.05,1.58,31.25,2.39l4.03-4.69q-20.76-1.66-41.54-3.17L1082.2,774.73ZM1385.23,761.15c-4.94-.46-9.03-.84-13.96-1.28l-3.52,4.71c7.99.71,12.08,1.09,25.19,2.3L1385.23,761.15ZM1115.42,686.84h28.32l3.83-5h-38.52L1115.42,686.84ZM1360.63,686.84h40.74l3.28-5h-51.43L1360.63,686.84ZM1096.15,681.84h-89.92l5.95,5h80.01L1096.15,681.84ZM1296.13,686.84h40.88l3.4-5h-51.41L1296.13,686.84ZM1167.05,686.84h105.52l3.54-5h-115.64L1167.05,686.84ZM907.38,788.27l-4.56,4.8c9.25.42,13.34.61,24.1,1.14l-5.6-5.29C916.39,788.68,912.31,788.48,907.38,788.27ZM923.88,765.93c7.84.29,21.46.86,30.88,1.27l4.4-4.8q-20.43-.93-40.86-1.67L923.88,765.93ZM948.37,681.84h-89.93l5.36,5h80.19L948.37,681.84ZM812.2,686.84h28.64l4.7-5h-38.51L812.2,686.84ZM686.39,785.71l4.78,4.89c.19,0,4.23-.07,13.8-.26l-4.81-4.91C695.29,785.52,691.26,785.6,686.39,785.71ZM741.62,784.95l-5.06,5.03c9.93-.05,13.97-.06,23.8-.08l-4.99-4.99C750.51,784.92,746.48,784.93,741.62,784.95ZM760.39,776.3c8.67.01,22.37.08,31.21.14l4.87-4.96q-20.54-.17-41.07-.18L760.39,776.3ZM750.59,686.84l5.01-5h-64.21l4.76,5H750.59ZM34.71,861.64l3.55,4.38c2.96-.59,7.54-1.52,15.62-3.14l-3.56-4.39C44.8,859.59,40.23,860.52,34.71,861.64ZM188.01,833.29l3.73,4.46c2.35-.38,6.72-1.1,14.93-2.43l-3.75-4.46C197.65,831.71,193.28,832.43,188.01,833.29ZM247.48,823.93l-7.21,6.13c13.13-1.95,17.44-2.59,25.73-3.8l-3.83-4.5C256.98,822.52,252.67,823.16,247.48,823.93ZM323.8,813.31c-1.05.13-2.13.27-3.25.42l3.93,4.53c.4-.05.91-.11,1.55-.19,2.31-.3,6.34-.81,12.91-1.63l-3.95-4.55C331,812.39,327.55,812.83,323.8,813.31ZM378.21,806.72l-6.56,5.77c12.15-1.36,16.32-1.82,14.32-1.6l6.49-5.75C387.42,805.7,383.25,806.16,378.21,806.72ZM271.87,807.47c11.17-1.39,25.56-3.15,32.49-3.97l6.88-5.84q-21.6,2.54-43.18,5.25L271.87,807.47ZM491.6,795.73l-6.03,5.49c11.4-.9,15.53-1.23,24.42-1.92l-4.3-4.68C500.7,795.01,496.58,795.33,491.6,795.73ZM561.63,790.81l4.42,4.75c.76-.04,4.85-.27,13.93-.78l-4.47-4.76C570.61,790.29,566.53,790.52,561.63,790.81ZM624.94,787.64c-2.5.1-4.97.2-7.7.32l-5.52,5.24c5.94-.25,9.82-.42,13.71-.57,3.07-.12,6.14-.24,10.24-.39l-4.61-4.84C628.91,787.48,626.92,787.56,624.94,787.64ZM166.78,777.56l-7.57,5.85c13.13-1.43,17.32-1.88,14.33-1.56l7.49-5.83C175.99,776.56,171.81,777.01,166.78,777.56ZM132.52,761.15l-7.7,5.73c13.1-1.21,17.19-1.58,25.19-2.31l-3.52-4.7C141.55,760.32,137.46,760.69,132.52,761.15ZM264.29,755.17c21.07-1.54,34.77-2.5,41.27-2.94l6.84-5.47q-20.55,1.37-41.09,2.88L264.29,755.17ZM661.45,745.57l-5.34,5.1c10.2-.19,14.15-.25,13.54-.24l5.3-5.09C670.17,745.42,666.22,745.48,661.45,745.57ZM394.06,741.76l-6.46,5.37c11.51-.64,15.46-.85,23.98-1.3l-4.01-4.8C402.79,741.29,398.84,741.49,394.06,741.76ZM622.38,733.07l-5.5,5.12c10.29-.22,14.19-.29,23.39-.47l-4.6-4.91C630.97,732.9,627.07,732.97,622.38,733.07ZM524.34,681.84l4.24,5h28.53l5.74-5H524.34ZM116.39,686.84h92.36l7.19-5h-102.83L116.39,686.84ZM477.01,686.84h28.49l5.94-5h-38.53L477.01,686.84ZM575.75,681.84l4.39,5h93.14l5.29-5H575.75ZM245.18,686.84h92.65l6.63-5h-102.81L245.18,686.84ZM361.08,686.84h92.87l6.15-5h-102.82L361.08,686.84ZM150.21,844.78l15.12-2.61,7.62-6.35-15.04,2.57L150.21,844.78Z"/>
+        </g>
+        <g>
+          <path class="cls-107" d="M633.4,759.63l5.45-5.16c-10.39.29-14.35.4-23.58.71l4.58,4.85C624.65,759.88,628.61,759.76,633.4,759.63Z"/>
+          <path class="cls-107" d="M414.67,710.86l6.36-5.18c-11.14.3-14.99.4-23.46.63l3.95,4.9C406.18,711.08,410.02,710.98,414.67,710.86Z"/>
+          <path class="cls-107" d="M361.86,712.35l6.58-5.19c-11.39.33-15.25.44-13.12.38l-6.64,5.21C353.34,712.6,357.2,712.49,361.86,712.35Z"/>
+          <path class="cls-107" d="M585.47,707.48l5.65-5.07c-10.35.13-14.17.19-13.02.17l-5.7,5.08C577.02,707.6,580.84,707.54,585.47,707.48Z"/>
+          <path class="cls-107" d="M637.86,706.9l5.44-5.05c-10.11.07-13.93.11-23.05.23l4.56,4.94C629.41,706.97,633.24,706.93,637.86,706.9Z"/>
+          <path class="cls-107" d="M295.67,714.51l6.86-5.24c-11.72.41-15.6.54-23.79.84l3.69,4.87C287.11,714.81,290.99,714.67,295.67,714.51Z"/>
+          <path class="cls-107" d="M20.71,906.26l-8.67,7.37q32.71-8.32,65.49-16.2l-3.67-4.26C54.49,897.8,32.65,903.2,20.71,906.26Z"/>
+          <path class="cls-107" d="M115.2,804.08c5.17-.73,9.45-1.32,14.61-2.04l7.81-6.13c-13.66,1.9-17.94,2.48-25.98,3.62L115.2,804.08Z"/>
+          <path class="cls-107" d="M236.37,711.72h0C235.32,711.76,235.3,711.76,236.37,711.72Z"/>
+          <path class="cls-107" d="M242.48,716.48l7.12-5.29c-7.3.29-11.58.47-13.23.53l-7.18,5.29C233.89,716.82,237.78,716.67,242.48,716.48Z"/>
+          <path class="cls-107" d="M108.57,722.38l7.75-5.39c-12.75.63-16.68.82-13.37.66l-7.8,5.39C99.89,722.81,103.82,722.61,108.57,722.38Z"/>
+          <path class="cls-107" d="M703.24,706.45l5.2-5.03c-9.84.05-13.65.07-12.99.07l-5.25,5.02C694.81,706.49,698.62,706.47,703.24,706.45Z"/>
+          <path class="cls-107" d="M1103.7,735.68c-6.86-.38-20.34-1.06-29.99-1.5l-4.11,4.81q20.25.96,40.49,2.03L1103.7,735.68Z"/>
+          <path class="cls-107" d="M1287.8,729.84c-2.07-.13-10.02-.6-16.25-.95l-3.66,4.79c9.6.56,17.54,1.03,27.14,1.6L1287.8,729.84Z"/>
+          <path class="cls-107" d="M1417.31,806.17q14.78,2.12,29.57,4.32l-8.11-6.27c-1.01-.15-10.89-1.59-29.41-4.24L1417.31,806.17Z"/>
+          <path class="cls-107" d="M1422.61,723.04l-7.8-5.39c3.3.16-.64-.03-13.38-.66l7.74,5.39C1413.93,722.61,1417.86,722.81,1422.61,723.04Z"/>
+          <path class="cls-107" d="M1261.92,715.97l3.63-4.87c-8.14-.31-12.03-.45-23.9-.89l7,5.26C1253.34,715.65,1257.23,715.79,1261.92,715.97Z"/>
+          <path class="cls-107" d="M1063.51,709.88l4.08-4.89c-8.63-.22-12.49-.31-23.4-.56l6.13,5.15C1054.98,709.69,1058.85,709.77,1063.51,709.88Z"/>
+          <path class="cls-107" d="M755.55,706.33l-4.99-4.99c.38,0-3.44,0-12.99.02l4.95,4.99C747.13,706.34,750.94,706.34,755.55,706.33Z"/>
+          <path class="cls-107" d="M912.57,707.24l4.5-4.95c-9.09-.11-12.94-.15-23.16-.27l5.52,5.07C904.08,707.14,907.93,707.18,912.57,707.24Z"/>
+          <path class="cls-107" d="M955.44,734.59l-5.74-5.17c-7.46-.23-20.84-.58-29.81-.8l-4.51,4.9Q935.41,733.99,955.44,734.59Z"/>
+          <path class="cls-107" d="M290.37,731.45q20.23-1.08,40.46-2.06l-3.82-4.82c-9.93.47-23.4,1.16-29.72,1.5L290.37,731.45Z"/>
+          <path class="cls-107" d="M816.36,808.59l-4.83,4.89q21.11.47,42.2,1.19l-5.33-5.19C839.79,809.17,825.76,808.78,816.36,808.59Z"/>
+          <path class="cls-107" d="M1152.05,836.85l-4.06,4.46q22.22,3.24,44.44,6.73l-6.84-6.14C1178.36,840.75,1163.54,838.52,1152.05,836.85Z"/>
+          <path class="cls-107" d="M1195.56,713.61c4.67.14,8.54.28,13.21.44l3.74-4.87c-8.24-.29-12.11-.43-23.71-.78L1195.56,713.61Z"/>
+          <path class="cls-107" d="M1083,827.74c-16.98-2.04-33.97-3.95-47.22-5.34l-4.27,4.58q25.47,2.66,50.89,5.73t50.81,6.51l-6.54-5.93C1116.91,831.93,1099.96,829.77,1083,827.74Z"/>
+          <path class="cls-107" d="M917.77,812.79c-16.55-.99-33.08-1.87-45.22-2.37l-4.67,4.8q24.81,1.08,49.6,2.57t49.56,3.37l-5.78-5.45C950.85,814.88,934.31,813.77,917.77,812.79Z"/>
+          <path class="cls-107" d="M1177.37,723.92l-3.84,4.83c9.5.44,17.38.83,26.88,1.3l-6.78-5.34C1191.15,724.57,1183.28,724.19,1177.37,723.92Z"/>
+          <path class="cls-107" d="M101.76,886.63l-8.15,7.02q31.72-7.33,63.52-14.21l-3.76-4.3C134.86,879.13,113.67,883.85,101.76,886.63Z"/>
+          <path class="cls-107" d="M1276.6,857.56c-12.75-2.4-25.46-4.71-35.19-6.41l-3.92,4.39q19.12,3.37,38.19,6.93t38.14,7.33l-7.49-6.58C1302.05,862.36,1289.33,859.93,1276.6,857.56Z"/>
+          <path class="cls-107" d="M1344.21,796.24c10.28,1.31,18.79,2.44,29.07,3.82l3.6-4.57c-13.23-1.78-21.73-2.9-29.03-3.83L1344.21,796.24Z"/>
+          <path class="cls-107" d="M1301.94,717.55c4.71.2,8.61.35,13.32.56l3.53-4.85c-8.03-.36-11.94-.51-13.29-.56L1301.94,717.55Z"/>
+          <path class="cls-107" d="M1464.3,898.1c-3.78-.94-17.21-4.17-30.64-7.32-13.45-3.19-26.9-6.28-37.74-8.71l-3.72,4.29q20.18,4.54,40.31,9.28t40.24,9.69L1464.3,898.1Z"/>
+          <path class="cls-107" d="M317.25,844.27l-6.92,6.18q37.01-5.99,74.1-11.21l-4.08-4.47C358.97,837.78,334.27,841.48,317.25,844.27Z"/>
+          <path class="cls-107" d="M255.91,781.29l3.77,4.62q21.23-2.32,42.48-4.52l-3.84-4.63C287.48,777.88,273.29,779.38,255.91,781.29Z"/>
+          <path class="cls-107" d="M233.11,859.1c-20.43,3.86-40.84,7.89-52.59,10.34l-7.67,6.69q30.57-6.31,61.19-12.12t61.33-11.06l-3.94-4.4C274.04,851.52,253.58,855.2,233.11,859.1Z"/>
+          <path class="cls-107" d="M188.38,756.19l-3.59-4.71c-1.78.14-5.86.49-13.94,1.21l3.57,4.71C179.35,756.95,183.45,756.61,188.38,756.19Z"/>
+          <path class="cls-107" d="M148.94,720.47c4.72-.22,8.64-.41,13.37-.61l7.48-5.33c-12.44.53-16.35.72-24.28,1.09L148.94,720.47Z"/>
+          <path class="cls-107" d="M761.2,808.02c-25.43,0-50.87.33-70.91.84l-5.26,5.14q38.08-.98,76.17-.98,18.15,0,36.32.22l-5.13-5.06C785.46,808.08,773.31,808.01,761.2,808.02Z"/>
+          <path class="cls-107" d="M657.64,727.43l4.69,4.93c4.72-.07,8.65-.13,13.37-.18l-4.72-4.95C670.9,727.23,666.99,727.28,657.64,727.43Z"/>
+          <path class="cls-107" d="M614.08,812c-18.9,1.03-37.76,2.21-50.57,3.18l-5.75,5.43q28.29-2.07,56.6-3.62t56.63-2.56l-4.73-4.83C651.86,810.08,632.98,810.96,614.08,812Z"/>
+          <path class="cls-107" d="M382.3,768.89l4.01,4.69q27.74-2.3,55.5-4.32l-4.12-4.71Q415.5,766.14,382.3,768.89Z"/>
+          <path class="cls-107" d="M492.62,821.37c-16.78,1.66-33.56,3.45-43.53,4.63l-6.25,5.75q25.13-2.9,50.28-5.4t50.34-4.61l-4.4-4.65C526.23,818.16,509.42,819.7,492.62,821.37Z"/>
+        </g>
+      </g>
+      <path class="cls-108" d="M1414.81,717.65c-2.78-6.36-8.77-20.09-13.44-30.81l3.28-5q8.96,20.59,17.96,41.2l-4.6-3.18s-.2,0-.61-.03l-.52-.75L1414.81,717.65ZM1451.79,855.39l-3.58,4.39c5.95,14.18,12.94,30.82,16.09,38.32l8.45,7.23Q1462.26,880.33,1451.79,855.39ZM1380.93,845.94l-.49-.79c-.4-.07-.59-.11-.6-.11l-4.81-3.99q8.57,22.63,17.17,45.31l3.72-4.29c-4.77-12.61-10.5-27.71-13.1-34.56L1380.93,845.94ZM1313.62,869.19s-.01-.02-.02-.04l-3.03-2.23s0,0,0-.01l2.99,2.13s0-.02,0-.04c-.01,0-.02-.02-.02-.03,0-.02,0-.03-.01-.04,0-.01-.01-.03-.02-.04,0-.01,0-.02,0-.04-.01,0-.02-.02-.02-.03,0-.02,0-.03-.01-.04,0-.01-.01-.03-.02-.04q-1.6-4.76-3.19-9.47-5.19-15.42-10.39-30.79l-3.77,4.46c2.48,7.39,5.96,17.65,9.42,27.93.28.82.56,1.64.8,2.35h0c.09.26.16.49.23.7,0,0,0,.01,0,.02t.02.04s.03.08.04.11h0s0,.03.01.04c0,.01.01.02.02.04,0,0,0,0,0,0,0,.02,0,.03.01.04,0,.01,0,.02,0,.03.01,0,.01.01.02.02,0,.01,0,.02,0,.03,0,0,.01.01.01.02t.01.03s.01.02.01.03c.03.09.05.14.08.22,0,.02.02.05.02.08.06.15.1.28.13.38.04.12.08.22.1.28,0,.02,0,.03.01.04.02.05.03.08.03.08l1.62.21,1.19.77h.02s.04.04.04.04h.02s.03.03.03.03l.03.02.02.02.03.02.05.04.05.03.03.02.2.15.18.16h0s3.23,2.84,3.23,2.84q-.1-.29-.19-.57S1313.62,869.2,1313.62,869.19ZM1233.28,823.63l-1.42-1.23h0s-.75-.64-.75-.64l.75.64-.45-.7c-.3-.04-.44-.06-.44-.06l-4.68-4.03q5.59,18.96,11.2,37.93l3.92-4.39c-2.86-9.68-6.59-22.31-8.13-27.52h0ZM1409.36,799.98c9.65,23.48,16,38.89,23.37,56.82l3.6-4.41q-9.52-23.14-19.02-46.22L1409.36,799.98ZM1373.28,800.06q8.47,21.83,16.93,43.72l7.89,6.52c-8.88-22.93-14.51-37.5-21.22-54.81L1373.28,800.06ZM1117.48,772.43l-4.03,4.69c3.05,12.94,6.94,29.46,10.84,46.02,1.08,4.59,2.16,9.19,2.38,10.15h0c.03.12.05.18.05.18l.61.41h0s0,0,0,0l.55.5h0s5.33,4.84,5.33,4.84q-2.05-8.66-4.05-17.22Q1123.31,797.16,1117.48,772.43ZM1075.94,769.26q3.31,15.73,6.6,31.47l6.29,5.63c-3.6-17.15-5.79-27.64-6.63-31.63L1075.94,769.26ZM1409.17,722.38l-7.74-5.39c9.42,22.01,15.7,36.68,21.98,51.36,6.29,14.68,12.58,29.38,15.36,35.87l8.11,6.27q-9.45-22.09-18.87-44.11T1409.17,722.38ZM1318.79,713.26l-3.53,4.85q7.22,19.5,14.46,39.02,7.24,19.53,14.49,39.11l3.64-4.58c-3.79-10.21-8.62-23.25-13.44-36.27C1329.58,742.37,1324.76,729.37,1318.79,713.26ZM1271.55,728.89c-1.03-3.07-2.78-8.26-6-17.79l-3.63,4.87c2.11,6.25,3.86,11.45,5.97,17.71L1271.55,728.89ZM1248.65,715.47l-7-5.26c8.31,25.23,14.37,43.65,20.44,62.1,6.08,18.45,12.16,36.92,19.21,58.35l3.79-4.48q-9.14-27.77-18.25-55.43Q1257.73,743.08,1248.65,715.47ZM1212.51,709.18l-3.74,4.87q8.01,26.34,16.03,52.73,8.02,26.39,16.07,52.87l7.06,6.05c-7.65-25.16-13-42.78-18.35-60.37C1224.23,747.73,1218.89,730.16,1212.51,709.18ZM1188.8,708.4c3.43,11.58,4.89,16.55,4.86,16.41,0,0,0,.01,0,.01l.49.3,6.26,4.93c-1.71-5.81-3.13-10.64-4.85-16.44L1188.8,708.4ZM1063.51,709.88q3.05,14.54,6.09,29.11l4.11-4.81c-1.24-5.93-3.27-15.63-6.12-29.19L1063.51,709.88ZM1050.32,709.58l-6.13-5.15c4.22,21.07,7.21,36.02,10.21,50.98,3,14.97,6.01,29.95,9.75,48.6l4.17-4.63q-4.51-22.51-9.01-44.95Q1054.81,731.98,1050.32,709.58ZM1147.57,681.84l-3.83,5c9.87,36.53,20.75,76.86,31.73,117.55,3.97,14.71,8.01,29.68,10.12,37.51l6.84,6.14q-6.19-22.9-12.13-44.95C1169.31,762.4,1158.43,722.07,1147.57,681.84ZM1133.34,760.22q-4.87-19.92-9.73-39.81c-3.23-13.26-6.47-26.51-8.19-33.57l-6.37-5q4.85,19.87,9.71,39.76,4.85,19.89,9.72,39.81,4.86,19.92,9.74,39.89,4.88,19.98,9.77,40.01l4.06-4.46c-2.46-10.08-5.72-23.42-8.97-36.73Q1138.2,780.14,1133.34,760.22ZM1385.23,761.15l7.71,5.73c-8.42-20.85-13.76-34.08-19.09-47.3-5.34-13.21-10.66-26.42-13.22-32.74l-7.41-5q7.99,19.79,15.99,39.61Q1377.21,741.28,1385.23,761.15ZM1012.18,686.84l-5.95-5q6.3,36.18,12.61,72.44,6.32,36.27,12.67,72.7l4.27-4.58c-3.58-20.57-7.8-44.8-12.01-68.98C1019.56,729.24,1015.35,705.1,1012.18,686.84ZM1092.19,686.84c3.74,15.85,8.38,35.57,11.51,48.84l6.39,5.34q-6.98-29.64-13.94-59.18L1092.19,686.84ZM1340.41,681.84l-3.4,5c3.89,9.82,9.03,22.81,14.17,35.81,5.14,13.01,10.28,26.02,16.57,41.93l3.52-4.71q-7.73-19.55-15.44-39.05Q1348.11,701.31,1340.41,681.84ZM1305.5,712.7c-3.17-8.77-7.49-20.66-9.37-25.86l-7.13-5q6.46,17.85,12.94,35.71L1305.5,712.7ZM1177.37,723.92c-3.38-12.17-7.74-27.8-10.32-37.08l-6.58-5q6.52,23.44,13.06,46.91L1177.37,723.92ZM1272.57,686.84c5.12,14.46,11.43,32.27,15.23,43l7.23,5.44q-9.47-26.76-18.92-53.44L1272.57,686.84ZM959.16,762.4l-4.4,4.8c1.39,10.39,3.35,24.94,5.3,39.52.61,4.61,1.23,9.24,1.22,9.11,0,0,0,.02,0,.02l.52.36h0s0,0,0,0l.45.43h0s4.79,4.52,4.79,4.52q-1.02-7.6-2.03-15.1Q962.09,784.19,959.16,762.4ZM918.3,760.73q1.5,14.09,3.02,28.19l5.6,5.29c-1.64-15.22-2.65-24.62-3.04-28.28L918.3,760.73ZM917.07,702.29l-4.5,4.95q1.41,13.13,2.81,26.28l4.51-4.9C919.42,724.22,918.48,715.46,917.07,702.29ZM893.91,702.02c3.19,32.56,5.84,59.61,8.91,91.05l4.56-4.8q-3.98-40.69-7.95-81.18L893.91,702.02ZM948.37,681.84l-4.38,5c1.78,13.23,4.14,30.81,5.71,42.58l5.74,5.17Q951.9,708.18,948.37,681.84ZM863.8,686.84l-5.36-5q2.35,33.25,4.71,66.57,2.36,33.34,4.73,66.81l4.67-4.8c-1.26-17.88-2.84-40.14-4.42-62.36C866.56,725.84,864.99,703.66,863.8,686.84ZM848.54,730.45q-1.5-24.35-3-48.61l-4.7,5c.71,11.49,1.71,27.68,2.71,43.92q1.5,24.35,3.01,48.82c.72,11.63,1.44,23.42,1.84,29.9l5.33,5.19q-1.11-17.97-2.18-35.4Q850.04,754.79,848.54,730.45ZM812.2,686.84l-5.17-5q1.12,32.82,2.25,65.71,1.12,32.9,2.25,65.93l4.83-4.89c-.59-17.31-1.34-39.28-2.09-61.21C813.52,725.44,812.77,703.55,812.2,686.84ZM685.03,814l5.26-5.14c.2-4.06.65-13.49.88-18.26l-4.78-4.89Q685.72,799.84,685.03,814ZM796.47,771.48l-4.87,4.96c.13,5.53.38,15.89.65,26.28.08,3.14.16,6.27.15,5.81,0,.03,0,.05,0,.05l.92.52,4.2,4.14q-.14-5.34-.27-10.65Q796.85,787.01,796.47,771.48ZM760.29,776.21H760.29s0,0,0,0h0s-.09-.09-.09-.09h0s-4.8-4.82-4.8-4.82c-.01,4.81-.02,8.79-.03,13.61l4.99,4.99c.02-9.8.03-13.78.03-13.6h0s-.09-.09-.09-.09h0ZM690.2,706.51l4.59-4.39s.02,0,.06,0l.24-.29.36-.34c.14-2.97.54-11.18.7-14.65l-4.76-5Q690.79,694.18,690.2,706.51ZM701.71,745.9q-.77,19.74-1.55,39.53l4.81,4.91c.71-17.91,1.22-31.08,1.73-44.25.52-13.16,1.03-26.31,1.74-44.67l-5.2,5.03Q702.48,726.16,701.71,745.9ZM737.07,745.55c-.15,13.1-.3,26.22-.51,44.43l5.06-5.03q.22-19.69.45-39.34.22-19.65.45-39.26l-4.95-4.99C737.37,719.37,737.22,732.45,737.07,745.55ZM755.55,706.33q.02-12.24.05-24.49l-5.01,5c0,3.15-.02,11.32-.03,14.5l.2.2h0s.14.14.14.14l-.14-.14.15.18s.03,0,.03,0L755.55,706.33ZM577.11,703.6l.34-.44-.49.44S577.01,703.6,577.11,703.6ZM577.45,703.16l.65-.58c.37-2.89,1.49-11.49,2.04-15.74l-4.39-5q-1.68,12.91-3.35,25.82l5.05-4.5h0ZM387.5,809.29l-.42.62-1.11.98c-1.05,4.46-3.72,15.83-5.62,23.88l4.08,4.47q4.03-17.06,8.03-34.1l-4.64,4.12S387.71,809.27,387.5,809.29ZM353.59,709.16l.46-.63-.82.64S353.35,709.17,353.59,709.16ZM354.05,708.53l1.27-.99c1.05-3.76,3.92-14.06,5.76-20.7l-3.8-5q-4.29,15.45-8.6,30.91l5.37-4.22h0ZM234.24,713.62l.49-.69,1.64-1.21c1.69-4.77,5.84-16.49,8.81-24.88l-3.53-5q-6.23,17.58-12.46,35.17l4.57-3.37S233.92,713.63,234.24,713.62ZM100.35,719.84l.52-.75-1.13.78S99.94,719.86,100.35,719.84ZM100.87,719.09l2.08-1.44c2.78-6.36,8.77-20.09,13.44-30.81l-3.28-5q-8.96,20.59-17.96,41.2l5.72-3.95h0ZM12.04,913.63l8.67-7.37c3.48-7.99,11.04-25.31,17.55-40.24l-3.55-4.38Q23.39,887.6,12.04,913.63ZM171.2,836.12s-.02,0-.03,0c0,0-.01,0-.02,0l-.15.93s-.03,0-.05.01l.11-.92s-.02,0-.03,0c-.74.13-1.45.25-2.12.37-3.83.64-7.06,1.2-11,1.88q11.59-31.23,23.12-62.37l-4.7,3.66s-.17.01-.53.05l-.5.74-1.76,1.38c-4.9,13.19-12.6,33.98-23.33,62.93,7.94-1.36,12.13-2.08,15.12-2.59-2.36,6.48-7.63,21.01-11.96,32.95l3.76,4.3q7.91-21.83,15.82-43.62C172.34,835.92,171.76,836.02,171.2,836.12ZM172.85,876.13l7.67-6.69c2.11-5.94,7.16-20.22,11.22-31.69l-3.73-4.46Q180.45,854.69,172.85,876.13ZM310.33,850.45l6.92-6.18c1.32-4.72,4.72-16.97,7.23-26.01l-3.93-4.53Q315.45,832.07,310.33,850.45ZM262.17,821.76l3.83,4.5c3.03-9.68,4.75-15.2,5.87-18.79l-3.81-4.56C265.98,809.57,264.26,815.09,262.17,821.76ZM304.36,803.5c-3.21,11.19-8.5,29.61-12.93,45.05l3.94,4.4q7.95-27.69,15.87-55.29L304.36,803.5ZM115.2,804.08l-3.56-4.55c-7.34,18.2-13.61,33.74-19.89,49.3-6.27,15.55-12.56,31.13-17.89,44.34l3.67,4.26q9.45-23.4,18.86-46.73Q105.8,827.36,115.2,804.08ZM111.73,847.79q-9.05,22.9-18.12,45.86l8.15-7.02c2.55-6.46,8.59-21.74,14.62-37,6.03-15.26,12.06-30.51,21.24-53.72l-7.81,6.13Q120.78,824.9,111.73,847.79ZM557.76,820.61l5.75-5.43c.5-3.86,1.79-13.8,2.54-19.62l-4.42-4.75Q559.7,805.7,557.76,820.61ZM240.27,830.06l7.21-6.13q6.1-19.03,12.2-38.02l-3.77-4.62C250.86,797.04,246.79,809.72,240.27,830.06ZM382.3,768.89c-3.55,14.54-6.25,25.59-10.65,43.6l6.56-5.77q4.05-16.59,8.1-33.14L382.3,768.89ZM611.72,793.2l5.52-5.24q1.31-13.97,2.61-27.93l-4.58-4.85C614,768.87,613.13,778.18,611.72,793.2ZM632.83,766.48q-.88,10.45-1.77,20.92l4.61,4.84c.97-11.4,1.55-18.38,2.14-25.35.2-2.29.39-4.58,1.04-12.42l-5.45,5.16Q633.12,763.03,632.83,766.48ZM166.78,777.56c2.7-7.13,4.94-13.05,7.64-20.16l-3.57-4.71c-3.81,10.05-6.05,15.97-11.64,30.72L166.78,777.56ZM302.16,781.39q5.12-17.33,10.24-34.63l-6.84,5.47c-1.37,4.64-4.78,16.19-7.24,24.53L302.16,781.39ZM670.2,749.85l-.23.27.22-.21-.22.21h0s-.32.31-.32.31c-1.01,17.61-2.33,40.64-3.39,59.17l4.73,4.83q1.99-34.61,3.96-69.09l-4.7,4.51h-.05ZM656.11,750.67l5.34-5.1c.31-4.67.57-8.54.88-13.21l-4.69-4.93C657.03,736.7,656.77,740.57,656.11,750.67ZM296.81,726.44h0s.48-.37.48-.37L296.81,726.44l.45-.27s0,0,0,0c-.02.07,1.58-5.04,5.27-16.9l-6.86,5.24c-1.87,5.99-3.42,10.94-5.3,16.94l6.04-4.69L296.81,726.44ZM108.57,722.38q-29.05,67.87-58.25,136.11l3.56,4.39c20.54-47.99,39.92-93.28,62.44-145.89L108.57,722.38ZM148.94,720.47l-3.43-4.85c-6.68,16.52-12.14,30.08-20.69,51.26l7.7-5.73Q140.75,740.79,148.94,720.47ZM169.79,714.53l-7.48,5.33q-3.89,9.85-7.81,19.74-3.99,10.11-8.01,20.27l3.52,4.7c3.8-9.63,6.48-16.39,9.14-23.13C161.76,734.84,164.36,728.26,169.79,714.53ZM242.48,716.48q-9.87,28.53-19.75,57.11-9.89,28.59-19.81,57.27l3.75,4.46c7.59-21.95,14.19-41.04,20.78-60.1,6.6-19.06,13.18-38.09,22.15-64.03L242.48,716.48ZM264.29,755.17l7.02-5.53q5.56-17.35,11.12-34.66l-3.69-4.87C273.97,725,270.26,736.55,264.29,755.17ZM348.44,762.05q-6.72,24.88-13.45,49.84l3.95,4.55c5.37-19.89,9.85-36.5,14.33-53.08,4.48-16.59,8.95-33.15,15.17-56.2l-6.58,5.19Q355.16,737.18,348.44,762.05ZM387.6,747.13l6.46-5.37q3.74-15.29,7.46-30.55l-3.95-4.9C394.18,720.2,391.7,730.38,387.6,747.13ZM412.93,718.29q-2.69,11.35-5.36,22.74l4.01,4.8c2.64-11.24,4.42-18.82,6.21-26.39.59-2.49,1.17-4.96,3.24-13.76l-6.36,5.18C414.09,713.33,413.51,715.81,412.93,718.29ZM580.49,748.71q-2.49,20.63-4.98,41.31l4.47,4.76c2.16-17.95,3.82-31.72,5.47-45.47,1.66-13.76,3.32-27.5,5.67-46.9l-5.65,5.07Q582.98,728.08,580.49,748.71ZM616.88,738.19l5.5-5.12q1.21-13.03,2.43-26.05l-4.56-4.94C619.02,715.23,618.21,723.92,616.88,738.19ZM637.32,713.29q-.83,9.74-1.65,19.52l4.6,4.91c.93-11.01,1.48-17.51,2.03-24.01.18-2.13.36-4.27,1-11.86l-5.44,5.05Q637.59,710.08,637.32,713.29ZM515.03,738.15q-4.66,28.19-9.34,56.47l4.3,4.68c3.75-22.72,6.86-41.54,9.97-60.34,3.11-18.79,6.21-37.55,8.62-52.12l-4.24-5Q519.69,709.97,515.03,738.15ZM208.75,686.84c-2.09,5.63-6.68,18.01-11.27,30.4-4.59,12.4-9.19,24.8-12.69,34.24l3.59,4.71q6.9-18.62,13.79-37.21,6.89-18.58,13.77-37.14L208.75,686.84ZM505.5,686.84c-2.28,13.08-5.58,32.03-8.89,51-3.3,18.98-6.61,37.98-11.04,63.38l6.03-5.49q4.98-28.58,9.94-57.03,4.95-28.46,9.9-56.86L505.5,686.84ZM465.42,719.22q-3.75,18.7-7.51,37.43-3.76,18.73-7.52,37.5-3.77,18.78-7.55,37.6l6.25-5.75c1.17-5.82,3.69-18.35,6.2-30.86q3.77-18.78,7.52-37.51,3.76-18.73,7.51-37.42c2.5-12.47,5-24.93,6.69-33.37l-4.1-5Q469.17,700.52,465.42,719.22ZM562.85,681.84l-5.74,5c-.7,5.04-2.21,15.93-3.74,26.98q-3.7,26.7-7.41,53.48c-2.47,17.87-4.96,35.78-6.9,49.79l4.4,4.65q3.74-26.96,7.45-53.75,3.72-26.8,7.41-53.49Q560.62,697.94,562.85,681.84ZM670.98,727.23l4.72,4.95q1.45-25.21,2.87-50.34l-5.29,5C672.63,698.31,671.67,715.09,670.98,727.23ZM337.83,686.84c-2.71,9.45-7.26,25.3-10.82,37.73l3.82,4.82q6.82-23.8,13.63-47.55L337.83,686.84ZM460.1,681.84l-6.15,5c-1.69,8.07-4.65,22.22-7.62,36.44-3.14,14.91-6.27,29.89-8.64,41.27l4.12,4.71q4.72-22.59,9.41-44.96Q455.68,702.97,460.1,681.84Z"/>
+      <g>
+        <path class="cls-115" d="M870.65,846.37l2.83,32.57h-30.76l-1.03-16.89-.29-4.69h-23.48l.27,5.26,3.48,66.6.25,4.74h24.15l-.32-5.3-1.07-17.53h31.61l3.16,36.32h-89.39l-2.64-101.08H870.65ZM875.23,841.37h-92.94l2.9,111.08h99.71l-4.03-46.32h-41.5l1.39,22.83h-14.09l-3.48-66.6h13.51l1.31,21.58h40.93L875.23,841.37H875.23Z"/>
+        <path class="cls-113" d="M764.05,846.37l.19,10.99h-13.46l.04,5.04.58,66.6.04,4.96h14.13l.24,13.49h-46.83l.71-41.23.09-5.09h-23.84l-.12,4.87-.47,17.96h-18.01l.77-17.61.22-5.22h-23.76l-.25,4.74-2.18,41.58h-46.79l1.17-13.49h14.04l.36-4.61,5.22-66.6.43-5.39h-13.38l.96-10.99h43.28l-.83,15.73-.27,5.26h13.47l-.72,16.36-.22,5.22h37.41l.12-4.87.44-16.71h13.54l.09-4.91.28-16.08H764.05ZM768.96,841.37h-53.14l-.36,20.99h-13.5l-.57,21.58h-27.31l.94-21.58h-13.42l1.09-20.99h-53.12l-1.83,20.99h13.42l-5.22,66.6h-14l-2.05,23.49h57l2.42-46.32h13.8l-.99,22.83h28.1l.59-22.83h13.89l-.81,46.32h57.01l-.41-23.49h-14.09l-.58-66.6h13.51L768.96,841.37H768.96Z"/>
+      </g>
+      <g>
+        <path class="cls-116" d="M878.28,957.45l-5.61,19.63h-84.57l1.68-19.63H878.28ZM884.9,952.45h-99.71l-2.54,29.63h93.79L884.9,952.45H884.9Z"/>
+        <path class="cls-114" d="M652.67,957.45l3.37,19.63h-43.92l-5.6-19.63H652.67ZM656.89,952.45h-57l8.46,29.63h53.62L656.89,952.45H656.89Z"/>
+        <path class="cls-112" d="M765.6,957.45l-1.12,19.63h-44.18l-1.12-19.63H765.6ZM770.9,952.45h-57.01l1.69,29.63h53.62L770.9,952.45H770.9Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

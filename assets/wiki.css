@@ -403,3 +403,14 @@ td>.cb{margin-left:0}
 .wiki .rules>div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:10px 14px;font-size:.88rem;color:var(--muted);line-height:1.45}
 .wiki .rules b{display:block;color:var(--text);font-size:.98rem;margin-bottom:2px}
 @media(max-width:600px){.wiki .rules{grid-template-columns:1fr}}
+
+/* Logo (Dec 2026, designed by lizter_zapanta) */
+.wiki .brand{display:flex;align-items:center;gap:8px}
+.wiki .brand img{height:32px;width:auto;display:block}
+.wiki .brand em{margin-left:0}
+.wiki .banner{text-align:center}
+.wiki .banner h1{margin-bottom:14px}
+.wiki .banner-logo{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.wiki .banner p{margin:0 auto}
+.wiki .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:520px){.wiki .brand img{height:26px}}

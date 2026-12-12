@@ -108,7 +108,13 @@ HEAD = """<!doctype html>
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title} | Republic City MC Wiki">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="https://i.imgur.com/pTQClVA.jpg">
+<meta property="og:image" content="https://republiccitymc.github.io/assets/logo/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/logo/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#e7e8e2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -120,7 +126,7 @@ HEAD = """<!doctype html>
 <div class="rc wiki">
 <header class="topbar"><div class="in">
   <label for="sidetoggle" class="burger" aria-label="Menu">&#9776;</label>
-  <a class="brand" href="index.html">REPUBLIC CITY <span>MC</span> <em>Wiki</em></a>
+  <a class="brand" href="index.html"><img src="assets/logo/logo-text.webp" alt="Republic City MC" width="146" height="32"><em>Wiki</em></a>
   <div class="search"><input type="search" class="js-search" placeholder="Search the wiki  ( / )" aria-label="Search the wiki" autocomplete="off"><div class="results" hidden></div></div>
   <a class="btn dc" href="{discord}" target="_blank" rel="noopener">Discord</a>
 </div></header>
