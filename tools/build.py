@@ -207,7 +207,7 @@ def autolink(body, name):
 # definition on hover (or tap on phones). (pattern, definition); patterns are regexes, case-sensitive.
 GLOSSARY = [
     (r"Quest Points|QP", "Earned from quests. They raise your bending tier and are never spent."),
-    (r"Mastery", "Points for moves that land on real enemies. Each character has its own; Tier II will need a target."),
+    (r"Mastery", "Points for moves that land on real enemies. Each character has its own; Tier II needs a target."),
     (r"Yuans", "The city's money. Earned from quests and mobs, spent in shops."),
     (r"Order (?:and|or|&amp;) Chaos", "Two separate scores your quest choices raise. They open different Roleplay Ranks."),
     (r"Tier (?:I|II|III)\b|Tier &#9733;", "Your bending rank: I to start, II at 50 QP plus Quest 6 and Aang's trial, III at 250, star at 500."),
