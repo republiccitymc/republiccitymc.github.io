@@ -32,6 +32,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import bending_data as BD  # noqa: E402  (moves and subelements; see tools/bending_data.py)
 import bosses as BOSS  # noqa: E402  (boss page extras; see tools/bosses.py)
 DISCORD = "https://discord.gg/sDV3UeRgCH"
+INSTAGRAM = "https://www.instagram.com/republiccitymc/"
+FACEBOOK = "https://www.facebook.com/profile.php?id=61597773292239"
 STAFF_FORM = "https://docs.google.com/forms/d/e/1FAIpQLScwG0y4fhHJuOsHGs1cWmVXj707PEQFZhoxQ46axCv9K23ASQ/viewform"
 
 # Sidebar: (group, [(page, label), ...]). The group is also the page's breadcrumb.
@@ -136,7 +138,7 @@ HEAD = """<!doctype html>
 
 FOOT = """</div>
 <footer class="foot">Republic City MC &middot; 130 AG &middot; Java Edition <span class="js-ver">1.21.11</span> &middot;
-<a href="{discord}" target="_blank" rel="noopener">Discord</a> &middot; <a href="{staff}" target="_blank" rel="noopener">Join the team</a></footer>
+<a href="{discord}" target="_blank" rel="noopener">Discord</a> &middot; <a href="{instagram}" target="_blank" rel="noopener">Instagram</a> &middot; <a href="{facebook}" target="_blank" rel="noopener">Facebook</a> &middot; <a href="{staff}" target="_blank" rel="noopener">Join the team</a></footer>
 </div>
 <script src="assets/search-index.js"></script>
 <script src="assets/site.js"></script>
@@ -155,6 +157,8 @@ def sidebar(current):
             out.append(f'<a href="{page}.html"{on}>{html.escape(label)}</a>')
         out.append("</div>")
     out.append(f'<div class="grp"><div class="gh">Community</div><a href="{DISCORD}" target="_blank" rel="noopener">Discord</a>'
+               f'<a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>'
+               f'<a href="{FACEBOOK}" target="_blank" rel="noopener">Facebook</a>'
                f'<a href="{STAFF_FORM}" target="_blank" rel="noopener">Join the team</a></div></aside>')
     return "\n".join(out)
 
@@ -758,7 +762,7 @@ def write_page(name, title, desc, body, crumb, side):
     h1 = "" if name == "index" else f"<h1>{html.escape(title)}</h1>"
     page = (HEAD.format(title=html.escape(title), desc=html.escape(desc), discord=DISCORD)
             + sidebar(side) + f'\n<main class="article">\n{crumb}{h1}\n{body}</main>\n'
-            + FOOT.format(discord=DISCORD, staff=STAFF_FORM))
+            + FOOT.format(discord=DISCORD, staff=STAFF_FORM, instagram=INSTAGRAM, facebook=FACEBOOK))
     (ROOT / f"{name}.html").write_text(bust(page))
     print("built", f"{name}.html")
 
