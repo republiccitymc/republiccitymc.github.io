@@ -54,10 +54,10 @@
 
 /* Main page portal */
 .wiki .banner{border-radius:14px;overflow:hidden;position:relative;margin-bottom:20px;
-  background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.7)),url('https://i.imgur.com/pTQClVA.jpg') center/cover;padding:46px 30px;color:#fff}
-.wiki .banner h1{color:#fff;font-size:2.4rem;margin-bottom:8px}
+  padding:20px 30px 10px;color:var(--text)}
+.wiki .banner h1{color:var(--text);font-size:2.4rem;margin-bottom:8px}
 .wiki .banner h1 span{color:var(--hero-accent)}
-.wiki .banner p{color:#e6ebf2;max-width:620px;margin:0}
+.wiki .banner p{color:var(--muted);font-size:1.05rem;max-width:620px;margin:0}
 .wiki .portal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:6px 0 18px}
 .wiki .portal .box{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:16px 18px}
 .wiki .portal .box h3{margin:0 0 8px;font-size:1rem}
@@ -410,7 +410,7 @@ td>.cb{margin-left:0}
 .wiki .brand em{margin-left:0}
 .wiki .banner{text-align:center}
 .wiki .banner h1{margin-bottom:14px}
-.wiki .banner-logo{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.wiki .banner-logo{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.18))}
 .wiki .banner p{margin:0 auto}
 .wiki .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:520px){.wiki .brand img{height:26px}}
