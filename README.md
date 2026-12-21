@@ -1,6 +1,6 @@
 # Republic City MC Wiki
 
-Live at https://republiccitymc.github.io
+Live at https://republiccitymc.com (also https://republiccitymc.github.io, which redirects)
 
 A wiki-style site: sidebar on the left, one article per topic, a facts box and a Contents list on longer pages.
 

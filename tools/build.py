@@ -110,7 +110,7 @@ HEAD = """<!doctype html>
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title} | Republic City MC Wiki">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="https://republiccitymc.github.io/assets/logo/og-image.png">
+<meta property="og:image" content="https://republiccitymc.com/assets/logo/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
