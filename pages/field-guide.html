@@ -7,8 +7,8 @@
 <ul>
   <li><b>Watch chat for the &#9888;.</b> Before any special move, an enemy warns you in chat (&#9888; <i>winds up an Earth Blast!</i>) and pauses. That pause is your chance to step aside, jump or back off.</li>
   <li><b>Read the health bar.</b> Hit something and a bar appears by its name, green when it's healthy and red when it's nearly down.</li>
-  <li><b>Every enemy has a level.</b> It shows in front of its name, like <i>[Lvl 5] Terra Triad Grunt</i>. The color tells you how it compares to you: green is easy, white is your level, gold and red are above you, gray is too weak to teach you anything.</li>
-  <li><b>Beaten enemies drop XP orbs.</b> Higher-level enemies drop more, and bosses drop a lot. Everyone who hit it gets their own share. An enemy 2&ndash;3 levels below you gives half, and one 4 or more below gives nothing. Sparing or arresting an enemy pays the same XP as finishing it. Fight XP has a daily limit and can never get ahead of your quest XP, so the story is still how you level up. More in <a href="bending.html#levels">How Levels Work</a>.</li>
+  <li><b>Every enemy has a level.</b> It shows in front of its name, like <i>[Lvl 5] Terra Triad Grunt</i>. Compare it to your own level before you pick a fight.</li>
+  <li><b>Beaten enemies drop XP orbs.</b> Higher-level enemies drop more, and bosses drop a lot. Everyone who hit it in the last 15 seconds and is nearby gets the same XP. An enemy 2&ndash;3 levels below you gives half, and one 4 or more below gives nothing. Sparing or arresting an enemy pays the same XP as finishing it. Fight XP has a daily limit and can never get ahead of your quest XP, so the story is still how you level up. More in <a href="bending.html#levels">How Levels Work</a>.</li>
   <li><b>&#9733; Veterans.</b> About one enemy in twenty is a Veteran: a gold name and about 50% more health. Beat one and you get a second wallet roll (or extra pelts from a Spider-Rat Soldier).</li>
   <li><b>Punish a mistake.</b> A Bruiser who misses his charge is dazed and takes extra damage for a moment. Earthbending recruits hide behind a stone guard; wait it out.</li>
   <li><b>Recruits don't fight to the death.</b> At the Sparring Grounds a beaten recruit yields and stops fighting. It still counts as a win, so you never have to finish one off.</li>
@@ -32,7 +32,7 @@
   function row(r,cols,labels){
     return '<tr'+(sp(r)?' class="hide" title="Spoiler - click to reveal"':'')+'>'+cols.map(function(c,i){
       var v=rcEsc(r[c]||(c==='Drops'?'None':''));
-      if(c==='Item'&&r['Tier']) v+=' <span class="pill">'+rcEsc(r['Tier'])+'</span>';
+      if(c==='Item'&&(r['Level']||r['Tier'])) v+=' <span class="pill">'+rcEsc(r['Level']||r['Tier'])+'</span>';
       if(c==='Name'&&(r['Rank']||'').toLowerCase()==='boss') v='<a href="boss-'+String(r['Name']).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.html">'+v+'</a>';
       return '<td data-l="'+labels[i]+'">'+v+'</td>';}).join('')+'</tr>';
   }
