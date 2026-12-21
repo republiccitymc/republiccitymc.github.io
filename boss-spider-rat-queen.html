@@ -66,13 +66,13 @@
 <div class="grp"><div class="gh">Community</div><a href="https://discord.gg/sDV3UeRgCH" target="_blank" rel="noopener">Discord</a><a href="https://www.instagram.com/republiccitymc/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597773292239" target="_blank" rel="noopener">Facebook</a><a href="https://docs.google.com/forms/d/e/1FAIpQLScwG0y4fhHJuOsHGs1cWmVXj707PEQFZhoxQ46axCv9K23ASQ/viewform" target="_blank" rel="noopener">Join the team</a></div></aside>
 <main class="article">
 <div class="crumb">Field Guide &middot; Bosses</div><h1>Spider-Rat Queen</h1>
-<aside class="infobox"><div class="ib-title plain">Spider-Rat Queen</div><dl><dt>Found in</dt><dd id="bs-found">The Nest, deepest chamber of the Civic Sewers</dd><dt>Health</dt><dd id="bs-health">50</dd><dt>Melee</dt><dd id="bs-melee">3</dd><dt>Story</dt><dd><a href="quests.html#walkthroughs">Arc 1, Quest 4: Into the Depths</a></dd></dl></aside><p class="lead">How the fight works, how to win it, and what drops.</p>
+<aside class="infobox"><div class="ib-title plain">Spider-Rat Queen</div><dl><dt>Level</dt><dd id="bs-level"><span class="gl" tabindex="0" data-tip="Your Level, from XP. Teachers open lessons at set levels. Arc 1 tops out at Lvl 15.">Lvl 4</span></dd><dt>Found in</dt><dd id="bs-found">The Nest, deepest chamber of the Civic Sewers</dd><dt>Health</dt><dd id="bs-health">43</dd><dt>Melee</dt><dd id="bs-melee">3</dd><dt>Story</dt><dd><a href="quests.html#walkthroughs">Arc 1, Quest 4: Into the Depths</a></dd></dl></aside><p class="lead">How the fight works, how to win it, and what drops.</p>
 <nav class="toc"><div class="th">Contents</div><ol><li><a href="#fight">The Fight</a></li><li><a href="#tips">Tips</a></li><li><a href="#drops">Drops</a></li></ol></nav>
-<h2 id="fight">The Fight</h2><ul id="bs-abilities"><li>50 health solo, more with every extra player (up to 125).</li><li>Lunges to knock you back.</li><li>Takes turns between Web Spit (slows you hard for 3 seconds), Summon Brood (3 Spider-Rats) and Brood Swap (trades places with one of her rats).</li><li>At 40% health she flees to her nest and heals a little while her brood guards her.</li><li>At 20% she goes into a frenzy.</li></ul>
+<h2 id="fight">The Fight</h2><ul id="bs-abilities"><li>43 health solo, more with every extra player (up to 106).</li><li>Lunges to knock you back.</li><li>Takes turns between Web Spit (slows you hard for 3 seconds), Summon Brood (3 Spider-Rats) and Brood Swap (trades places with one of her rats).</li><li>At 40% health she flees to her nest and heals a little while her brood guards her.</li><li>At 20% she goes into a frenzy.</li></ul>
 <h2 id="tips">Tips</h2><ul><li>Follow the glowing crystals down through the Civic Sewers to reach her nest.</li><li>Watch chat for the &#9888; warning before each special move, then step aside.</li><li>When she flees to her nest at 40%, go after her: she heals while her brood holds you off.</li><li>Bring friends. She gets more health per player, but everyone who does 10% of the damage gets their own drops.</li></ul>
-<h2 id="drops">Drops</h2><p>Everyone who does at least 10% of the damage gets their own roll.</p><ul id="bs-drops"><li>Spider-Rat Queen Fang (quest item, 100%)</li><li>Spider-Rat Pelt ×2–4 (100%)</li><li>Spider-Rat Queen Chitin (25%)</li></ul>
+<h2 id="drops">Drops</h2><p>Everyone who does at least 10% of the damage gets their own roll.</p><ul id="bs-drops"><li>Big <span class="gl" tabindex="0" data-tip="Experience from quests and fights. It raises your Level and is never spent."><a href="bending.html#levels">XP</a></span> orbs (100%)</li><li>Spider-Rat Queen Fang (quest item, 100%)</li><li>Spider-Rat Pelt ×2–4 (100%)</li><li>Spider-Rat Queen Chitin (25%)</li></ul>
 <p class="hint">Numbers update from the live Field Guide sheet. Every mob and boss: <a href="field-guide.html">Mobs, Bosses &amp; Items</a>.</p>
-<script src="assets/wiki-data.js?v=4a5ce585"></script>
+<script src="assets/wiki-data.js?v=eb4252c1"></script>
 <script src="assets/sheet.js?v=d2bace44"></script>
 <script>
 (function(){
@@ -83,7 +83,7 @@
   function draw(rows){
     var r=rows.filter(function(x){return x['Name']===NAME;})[0]; if(!r) return;
     var set=function(id,v){var e=document.getElementById(id); if(e) e.innerHTML=v;};
-    set('bs-found',rcEsc(r['Found In'])); set('bs-health',rcEsc(r['Health'])); set('bs-melee',rcEsc(r['Melee Damage']));
+    set('bs-level',rcEsc(r['Level'])); set('bs-found',rcEsc(r['Found In'])); set('bs-health',rcEsc(r['Health'])); set('bs-melee',rcEsc(r['Melee Damage']));
     set('bs-abilities',li(sentences(r['Abilities']))); set('bs-drops',li(drops(r['Drops'])));
   }
   if(window.RC_DATA) draw(RC_DATA.Bestiary);
@@ -97,7 +97,7 @@
 <footer class="foot">Republic City MC &middot; 130 AG &middot; Java Edition <span class="js-ver">1.21.11</span> &middot;
 <a href="https://discord.gg/sDV3UeRgCH" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://www.instagram.com/republiccitymc/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61597773292239" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://docs.google.com/forms/d/e/1FAIpQLScwG0y4fhHJuOsHGs1cWmVXj707PEQFZhoxQ46axCv9K23ASQ/viewform" target="_blank" rel="noopener">Join the team</a></footer>
 </div>
-<script src="assets/search-index.js?v=6efe4173"></script>
+<script src="assets/search-index.js?v=2d55f8b0"></script>
 <script src="assets/site.js?v=fb4efea9"></script>
 </body>
 </html>

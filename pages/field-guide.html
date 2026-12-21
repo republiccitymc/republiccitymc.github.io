@@ -7,15 +7,17 @@
 <ul>
   <li><b>Watch chat for the &#9888;.</b> Before any special move, an enemy warns you in chat (&#9888; <i>winds up an Earth Blast!</i>) and pauses. That pause is your chance to step aside, jump or back off.</li>
   <li><b>Read the health bar.</b> Hit something and a bar appears by its name, green when it's healthy and red when it's nearly down.</li>
+  <li><b>Every enemy has a level.</b> It shows in front of its name, like <i>[Lvl 5] Terra Triad Grunt</i>. The color tells you how it compares to you: green is easy, white is your level, gold and red are above you, gray is too weak to teach you anything.</li>
+  <li><b>Beaten enemies drop XP orbs.</b> Higher-level enemies drop more, and bosses drop a lot. Everyone who hit it gets their own share. An enemy 2&ndash;3 levels below you gives half, and one 4 or more below gives nothing. Sparing or arresting an enemy pays the same XP as finishing it. Fight XP has a daily limit and can never get ahead of your quest XP, so the story is still how you level up. More in <a href="bending.html#levels">How Levels Work</a>.</li>
   <li><b>&#9733; Veterans.</b> About one enemy in twenty is a Veteran: a gold name and about 50% more health. Beat one and you get a second wallet roll (or extra pelts from a Spider-Rat Soldier).</li>
   <li><b>Punish a mistake.</b> A Bruiser who misses his charge is dazed and takes extra damage for a moment. Earthbending recruits hide behind a stone guard; wait it out.</li>
   <li><b>Recruits don't fight to the death.</b> At the Sparring Grounds a beaten recruit yields and stops fighting. It still counts as a win, so you never have to finish one off.</li>
   <li><b>Bosses scale with your group.</b> The Spider-Rat Queen and Pitmaster Jax get more health for every extra player, and everyone who did at least 10% of the damage gets their own drops.</li>
 </ul>
 <h2 id="mobs">Mobs</h2>
-<div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Health</th><th>Melee</th><th>Found In</th><th>Abilities</th><th>Drops</th></tr></thead><tbody id="fg-mobs"></tbody></table></div>
+<div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Level</th><th>Health</th><th>Melee</th><th>Found In</th><th>Abilities</th><th>Drops</th></tr></thead><tbody id="fg-mobs"></tbody></table></div>
 <h2 id="bosses">Bosses</h2>
-<div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Health</th><th>Melee</th><th>Found In</th><th>Abilities</th><th>Drops</th></tr></thead><tbody id="fg-bosses"></tbody></table></div>
+<div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Level</th><th>Health</th><th>Melee</th><th>Found In</th><th>Abilities</th><th>Drops</th></tr></thead><tbody id="fg-bosses"></tbody></table></div>
 <h2 id="items">Items</h2>
 <p>Prices are what the vendors charge, in Yuans. Where they are: <a href="economy.html#shops">Money &amp; Shops</a>.</p>
 <div class="tbl-wrap"><table><thead><tr><th>Item</th><th>Price</th><th>Where to Get</th><th>Recipe</th><th>Effect / Notes</th><th>Requires</th></tr></thead><tbody id="fg-items"></tbody></table></div>
@@ -24,7 +26,7 @@
 <script src="assets/sheet.js"></script>
 <script>
 (function(){
-  var MOBC=['Name','Health','Melee Damage','Found In','Abilities','Drops'], MOBL=['Name','Health','Melee','Found In','Abilities','Drops'];
+  var MOBC=['Name','Level','Health','Melee Damage','Found In','Abilities','Drops'], MOBL=['Name','Level','Health','Melee','Found In','Abilities','Drops'];
   var ITC=['Item','Price','Where to Get','Recipe','Effect / Notes','Requires'];
   function sp(r){return (r['Spoiler']||'').toLowerCase()==='yes';}
   function row(r,cols,labels){
@@ -37,8 +39,8 @@
   function drawBest(rows){
     var m=rows.filter(function(r){return r['Name']&&(r['Rank']||'').toLowerCase()!=='boss';});
     var b=rows.filter(function(r){return r['Name']&&(r['Rank']||'').toLowerCase()==='boss';});
-    document.getElementById('fg-mobs').innerHTML=m.map(function(r){return row(r,MOBC,MOBL);}).join('')||'<tr><td colspan="6">Nothing here yet.</td></tr>';
-    document.getElementById('fg-bosses').innerHTML=b.map(function(r){return row(r,MOBC,MOBL);}).join('')||'<tr><td colspan="6">Nothing here yet.</td></tr>';
+    document.getElementById('fg-mobs').innerHTML=m.map(function(r){return row(r,MOBC,MOBL);}).join('')||'<tr><td colspan="7">Nothing here yet.</td></tr>';
+    document.getElementById('fg-bosses').innerHTML=b.map(function(r){return row(r,MOBC,MOBL);}).join('')||'<tr><td colspan="7">Nothing here yet.</td></tr>';
   }
   function drawItems(rows){
     var html='';

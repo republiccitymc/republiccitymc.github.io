@@ -695,7 +695,7 @@ BOSS_JS = """<script src="assets/wiki-data.js"></script>
   function draw(rows){
     var r=rows.filter(function(x){return x['Name']===NAME;})[0]; if(!r) return;
     var set=function(id,v){var e=document.getElementById(id); if(e) e.innerHTML=v;};
-    set('bs-found',rcEsc(r['Found In'])); set('bs-health',rcEsc(r['Health'])); set('bs-melee',rcEsc(r['Melee Damage']));
+    set('bs-level',rcEsc(r['Level'])); set('bs-found',rcEsc(r['Found In'])); set('bs-health',rcEsc(r['Health'])); set('bs-melee',rcEsc(r['Melee Damage']));
     set('bs-abilities',li(sentences(r['Abilities']))); set('bs-drops',li(drops(r['Drops'])));
   }
   if(window.RC_DATA) draw(RC_DATA.Bestiary);
@@ -718,7 +718,8 @@ def boss_page(r):
     name = r["Name"]
     extra = BOSS.BOSSES.get(name, {})
     esc = html.escape
-    rows = [f'<dt>Found in</dt><dd id="bs-found">{esc(r.get("Found In", ""))}</dd>',
+    rows = [f'<dt>Level</dt><dd id="bs-level">{esc(r.get("Level", ""))}</dd>',
+            f'<dt>Found in</dt><dd id="bs-found">{esc(r.get("Found In", ""))}</dd>',
             f'<dt>Health</dt><dd id="bs-health">{esc(r.get("Health", ""))}</dd>',
             f'<dt>Melee</dt><dd id="bs-melee">{esc(r.get("Melee Damage", ""))}</dd>']
     if extra.get("story"):
