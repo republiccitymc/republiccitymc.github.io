@@ -90,7 +90,7 @@ LINKS = [
     ("Noodle Man Raku", "economy.html#shops"), ("Old Man Shen", "economy.html#basics"),
     ("blueprints", "economy.html#blueprints"), ("Blueprints", "economy.html#blueprints"),
     ("Field Guide", "field-guide.html"), ("Spider-Rat Queen", "boss-spider-rat-queen.html"),
-    ("Pitmaster Jax", "boss-pitmaster-jax.html"), ("Veterans", "field-guide.html#how-to-fight"),
+    ("Pitmaster Jax", "boss-pitmaster-jax.html"), ("Mob levels vary", "field-guide.html#how-to-fight"),
     ("earthbenders", "earthbending.html"), ("Earthbender", "earthbending.html"),
     ("waterbenders", "waterbending.html"), ("Waterbender", "waterbending.html"),
     ("firebenders", "firebending.html"), ("Firebender", "firebending.html"),
