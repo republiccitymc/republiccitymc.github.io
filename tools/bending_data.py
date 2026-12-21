@@ -29,7 +29,7 @@ PATHS = {
     "wm": {"name": "Weapons Master", "page": "weapons-master", "trainers": {"II": "Young Bumi", "III": "Mai", "S": "Sokka"}},
 }
 
-TIERS = {"I": ("Tier I", "Start"), "II": ("Tier II", "50 QP"), "III": ("Tier III", "250 QP"), "S": ("Tier &#9733;", "500 QP")}
+TIERS = {"I": ("Lvl 1", "Start"), "II": ("Lvl 5 to 10", "Teacher quests"), "III": ("Later levels", "Coming in Arc 2"), "S": ("Top levels", "Coming later")}
 # Scroll-only moves: no tier teaches them; the scroll drops from a boss or comes from a quest or vendor, and works at any tier.
 SCROLL_TIER = ("Scrolls", "Drops &amp; Vendors")
 SCROLL_SELLER = "Weapons Vendor TenTen"
@@ -43,42 +43,42 @@ SUBS = {
     "metal": {"name": "Metal", "path": "earth", "first": "II",
               "lead": "Toph Beifong's own invention, and the badge of her police force. Metalbenders sense the bits of earth left in refined metal.",
               "bends": "Iron, gold and copper, ore and block.",
-              "teacher": "Pick Metal after Crew Boss Akatsuchi's jobs and he sends you to Young Lin Beifong, who teaches it herself. Open it later (as your second or third) and you still start with Lin. Chief Toph Beifong teaches its Tier &#9733; move (coming in a later arc)."},
+              "teacher": "Pick Metal after Crew Boss Akatsuchi's jobs and he sends you to Young Lin Beifong, who teaches it herself. Open it later (as your second or third) and you still start with Lin. Chief Toph Beifong teaches its top-level move (coming in a later arc)."},
     "sand": {"name": "Sand", "path": "earth", "first": "II",
              "lead": "Sandbenders shift loose sand and sandstone, the way the Sandbenders of the Si Wong Desert ride the dunes.",
              "bends": "Sand, red sand, sandstone and red sandstone.",
-             "teacher": "Pick Sand after Crew Boss Akatsuchi's jobs and he sends you to Trader Pakura, a Si Wong caravan trader at the stalls by the Sparring Grounds. Open it later (as your second or third) and you still start with Pakura. A Si Wong sand master teaches its Tier &#9733; move (coming in a later arc)."},
+             "teacher": "Pick Sand after Crew Boss Akatsuchi's jobs and he sends you to Trader Pakura, a Si Wong caravan trader at the stalls by the Sparring Grounds. Open it later (as your second or third) and you still start with Pakura. A Si Wong sand master teaches its top-level move (coming in a later arc)."},
     "lava": {"name": "Lava", "path": "earth", "first": "III",
              "lead": "Rare and feared. Lavabenders melt earth into magma and turn it back to stone.",
              "bends": "Lava, and earth melted into magma.",
-             "teacher": "Lavabender Ganbold, Ghazan's uncle, teaches Lava from Tier III (Magma Shot, Lava Manipulation) and Lava Flow at Tier &#9733;. Coming in a later arc."},
+             "teacher": "Lavabender Ganbold, Ghazan's uncle, teaches Lava at a later level (Magma Shot, Lava Manipulation) and Lava Flow at the top levels. Coming in a later arc."},
     "ice": {"name": "Ice", "path": "water", "first": "II",
             "lead": "Freezing water into blades, spikes and platforms: the Northern Water Tribe's oldest art.",
             "bends": "Ice and packed ice.",
-            "teacher": "Pick Ice after Young Kya's first lesson and she sends you to Iceman Haku at Maru's Butchery. Open it later and you still start with Haku. Master Kanok teaches Ice's Tier III and Tier &#9733; moves (coming in a later arc)."},
+            "teacher": "Pick Ice after Young Kya's first lesson and she sends you to Iceman Haku at Maru's Butchery. Open it later and you still start with Haku. Master Kanok teaches Ice's later moves (coming in a later arc)."},
     "healing": {"name": "Healing", "path": "water", "first": "II",
                 "lead": "Water's gentlest use. Katara is the greatest healer alive, and her daughter is learning fast.",
                 "bends": "Water you already carry, to close wounds.",
-                "teacher": "Pick Healing after Young Kya's first lesson and she teaches it herself. Open it later and you still start with Kya. Katara teaches its Tier &#9733; move (coming in a later arc)."},
+                "teacher": "Pick Healing after Young Kya's first lesson and she teaches it herself. Open it later and you still start with Kya. Katara teaches its top-level move (coming in a later arc)."},
     "plant": {"name": "Plant", "path": "water", "first": "II",
               "lead": "Drawing the water out of living things, the way the Foggy Swamp Tribe does.",
               "bends": "Plants as a water source: leaves, grass, flowers, vines, moss, cactus, sugar cane, melons and pumpkins.",
-              "teacher": "Pick Plant after Young Kya's first lesson and she sends you to Plantbender Moku, a Foggy Swamp Tribe plantbender by the Public Library. Open it later and you still start with Moku. Huu, the Foggy Swamp Tribe's elder, teaches its Tier &#9733; move (coming in a later arc)."},
+              "teacher": "Pick Plant after Young Kya's first lesson and she sends you to Plantbender Moku, a Foggy Swamp Tribe plantbender by the Public Library. Open it later and you still start with Moku. Huu, the Foggy Swamp Tribe's elder, teaches its top-level move (coming in a later arc)."},
     "lightning": {"name": "Lightning", "path": "fire", "first": "III",
                   "lead": "Cold-blooded fire. In Republic City, lightning-benders are starting to find work in the power plants.",
                   "bends": "Lightning, made from your own chi.",
-                  "teacher": "The Royal Academy Elite teaches it, at Tier III or as your second at Tier &#9733;. Fire Lord Zuko teaches its Tier &#9733; moves (coming in a later arc)."},
+                  "teacher": "The Royal Academy Elite teaches it, at a later level, or as your second at the top levels. Fire Lord Zuko teaches its top-level moves (coming in a later arc)."},
     "combustion": {"name": "Combustion", "path": "fire", "first": "III",
                    "lead": "Very rare: an explosion focused through the mind. Combustion-benders are feared for good reason.",
                    "bends": "Explosive blasts, made from your own chi.",
-                   "teacher": "The Royal Academy Elite teaches it, at Tier III or as your second at Tier &#9733;. A combustion master teaches its Tier &#9733; move (coming in a later arc)."},
+                   "teacher": "The Royal Academy Elite teaches it, at a later level, or as your second at the top levels. A combustion master teaches its top-level move (coming in a later arc)."},
 }
 
 # How many subelements you have at each tier, per element (shown on Bending & Tiers and the sub pages).
 SUB_RULES = {
-    "earth": "One subelement at Tier II: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at Tier III: the one you skipped, or Lava from Lavabender Ganbold. Your third at Tier &#9733;. You always start a subelement with its first teacher (Lin, Pakura or Ganbold); masters teach each one's Tier &#9733; move.",
-    "water": "One subelement at Tier II: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at Tier III, and the third at Tier &#9733;. You always start a subelement with its first teacher (Kya, Haku or Moku); masters teach each one's Tier &#9733; move.",
-    "fire": "Pick Lightning or Combustion at Tier III, and learn the other at Tier &#9733;. Either way you start with the Royal Academy Elite; masters teach each one's Tier &#9733; move. At Tier &#9733; your fire also burns blue.",
+    "earth": "One subelement at Lvl 9: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at a later level (Arc 2): the one you skipped, or Lava from Lavabender Ganbold. Your third at the top levels. You always start a subelement with its first teacher (Lin, Pakura or Ganbold); masters teach each one's top-level move.",
+    "water": "One subelement at Lvl 7: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at a later level (Arc 2), and the third at the top levels. You always start a subelement with its first teacher (Kya, Haku or Moku); masters teach each one's top-level move.",
+    "fire": "Pick Lightning or Combustion at a later level (Arc 2), and learn the other at the top levels. Either way you start with the Royal Academy Elite; masters teach each one's top-level move. At the top levels your fire also burns blue.",
 }
 SUB_FIRST_TIER = {"earth": "II", "water": "II", "fire": "III"}  # earliest subelement per element; each sub's own "first" wins
 
@@ -112,22 +112,22 @@ MOVES = [
     M("Shockwave", "earth", "II", "Send a ring of earth out in every direction, hitting everyone around you.",
       [("Ring", "Hold sneak until you see particles, then release."), ("Cone", "Left-click instead of releasing to send it forward only."),
        ("Fall", "Land from a great height with Shockwave selected and it fires by itself.")],
-      get="Crew Boss Akatsuchi's quest <b>Lost in Translation</b>, after The Old Mines."),
+      get="Crew Boss Akatsuchi's quest <b>Lost in Translation</b>, from Lvl 7, after The Old Mines."),
     M("Catapult", "earth", "II", "Launch yourself through the air on a burst of earth.",
       [("", "Hold sneak until you hear a sound, then release to launch where you're looking. Left-click for a smaller hop.")],
-      get="Crew Boss Akatsuchi's quest <b>The Old Mines</b>, at Tier II."),
+      get="Crew Boss Akatsuchi's quest <b>The Old Mines</b>, from Lvl 5."),
     M("Earth Line", "earth", "II", "Send a steerable ridge of earth along the ground at a target.", H("Earth Line"),
-      get="Crew Boss Akatsuchi teaches it himself at the end of <b>Lost in Translation</b>: his own trick for laying out a street."),
+      get="Crew Boss Akatsuchi teaches it himself at the end of <b>Lost in Translation</b> (from Lvl 7): his own trick for laying out a street."),
     M("Metal Clips", "earth", "II", "Throw iron ingots that lock around a target as armor, then move them where you want.",
       [("Clips", "Carry iron ingots. Left-click to throw one. Once enough clips are on a target, hold sneak to control them and release to throw them."),
        ("Magnet", "Hold sneak to pull iron ingots to you.")], sub="metal",
-      get="Young Lin Beifong's quest <b>The Iron Vein</b>: pull the iron out of the old mine's ore, and she shows you how to throw it."),
+      get="Young Lin Beifong's quest <b>The Iron Vein</b> (from Lvl 10): pull the iron out of the old mine's ore, and she shows you how to throw it."),
     M("Extraction", "earth", "II", "Pull the metal out of ore, sometimes two or three times over.",
       [("", "Tap sneak at an ore block.")], sub="metal",
-      get="Young Lin Beifong's quest <b>Hanging by a Cable</b>, if you pick Metal after Crew Boss Akatsuchi's jobs. She opens up your Metal at the same time."),
+      get="Young Lin Beifong's quest <b>Hanging by a Cable</b> (from Lvl 9), if you pick Metal after Crew Boss Akatsuchi's jobs. She opens up your Metal at the same time."),
     M("Sand Blast", "earth", "II", "Blast sand at a target to damage and blind them.",
       [("", "Tap sneak at a sand block (within 8 blocks), then left-click in a direction.")], sub="sand",
-      get="Pakura's job <b>Sand in Their Eyes</b> at her caravan by the Sparring Grounds, if you pick Sand after Crew Boss Akatsuchi's jobs: dig her barrels out of the sand with your earth moves, and she shows you how sand really moves."),
+      get="Pakura's job <b>Sand in Their Eyes</b> (from Lvl 9) at her caravan by the Sparring Grounds, if you pick Sand after Crew Boss Akatsuchi's jobs: dig her barrels out of the sand with your earth moves, and she shows you how sand really moves."),
     M("Earth Smash", "earth", "III", "Raise a boulder, then throw it or ride it.",
       [("Smash", "Hold sneak until particles appear, release at an earthbendable block, hold sneak on the boulder to grab it, then left-click to throw."),
        ("Ride", "Hold sneak and right-click the boulder, then look where you want to go.")]),
@@ -150,7 +150,7 @@ MOVES = [
       [("Grab", "Left-click toward the target."), ("Drag", "Sneak to pull nearby items to you."),
        ("Escape", "If you're caught, right-click the trap a few times, or get moved by another earth move.")], scroll={"price": 150, "seller": SCROLL_SELLER}),
     M("Earth Dome", "earth", "SC", "Close yourself, or someone else, inside a dome of earth.",
-      [("Yourself", "Raise Earth (right-click), then Shockwave (right-click)."), ("Someone else", "Raise Earth (right-click), then Shockwave (left-click).")], scroll={"price": 225, "seller": GING_SELLER, "needs": "Shockwave (Tier II)"}),
+      [("Yourself", "Raise Earth (right-click), then Shockwave (right-click)."), ("Someone else", "Raise Earth (right-click), then Shockwave (left-click).")], scroll={"price": 225, "seller": GING_SELLER, "needs": "Shockwave"}),
     M("Earth Kick", "earth", "SC", "Kick a spray of earth chunks at a foe.", H("Earth Kick"), scroll={}, later=True),
     M("Earth Shard", "earth", "SC", "Pull up small earth shards, hold several, and launch them one by one.", H("Earth Shard"),
       scroll={"from": "Pitmaster Jax drop (15%), only there"}, get="Only from <b>Scroll: Earth Shard</b>, a 15% drop from <a href=\"boss-pitmaster-jax.html\">Pitmaster Jax</a>: the same rock shards he throws at you."),
@@ -160,7 +160,7 @@ MOVES = [
     M("Metal Shred", "earth", "SC", "Peel open a metal wall to pass through.", H("Metal Shred"), sub="metal", scroll={}, later=True),
     M("Lava Flux", "earth", "SC", "Send a wave of molten lava along the ground.", H("Lava Flux"), sub="lava", scroll={}, later=True),
     M("Fissure", "earth", "SC", "Open a widening crack of lava in the ground and close it again.", H("Fissure"), sub="lava", scroll={}, later=True),
-    M("Magma Blast", "earth", "SC", "Fire explosive balls of magma.", C("Earth Blast, then Lava Flow."), sub="lava", combo=True, scroll={"needs": "Lava Flow (Lava, Tier &#9733;)"}, later=True),
+    M("Magma Blast", "earth", "SC", "Fire explosive balls of magma.", C("Earth Blast, then Lava Flow."), sub="lava", combo=True, scroll={"needs": "Lava Flow (Lava)"}, later=True),
     M("Lava Throw", "earth", "SC", "Scoop lava from a pool and hurl it in splashes.", H("Lava Throw"), sub="lava", scroll={}, later=True),
     # ---------------- WATER ----------------
     M("Water Manipulation", "water", "I", "Shoot a fast jet of water. Steer it, or take over someone else's.",
@@ -179,21 +179,21 @@ MOVES = [
       [("", "Hold sneak near water. Click for a short bubble.")]),
     M("Octopus Form", "water", "II", "Eight arms of water around you: block, and whip anyone close.",
       [("", "Left-click a water source, then hold sneak to form the tentacles. Left-click to whip.")],
-      get="Young Kya's first quest, <b>Lost in the Sewers</b>, once you reach Tier II (50 QP). She teaches it together with Water Flow."),
+      get="Young Kya's first quest, <b>Lost in the Sewers</b>, from Lvl 5. She teaches it together with Water Flow."),
     M("Water Flow", "water", "II", "Steer a powerful stream of water that can carry you, and anyone in it, wherever you look.",
       [("", "Water Manipulation (tap sneak), Torrent (tap sneak), Torrent (hold sneak), then Water Manipulation (release sneak)."),
        ("Pull back", "Hold sneak."), ("Freeze", "Left-click with Water Manipulation, if you can icebend.")], combo=True,
-      get="Young Kya's first quest, <b>Lost in the Sewers</b>, once you reach Tier II (50 QP). She teaches it together with Octopus Form."),
+      get="Young Kya's first quest, <b>Lost in the Sewers</b>, from Lvl 5. She teaches it together with Octopus Form."),
     M("Phase Change", "water", "II", "Freeze water into ice to stand on, or melt ice back.",
       [("Freeze", "Left-click water."), ("Melt", "Hold sneak while looking at ice.")], sub="ice",
-      get="Haku's quest at Maru's Butchery, if you pick Ice after Young Kya's first lesson. He teaches it together with Ice Spike."),
+      get="Haku's quest at Maru's Butchery (from Lvl 7), if you pick Ice after Young Kya's first lesson. He teaches it together with Ice Spike."),
     M("Ice Spike", "water", "II", "Fire a shard of ice, or raise spikes from ice under your enemies. Both slow what they hit.",
       [("Blast", "Tap sneak at a water source, then left-click to fire."), ("Spike", "Near ice, tap sneak. Or left-click one ice block.")],
-      sub="ice", get="Haku's quest at Maru's Butchery, if you pick Ice after Young Kya's first lesson. He teaches it together with Phase Change."),
+      sub="ice", get="Haku's quest at Maru's Butchery (from Lvl 7), if you pick Ice after Young Kya's first lesson. He teaches it together with Phase Change."),
     M("Healing Waters", "water", "II", "Heal yourself or someone else with water.",
       [("Yourself", "Hold sneak while standing in water or carrying water bottles."),
        ("Someone else", "Sneak and right-click them, and keep looking at them.")], sub="healing",
-      get="Young Kya's quest <b>Great-Gran's Necklace</b>, if you pick Healing after Lost in the Sewers."),
+      get="Young Kya's quest <b>Great-Gran's Necklace</b> (from Lvl 7), if you pick Healing after Lost in the Sewers."),
     M("Water Gimbal", "water", "III", "Two spinning rings of water fired at enemies.", C("Torrent, Torrent, Water Manipulation."), combo=True, later=True),
     M("Maelstrom", "water", "III", "Create a deep-water whirlpool that drags enemies down.", C("Phase Change, Torrent, Torrent."), combo=True, later=True),
     M("Ice Blast", "water", "III", "A fast, hard shot of ice. Good for finishing a fight.",
@@ -205,7 +205,7 @@ MOVES = [
       [("Start", "Hold sneak while looking at a plant: a leaf disc spins up in front of you."),
        ("Throw", "Aim and let go of sneak."),
        ("Call it back", "Sneak again while it's out and it flies back toward you.")], sub="plant",
-      get="Moku's quest <b>The Seed Thief</b> by the Public Library, if you pick Plant after Young Kya's first lesson."),
+      get="Moku's quest <b>The Seed Thief</b> by the Public Library (from Lvl 7), if you pick Plant after Young Kya's first lesson."),
     M("Water Arms", "water", "S", "Two arms of water that punch, grab, pull, grapple and freeze.",
       [("Start", "Tap sneak at a water source. Hold sneak and left-click to stop."),
        ("Use", "Left-click to punch, pull, grapple, grab and throw, or fire ice, depending on the arm's mode.")]),
@@ -231,17 +231,17 @@ MOVES = [
       [("", "Left-click to turn it on or off.")]),
     M("Fire Burst", "fire", "II", "A sphere of fire bursting out in every direction.",
       [("", "Hold sneak until particles appear, then release. Left-click instead to send it one way.")],
-      get="Business Man Homura's quest <b>Corporate Synergy &amp; Property Values</b> behind the Caldera Capital tower, at Tier II."),
+      get="Business Man Homura's quest <b>Corporate Synergy &amp; Property Values</b> behind the Caldera Capital tower, from Lvl 5."),
     M("Fire Manipulation", "fire", "II", "Paint a wall of fire, then throw it.",
       [("", "Hold sneak and move your view to place fire, then left-click to send it out.")],
-      get="Business Man Homura's quest <b>Brand Visibility &amp; High-Altitude Marketing</b>, after Corporate Synergy &amp; Property Values."),
+      get="Business Man Homura's quest <b>Brand Visibility &amp; High-Altitude Marketing</b>, from Lvl 7, after Corporate Synergy &amp; Property Values."),
     M("Fire Kick", "fire", "II", "A short arc of fire off your foot.",
       [("", "Fire Blast, Fire Blast, hold sneak, Fire Blast.")], combo=True,
-      get="Business Man Homura's quest <b>Hostile Takeover</b>, after Brand Visibility &amp; High-Altitude Marketing."),
+      get="Business Man Homura's quest <b>Hostile Takeover</b>, from Lvl 9, after Brand Visibility &amp; High-Altitude Marketing."),
     M("Fire Punch", "fire", "II", "Charge your fist with fire to ignite the next enemy you hit.", H("Fire Punch"),
-      get="Business Man Homura's quest <b>Corporate Synergy &amp; Property Values</b> behind the Caldera Capital tower, at Tier II."),
+      get="Business Man Homura's quest <b>Corporate Synergy &amp; Property Values</b> behind the Caldera Capital tower, from Lvl 5."),
     M("Fire Shots", "fire", "II", "Summon several small fireballs and fire them one by one.", H("Fire Shots"),
-      get="Business Man Homura's quest <b>Brand Visibility &amp; High-Altitude Marketing</b>, after Corporate Synergy &amp; Property Values."),
+      get="Business Man Homura's quest <b>Brand Visibility &amp; High-Altitude Marketing</b>, from Lvl 7, after Corporate Synergy &amp; Property Values."),
     M("Wall of Fire", "fire", "III", "Raise a wall of fire that burns and pushes back anyone who touches it.",
       [("", "Left-click where you want the wall.")]),
     M("Jet Blast", "fire", "III", "An explosive Fire Jet that flies faster.",
@@ -271,11 +271,11 @@ MOVES = [
       [("", "Left-click to switch it on or off.")]),
     M("High Jump", "chi", "I", "Leap straight up: dodge, or get onto something.", [("", "Left-click while on the ground.")]),
     M("Rapid Punch", "chi", "II", "A flurry of punches for heavy damage.", [("", "Punch a player.")],
-      get="Acrobat Lee's quest <b>Up the Scaffolding</b>, at Tier II."),
+      get="Acrobat Lee's quest <b>Up the Scaffolding</b>, from Lvl 5."),
     M("Paralyze", "chi", "II", "Freeze a target where they stand for a moment.", [("", "Punch a player.")],
-      get="Acrobat Lee's quest <b>Pipa's Great Escape</b>, after Up the Scaffolding."),
+      get="Acrobat Lee's quest <b>Pipa's Great Escape</b>, from Lvl 7, after Up the Scaffolding."),
     M("Smokescreen", "chi", "II", "A smoke bomb that blinds everyone near where it lands.", [("", "Left-click to throw it.")],
-      get="Acrobat Lee's quest <b>Catch Me If You Can</b>, after Pipa's Great Escape."),
+      get="Acrobat Lee's quest <b>Catch Me If You Can</b>, from Lvl 9, after Pipa's Great Escape."),
     M("Bola", "chi", "III", "Throw a bola that wraps a target and slows them, which sets up everything else.",
       [("", "Run <code>/b help Bola</code> in game for the controls.")]),
     M("Jab", "chi", "SC", "Quick jabs that chain into combos.", [("", "Left-click or right-click a player, again and again.")],
@@ -297,13 +297,13 @@ MOVES = [
       [("", "Left-click with a blade, axe or hook.")]),
     M("Sweeping Strike", "wm", "II", "One wide swing that hits everyone in front of you and knocks them back. Damage comes from the weapon in your hand.",
       [("", "Left-click with a sword, axe or staff.")],
-      get="Young Bumi's quest <b>Uncle Sokka's Drills</b> by Kya's pond, at Tier II."),
+      get="Young Bumi's quest <b>Uncle Sokka's Drills</b> by Kya's pond, from Lvl 5."),
     M("Rope Dart", "wm", "II", "Hook the first enemy in your path and yank them to you.",
       [("", "Left-click with the rope dart in hand. Bumi gives you one.")],
-      get="Young Bumi's quest <b>Recruitment Day</b>, after Uncle Sokka's Drills."),
+      get="Young Bumi's quest <b>Recruitment Day</b>, from Lvl 7, after Uncle Sokka's Drills."),
     M("Parry", "wm", "II", "Block a melee hit or arrow from the front and stagger the attacker. Ranged bending from a few blocks away gets knocked back at the bender.",
       [("", "Hold sneak with a sword, gaff hook or staff just before a hit lands.")],
-      get="Young Bumi's quest <b>The Space Sword</b>, after Recruitment Day."),
+      get="Young Bumi's quest <b>The Space Sword</b>, from Lvl 9, after Recruitment Day."),
     M("War Cry", "wm", "SC", "A Water Tribe war cry: you speed up, and enemies around you lose their nerve (weaker and slower for a few seconds).",
       [("", "Left-click with a weapon.")], scroll={"price": 150, "seller": SCROLL_SELLER, "kind": "Manual"}),
     M("Sidestep", "wm", "SC", "Light on your feet: dash a few blocks the way you're moving and slip the next melee hit or arrow.",
@@ -338,22 +338,22 @@ def default_get(m):
         else:
             txt = (f"<b>Scroll: {m['name']}</b>, a Technique Scroll. Scrolls drop from bosses and come from quests and "
                    f"vendors ({who}). Where this one comes from isn't decided yet.")
-        txt += " Right-click it to learn the move for good, at any tier."
+        txt += " Right-click it to learn the move for good, at any level."
         if sc.get("needs"):
             txt += f" To perform it you also need {sc['needs']}."
         return txt
     if t == "BX":
-        return "A bonus move: it comes from a boss drop or a side quest, not from a tier."
+        return "A bonus move: it comes from a boss drop or a side quest, not from a trainer."
     if t == "I":
         return "You start with it. It's already on your hotbar when you create your character."
-    tier_name, qp = TIERS[t]
+    later = {"II": "Lvl 5 to 10", "III": "a later level (coming in Arc 2)", "S": "the top levels (coming later)"}[t]
     if m["sub"]:
         s = SUBS[m["sub"]]
         if t == s.get("first", SUB_FIRST_TIER[m["path"]]):
             return f"Learned through a trainer quest once you have <b>{s['name']}</b>. {s['teacher']}"
-        return (f"It comes with {tier_name} ({qp}) once you have <b>{s['name']}</b>: you get it automatically when you reach the tier. "
+        return (f"It comes at {later} once you have <b>{s['name']}</b>. "
                 f"{p['trainers'][t]}'s teacher quests are planned.")
     if t == "II":
-        return f"Taught by {p['trainers'][t]}'s quests once you reach {tier_name} ({qp})."
-    return (f"It comes with {tier_name} ({qp}): you get it automatically when you reach the tier. "
+        return f"Taught by {p['trainers'][t]}'s quests, which open from Lvl 5."
+    return (f"It comes at {later}. "
             f"{p['trainers'][t]}'s teacher quests are planned.")

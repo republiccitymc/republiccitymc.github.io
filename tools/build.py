@@ -40,7 +40,7 @@ STAFF_FORM = "https://docs.google.com/forms/d/e/1FAIpQLScwG0y4fhHJuOsHGs1cWmVXj7
 SIDEBAR = [
     ("", [("index", "Home")]),
     ("Start Here", [("how-to-play", "Getting Started"), ("commands", "Commands")]),
-    ("Paths", [("bending", "Bending & Tiers"), ("earthbending", "Earthbending"), ("waterbending", "Waterbending"),
+    ("Paths", [("bending", "Bending & Levels"), ("earthbending", "Earthbending"), ("waterbending", "Waterbending"),
                ("firebending", "Firebending"), ("chi-blocking", "Chi Blocking"), ("weapons-master", "Weapons Master")]),
     ("Story", [("quests", "Arc 1"), ("side-quests", "Side Quests")]),
     ("City Life", [("registration", "Registration"), ("alignment", "Order & Chaos"), ("roleplay-ranks", "Roleplay Ranks"),
@@ -74,8 +74,8 @@ RELATED = {
 # Longest first wins; case-sensitive. Text is matched as it is in the HTML (so "&amp;" for &).
 LINKS = [
     ("Order &amp; Chaos", "alignment.html"), ("Order or Chaos", "alignment.html"), ("Order and Chaos", "alignment.html"),
-    ("Quest Points", "economy.html#currency"), ("Yuans", "economy.html#currency"),
-    ("bending tiers", "bending.html#tiers"), ("Tier II", "bending.html#tiers"), ("Discipline", "bending.html#subelements"),
+    ("XP", "bending.html#levels"), ("Yuans", "economy.html#currency"),
+    ("Levels", "bending.html#levels"), ("Discipline", "bending.html#subelements"),
     ("Technique Scrolls", "economy.html#scrolls"), ("Scroll: Earth Shard", "move-earth-shard.html"), ("technique scrolls", "economy.html#scrolls"),
     ("Registration Form", "how-to-play.html#first-hour"), ("Clerk Huan", "how-to-play.html#first-hour"),
     ("quest compass", "how-to-play.html#finding-your-way"), ("waypoints", "how-to-play.html#finding-your-way"),
@@ -216,15 +216,14 @@ def autolink(body, name):
 # Hover definitions: the first mention of a term on a page gets a dotted underline and a one-line
 # definition on hover (or tap on phones). (pattern, definition); patterns are regexes, case-sensitive.
 GLOSSARY = [
-    (r"Quest Points|QP", "Earned from quests. They raise your bending tier and are never spent."),
-    (r"Mastery", "Points for moves that land on real enemies. Each character has its own; Tier II needs a target."),
+    (r"\bXP\b", "Experience from quests and fights. It raises your Level and is never spent."),
     (r"Yuans", "The city's money. Earned from quests and mobs, spent in shops."),
     (r"Order (?:and|or|&amp;) Chaos", "Two separate scores your quest choices raise. They open different Roleplay Ranks."),
-    (r"Tier (?:I|II|III)\b|Tier &#9733;", "Your bending rank: I to start, II at 50 QP plus Quest 6 and Aang's trial, III at 250, star at 500."),
-    (r"[Ss]ubelements?", "A specialty inside an element, like Metal or Ice. Benders get one at Tier II, two at III, all of their element's at star."),
+    (r"Lvl \d+", "Your Level, from XP. Teachers open lessons at set levels. Arc 1 tops out at Lvl 15."),
+    (r"[Ss]ubelements?", "A specialty inside an element, like Metal or Ice. Earth and water benders pick one in Arc 1; more come at later levels."),
     (r"Discipline", "The line on your registration that lists your subelements."),
     (r"[Rr]oleplay [Rr]anks?", "Groups you can join, like the police or the White Lotus. Your rank shows on your nametag."),
-    (r"Technique Scrolls?", "Read one to learn a move for good, at any tier. Bosses drop some; TenTen sells others."),
+    (r"Technique Scrolls?", "Read one to learn a move for good, at any level. Bosses drop some; TenTen sells others."),
     (r"[Ww]aypoints?", "Landmarks you've walked past. /wp takes you back to any of them."),
     (r"[Cc]ombos?\b", "A move you perform by chaining other moves in order."),
 ]
@@ -380,7 +379,7 @@ def bonus_table():
                         f'<td data-l="{n}"><ul class="mv inline">{"".join(move_li(m) for m in ms)}</ul></td></tr>')
     if not rows:
         return ""
-    return (f'<h3 id="bonus">{n}</h3><p class="hint">No tier teaches these. They drop from bosses or come from side quests, at any tier.</p>'
+    return (f'<h3 id="bonus">{n}</h3><p class="hint">No trainer teaches these. They drop from bosses or come from side quests, at any level.</p>'
             f'<div class="tbl-wrap"><table class="moves bonus"><thead><tr><th>Path</th><th>Moves</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>')
 
@@ -397,8 +396,8 @@ def path_moves_table(path):
             inner = '<span class="later-note">Coming in a later arc</span>'
         else:
             continue
-        rows.append(f'<tr><td data-l="Tier">{n}<small>{q}</small></td><td data-l="Moves">{inner}</td></tr>')
-    return (sub_legend([path]) + '<div class="tbl-wrap"><table class="moves path"><thead><tr><th>Tier</th><th>Moves</th></tr></thead>'
+        rows.append(f'<tr><td data-l="Level">{n}<small>{q}</small></td><td data-l="Moves">{inner}</td></tr>')
+    return (sub_legend([path]) + '<div class="tbl-wrap"><table class="moves path"><thead><tr><th>Level</th><th>Moves</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 
@@ -490,12 +489,12 @@ NPCS = {
 # Trainer quest flowcharts on the path pages (<!-- flow:earth --> etc.). One box per tier, top to bottom.
 # A band: tier key, optional steps (trainer, quest, [moves]) in order, optional pick (label, [(subelement, [items])]),
 # optional note, soon=True for tiers not on the server yet. A branch item is a step tuple or a plain-text note.
-_LIN = [("Young Lin Beifong", "Hanging by a Cable", ["Extraction"]), ("Young Lin Beifong", "The Iron Vein", ["Metal Clips"])]
-_PAKURA = [("Trader Pakura", "Sand in Their Eyes", ["Sand Blast"])]
+_LIN = [("Young Lin Beifong", "Hanging by a Cable (Lvl 9)", ["Extraction"]), ("Young Lin Beifong", "The Iron Vein (Lvl 10)", ["Metal Clips"])]
+_PAKURA = [("Trader Pakura", "Sand in Their Eyes (Lvl 9)", ["Sand Blast"])]
 FLOWS = {
     "earth": [
-        {"tier": "II", "steps": [("Crew Boss Akatsuchi", "The Old Mines", ["Catapult"]),
-                                 ("Crew Boss Akatsuchi", "Lost in Translation", ["Shockwave", "Earth Line"])],
+        {"tier": "II", "steps": [("Crew Boss Akatsuchi", "The Old Mines (Lvl 5)", ["Catapult"]),
+                                 ("Crew Boss Akatsuchi", "Lost in Translation (Lvl 7)", ["Shockwave", "Earth Line"])],
          "pick": ("Then pick one subelement", [("metal", _LIN), ("sand", _PAKURA)])},
         {"tier": "III", "soon": True,
          "pick": ("Pick a second subelement", [("metal", ["Picked Sand first? Lin's quests above."]),
@@ -504,46 +503,46 @@ FLOWS = {
         {"tier": "S", "soon": True,
          "note": "Your third subelement opens. Start it with its first teacher, the same as above: Lin, Pakura or Ganbold.",
          "pick": ("Masters teach each subelement's top move", [("metal", [("Toph Beifong", "Chief Toph Beifong", ["Metal Cables"], "Founder of metalbending")]),
-                                                               ("sand", [("Sand Master", "Si Wong sand master", ["a Tier &#9733; sand move (to come)"], "Name to come")]),
+                                                               ("sand", [("Sand Master", "Si Wong sand master", ["a top-level sand move (to come)"], "Name to come")]),
                                                                ("lava", [("Lavabender Ganbold", "Lavabender Ganbold", ["Lava Flow"], "Ghazan's uncle")])])},
     ],
     "water": [
-        {"tier": "II", "steps": [("Young Kya", "Lost in the Sewers", ["Octopus Form", "Water Flow"])],
-         "pick": ("Then pick one subelement", [("healing", [("Young Kya", "Great-Gran's Necklace", ["Healing Waters"])]),
-                                               ("ice", [("Iceman Haku", "Ice Racket", ["Phase Change", "Ice Spike"])]),
-                                               ("plant", [("Plantbender Moku", "The Seed Thief", ["Razor Leaf"])])])},
+        {"tier": "II", "steps": [("Young Kya", "Lost in the Sewers (Lvl 5)", ["Octopus Form", "Water Flow"])],
+         "pick": ("Then pick one subelement", [("healing", [("Young Kya", "Great-Gran's Necklace (Lvl 7)", ["Healing Waters"])]),
+                                               ("ice", [("Iceman Haku", "Ice Racket (Lvl 7)", ["Phase Change", "Ice Spike"])]),
+                                               ("plant", [("Plantbender Moku", "The Seed Thief (Lvl 7)", ["Razor Leaf"])])])},
         {"tier": "III", "soon": True,
          "note": "Pick a second subelement: one you skipped. You always start it with its first teacher above.",
          "pick": ("Ice also goes further", [("ice", [("Master Kanok", "Master Kanok", ["Ice Blast", "Ice Bullet"], "Northern Water Tribe master (if you have Ice)")])])},
         {"tier": "S", "soon": True,
          "note": "Your third subelement opens. Start it with its first teacher above: Kya, Haku or Moku.",
-         "pick": ("Masters teach each subelement's top move", [("healing", [("Katara", "Master Katara", ["a Tier &#9733; healing move (to come)"], "The greatest healer alive")]),
+         "pick": ("Masters teach each subelement's top move", [("healing", [("Katara", "Master Katara", ["a top-level healing move (to come)"], "The greatest healer alive")]),
                                                                ("ice", [("Master Kanok", "Master Kanok", ["Frost Breath"], "Northern Water Tribe master")]),
                                                                ("plant", [("Huu", "Huu", ["Drain"], "Foggy Swamp Tribe elder")])])},
     ],
     "fire": [
-        {"tier": "II", "steps": [("Business Man Homura", "Corporate Synergy &amp; Property Values", ["Fire Burst", "Fire Punch"]),
-                                 ("Business Man Homura", "Brand Visibility &amp; High-Altitude Marketing", ["Fire Manipulation", "Fire Shots"]),
-                                 ("Business Man Homura", "Hostile Takeover", ["Fire Kick"])]},
+        {"tier": "II", "steps": [("Business Man Homura", "Corporate Synergy &amp; Property Values (Lvl 5)", ["Fire Burst", "Fire Punch"]),
+                                 ("Business Man Homura", "Brand Visibility &amp; High-Altitude Marketing (Lvl 7)", ["Fire Manipulation", "Fire Shots"]),
+                                 ("Business Man Homura", "Hostile Takeover (Lvl 9)", ["Fire Kick"])]},
         {"tier": "III", "soon": True,
          "pick": ("Pick your first subelement", [("lightning", [("Royal Academy Elite", "Royal Academy Elite", ["Lightning"], "Royal Fire Academy")]),
                                                   ("combustion", [("Royal Academy Elite", "Royal Academy Elite", ["Combustion"], "Royal Fire Academy")])])},
         {"tier": "S", "soon": True,
          "note": "The other one opens: start it with the Royal Academy Elite. Your fire also burns blue.",
          "pick": ("Masters teach each subelement's top move", [("lightning", [("Fire Lord Zuko", "Fire Lord Zuko", ["Lightning Redirection", "Lightning Burst"], "Learned redirection from Iroh")]),
-                                                               ("combustion", [("Combustion Master", "Combustion master", ["a Tier &#9733; combustion move (to come)"], "Name to come")])])},
+                                                               ("combustion", [("Combustion Master", "Combustion master", ["a top-level combustion move (to come)"], "Name to come")])])},
     ],
     "chi": [
-        {"tier": "II", "steps": [("Acrobat Lee", "Up the Scaffolding", ["Rapid Punch"]),
-                                 ("Acrobat Lee", "Pipa's Great Escape", ["Paralyze"]),
-                                 ("Acrobat Lee", "Catch Me If You Can", ["Smokescreen"])]},
+        {"tier": "II", "steps": [("Acrobat Lee", "Up the Scaffolding (Lvl 5)", ["Rapid Punch"]),
+                                 ("Acrobat Lee", "Pipa's Great Escape (Lvl 7)", ["Paralyze"]),
+                                 ("Acrobat Lee", "Catch Me If You Can (Lvl 9)", ["Smokescreen"])]},
         {"tier": "III", "soon": True, "steps": [("Ty Lee", "Ty Lee", ["Bola", "Immobilize", "Warrior Stance"], "Kyoshi Warrior, the acrobat who made chi blocking famous")]},
         {"tier": "S", "soon": True, "steps": [("Suki", "Suki", ["Backstab"], "Leader of the Kyoshi Warriors")]},
     ],
     "wm": [
-        {"tier": "II", "steps": [("Young Bumi", "Uncle Sokka's Drills", ["Sweeping Strike"]),
-                                 ("Young Bumi", "Recruitment Day", ["Rope Dart"]),
-                                 ("Young Bumi", "The Space Sword", ["Parry"], "Young Bumi &middot; reward: Bumi's Black Jian")]},
+        {"tier": "II", "steps": [("Young Bumi", "Uncle Sokka's Drills (Lvl 5)", ["Sweeping Strike"]),
+                                 ("Young Bumi", "Recruitment Day (Lvl 7)", ["Rope Dart"]),
+                                 ("Young Bumi", "The Space Sword (Lvl 9)", ["Parry"], "Young Bumi &middot; reward: Bumi's Black Jian")]},
         {"tier": "III", "soon": True, "steps": [("Mai", "Mai", ["Dart Whirl", "Disarm", "Reel and Cleave", "Knife Fan"], "Knife master, Fire Nation noble")]},
         {"tier": "S", "soon": True, "steps": [("Sokka", "Councilman Sokka", ["Boomerang", "Called Shot"], "Bumi's uncle, Team Avatar's sword and plan")]},
     ],
@@ -616,12 +615,13 @@ def move_page(m):
         rows.append(f'<dt>Learned from</dt><dd><a href="economy.html#scrolls">{m["scroll"].get("kind", "Scroll")}: {html.escape(m["name"])}</a></dd>')
         if m["scroll"].get("price"):
             rows.append(f'<dt>Price</dt><dd>{m["scroll"]["price"]} Yuans, {m["scroll"].get("seller", BD.SCROLL_SELLER)}</dd>')
-        rows.append('<dt>Tier</dt><dd>Any</dd>')
+        rows.append('<dt>Level</dt><dd>Any</dd>')
     elif m["tier"] == "BX":
         rows.append(f'<dt>Learned from</dt><dd><a href="bending.html#bonus">{n}</a></dd>')
-        rows.append('<dt>Tier</dt><dd>Any</dd>')
+        rows.append('<dt>Level</dt><dd>Any</dd>')
     else:
-        rows.append(f'<dt>Tier</dt><dd><a href="bending.html#tiers">{n}</a> ({q})</dd>')
+        lv = re.search(r"from Lvl (\d+)", m.get("get") or "")
+        rows.append(f'<dt>Level</dt><dd><a href="bending.html#levels">{"Lvl " + lv.group(1) if lv else n}</a>{"" if lv else f" ({q})"}</dd>')
     rows.append(f'<dt>Type</dt><dd>{"Combo" if m["combo"] else "Move"}</dd>')
     tcls = f's-{m["sub"]}' if m["sub"] else f'bg-{m["path"]}'
     box = f'<aside class="infobox"><div class="ib-title {tcls}">{html.escape(m["name"])}</div><dl>{"".join(rows)}</dl></aside>'
@@ -649,6 +649,8 @@ def sub_page(key):
     sibs = " &middot; ".join(f'<a href="{sub_url(k)}">{v["name"]}</a>' if k != key else f"<b>{v['name']}</b>"
                              for k, v in BD.SUBS.items() if v["path"] == s["path"])
     first = BD.TIERS[s.get("first", BD.SUB_FIRST_TIER[s["path"]])]
+    if s.get("first", BD.SUB_FIRST_TIER[s["path"]]) == "II":
+        first = ({"earth": "Lvl 9", "water": "Lvl 7"}[s["path"]], "teacher quest")
     ms = [m for m in BD.MOVES if m["sub"] == key and not m["later"]]
     later = [m["name"] for m in BD.MOVES if m["sub"] == key and m["later"]]
     rows = [f'<dt>Element</dt><dd><a href="{p["page"]}.html">{p["name"]}</a></dd>',
@@ -656,9 +658,9 @@ def sub_page(key):
             f'<dt>From</dt><dd>{first[0]} ({first[1]})</dd>']
     box = f'<aside class="infobox"><div class="ib-title s-{key}">{s["name"]}</div><dl>{"".join(rows)}</dl></aside>'
     if ms:
-        mt = "".join(f'<tr><td data-l="Move"><ul class="mv">{move_li(m, False)}</ul></td><td data-l="Tier">{tier_label(m["tier"])[0]}</td>'
+        mt = "".join(f'<tr><td data-l="Move"><ul class="mv">{move_li(m, False)}</ul></td><td data-l="Level">{tier_label(m["tier"])[0]}</td>'
                      f'<td data-l="What it does">{m["what"]}</td></tr>' for m in ms)
-        moves = f'<div class="tbl-wrap"><table><thead><tr><th>Move</th><th>Tier</th><th>What it does</th></tr></thead><tbody>{mt}</tbody></table></div>'
+        moves = f'<div class="tbl-wrap"><table><thead><tr><th>Move</th><th>Level</th><th>What it does</th></tr></thead><tbody>{mt}</tbody></table></div>'
     else:
         moves = "<p>No moves of its own yet: it opens up new things to bend with the moves you already know.</p>"
     if later:
@@ -786,7 +788,7 @@ def build():
     for name, title, desc, body, crumb, side in generated_pages():
         index_page(name, title, body, entries, desc)
         titles = {page: label for _, pages in SIDEBAR for page, label in pages}
-        first = ('<a href="bending.html">Bending &amp; Tiers</a> &middot; ' if side != "field-guide" else "")
+        first = ('<a href="bending.html">Bending &amp; Levels</a> &middot; ' if side != "field-guide" else "")
         body = autolink(glossary(body), name) + f'\n<div class="seealso"><span>See also</span> {first}<a href="{side}.html">{html.escape(titles.get(side, side))}</a></div>\n'
         write_page(name, title, desc, body, f'<div class="crumb">{crumb}</div>', side)
     index_field_guide(entries)
