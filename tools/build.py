@@ -220,7 +220,7 @@ GLOSSARY = [
     (r"Yuans", "The city's money. Earned from quests and mobs, spent in shops."),
     (r"Order (?:and|or|&amp;) Chaos", "Two separate scores your quest choices raise. They open different Roleplay Ranks."),
     (r"Lvl \d+", "Your Level, from XP. Teachers open lessons at set levels. Arc 1 tops out at Lvl 15."),
-    (r"[Ss]ubelements?", "A specialty inside an element, like Metal or Ice. Earth and water benders pick one in Arc 1; more come at later levels."),
+    (r"[Ss]ubelements?", "A specialty inside an element, like Metal or Ice. Earth and water benders pick one in Arc 1; the second comes at Lvl 30, the third at Lvl 45."),
     (r"Discipline", "The line on your registration that lists your subelements."),
     (r"[Rr]oleplay [Rr]anks?", "Groups you can join, like the police or the White Lotus. Your rank shows on your nametag."),
     (r"Technique Scrolls?", "Read one to learn a move for good, at any level. Bosses drop some; TenTen sells others."),

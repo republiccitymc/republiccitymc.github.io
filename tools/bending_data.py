@@ -29,7 +29,7 @@ PATHS = {
     "wm": {"name": "Weapons Master", "page": "weapons-master", "trainers": {"II": "Young Bumi", "III": "Mai", "S": "Sokka"}},
 }
 
-TIERS = {"I": ("Lvl 1", "Start"), "II": ("Lvl 5 to 10", "Teacher quests"), "III": ("Later levels", "Coming in Arc 2"), "S": ("Top levels", "Coming later")}
+TIERS = {"I": ("Lvl 1", "Start"), "II": ("Lvl 5 to 10", "Teacher quests"), "III": ("Lvl 30", "Coming in a later arc"), "S": ("Lvl 50", "Coming later")}
 # Scroll-only moves: no tier teaches them; the scroll drops from a boss or comes from a quest or vendor, and works at any tier.
 SCROLL_TIER = ("Scrolls", "Drops &amp; Vendors")
 SCROLL_SELLER = "Weapons Vendor TenTen"
@@ -51,7 +51,7 @@ SUBS = {
     "lava": {"name": "Lava", "path": "earth", "first": "III",
              "lead": "Rare and feared. Lavabenders melt earth into magma and turn it back to stone.",
              "bends": "Lava, and earth melted into magma.",
-             "teacher": "Lavabender Ganbold, Ghazan's uncle, teaches Lava at a later level (Magma Shot, Lava Manipulation) and Lava Flow at the top levels. Coming in a later arc."},
+             "teacher": "Lavabender Ganbold, Ghazan's uncle, teaches Lava from Lvl 30 (Magma Shot, Lava Manipulation) and Lava Flow at Lvl 50. Coming in a later arc."},
     "ice": {"name": "Ice", "path": "water", "first": "II",
             "lead": "Freezing water into blades, spikes and platforms: the Northern Water Tribe's oldest art.",
             "bends": "Ice and packed ice.",
@@ -67,18 +67,18 @@ SUBS = {
     "lightning": {"name": "Lightning", "path": "fire", "first": "III",
                   "lead": "Cold-blooded fire. In Republic City, lightning-benders are starting to find work in the power plants.",
                   "bends": "Lightning, made from your own chi.",
-                  "teacher": "The Royal Academy Elite teaches it, at a later level, or as your second at the top levels. Fire Lord Zuko teaches its top-level moves (coming in a later arc)."},
+                  "teacher": "The Royal Academy Elite teaches it at Lvl 30, or as your second at Lvl 45. Fire Lord Zuko teaches its top-level moves (coming in a later arc)."},
     "combustion": {"name": "Combustion", "path": "fire", "first": "III",
                    "lead": "Very rare: an explosion focused through the mind. Combustion-benders are feared for good reason.",
                    "bends": "Explosive blasts, made from your own chi.",
-                   "teacher": "The Royal Academy Elite teaches it, at a later level, or as your second at the top levels. A combustion master teaches its top-level move (coming in a later arc)."},
+                   "teacher": "The Royal Academy Elite teaches it at Lvl 30, or as your second at Lvl 45. A combustion master teaches its top-level move (coming in a later arc)."},
 }
 
 # How many subelements you have at each tier, per element (shown on Bending & Tiers and the sub pages).
 SUB_RULES = {
-    "earth": "One subelement at Lvl 9: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. A second at a later level (Arc 2): the one you skipped, or Lava from Lavabender Ganbold. Your third at the top levels. You always start a subelement with its first teacher (Lin, Pakura or Ganbold); masters teach each one's top-level move.",
-    "water": "One subelement at Lvl 7: Healing, Ice or Plant, your pick after Young Kya's first lesson. A second at a later level (Arc 2), and the third at the top levels. You always start a subelement with its first teacher (Kya, Haku or Moku); masters teach each one's top-level move.",
-    "fire": "Pick Lightning or Combustion at a later level (Arc 2), and learn the other at the top levels. Either way you start with the Royal Academy Elite; masters teach each one's top-level move. At the top levels your fire also burns blue.",
+    "earth": "Your first subelement at Lvl 9: Metal or Sand, your pick after Crew Boss Akatsuchi's jobs. Your second at Lvl 30: the one you skipped, or Lava from Lavabender Ganbold. Your third at Lvl 45. You always start a subelement with its first teacher (Lin, Pakura or Ganbold); masters teach each one's top move. You need Sand to bend sand blocks.",
+    "water": "Your first subelement at Lvl 7: Healing, Ice or Plant, your pick after Young Kya's first lesson. Your second at Lvl 30 and your third at Lvl 45. You always start a subelement with its first teacher (Kya, Haku or Moku); masters teach each one's top move. You need Plant to draw water from plants.",
+    "fire": "Pick Lightning or Combustion at Lvl 30 and learn the other at Lvl 45. Either way you start with the Royal Academy Elite; masters teach each one's top move. At Lvl 50 your fire burns blue.",
 }
 SUB_FIRST_TIER = {"earth": "II", "water": "II", "fire": "III"}  # earliest subelement per element; each sub's own "first" wins
 
@@ -346,7 +346,7 @@ def default_get(m):
         return "A bonus move: it comes from a boss drop or a side quest, not from a trainer."
     if t == "I":
         return "You start with it. It's already on your hotbar when you create your character."
-    later = {"II": "Lvl 5 to 10", "III": "a later level (coming in Arc 2)", "S": "the top levels (coming later)"}[t]
+    later = {"II": "Lvl 5 to 10", "III": "Lvl 30 (coming in a later arc)", "S": "Lvl 50 (coming later)"}[t]
     if m["sub"]:
         s = SUBS[m["sub"]]
         if t == s.get("first", SUB_FIRST_TIER[m["path"]]):

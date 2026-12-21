@@ -1,29 +1,57 @@
 <!-- title: Bending & Levels -->
 <!-- desc: How XP, Levels, trainer quests and subelements work on Republic City MC, and which moves each level unlocks. -->
-<p class="lead">Every bender, chi blocker and Weapons Master starts at <b>Lvl 1</b>. You earn <b>XP</b> from quests and from fighting, and your Level goes up with it. Your trainer's lessons open at set levels and teach you new moves. You keep everything you learn. Arc 1 tops out at <b>Lvl 15</b>.</p>
+<p class="lead">Every bender, chi blocker and Weapons Master starts at <b>Lvl 1</b>. You earn <b>XP</b> from quests and from fighting, and your Level goes up with it. Every level makes you a little stronger, and your trainer's lessons open at set levels to teach you new moves. You keep everything you learn. Arc 1 tops out at <b>Lvl 15</b>.</p>
 <!-- toc -->
 
 <h2 id="levels">How Levels Work</h2>
 <dl class="glance">
   <dt>Quests</dt><dd>Main story, side quests and teacher lessons give XP (shown when you earn it)</dd>
-  <dt>Fighting</dt><dd>+5 XP each time a move lands on a hostile mob or another player</dd>
+  <dt>Fighting</dt><dd>Beaten enemies drop XP orbs, and your moves earn a little XP as they land</dd>
   <dt>Where to see it</dt><dd>Your vanilla XP bar, <code>/reg</code> and the <code>[Lvl N]</code> tag on your name</dd>
   <dt>Arc 1 cap</dt><dd>Lvl 15 (extra XP is kept for the next arc)</dd>
 </dl>
 <p><b>Fight XP</b> comes from beating enemies. They drop XP orbs, more the higher their level (see the <a href="field-guide.html">Field Guide</a>), and everyone who hit one in the last 15 seconds gets the same XP. Sparing or arresting pays the same as finishing. Enemies 2&ndash;3 levels below you give half, 4 or more below give nothing. Your moves also earn a little XP as they land (the same move counts once every 10 seconds). Swings at the air, training dummies, NPCs, pets and the PvP arena don't count. There's a daily limit, and fighting can never give you more XP than your quests have: once you hit that point, the game tells you "Quests will teach you more", so grinding mobs can't skip the story.</p>
+
+<h2 id="rewards">What Every Level Gives</h2>
+<p>Like skill levels in most RPGs, every level makes you a little stronger, and some levels unlock something new (see <a href="#milestones">Level Milestones</a>).</p>
+<dl class="glance">
+  <dt>Every level</dt><dd>+0.6% damage, &minus;0.3% cooldowns and charge time, +0.3% range, +0.3% walk speed</dd>
+  <dt>Every 5 levels</dt><dd>+1 heart (filled in the moment you level up)</dd>
+  <dt>Who</dt><dd>Everyone: bending, chi blocking and Weapons Master moves all grow the same way</dd>
+</dl>
+<div class="tbl-wrap"><table><thead><tr><th>Level</th><th>Hearts</th><th>Damage</th><th>Cooldowns</th><th>Speed</th></tr></thead><tbody>
+<tr><td data-l="Level">Lvl 1</td><td data-l="Hearts">10</td><td data-l="Damage">&mdash;</td><td data-l="Cooldowns">&mdash;</td><td data-l="Speed">&mdash;</td></tr>
+<tr><td data-l="Level">Lvl 5</td><td data-l="Hearts">11</td><td data-l="Damage">+2%</td><td data-l="Cooldowns">&minus;1%</td><td data-l="Speed">+1%</td></tr>
+<tr><td data-l="Level">Lvl 10</td><td data-l="Hearts">12</td><td data-l="Damage">+5%</td><td data-l="Cooldowns">&minus;3%</td><td data-l="Speed">+3%</td></tr>
+<tr><td data-l="Level"><b>Lvl 15</b> (Arc 1 cap)</td><td data-l="Hearts"><b>13</b></td><td data-l="Damage"><b>+8%</b></td><td data-l="Cooldowns"><b>&minus;4%</b></td><td data-l="Speed"><b>+4%</b></td></tr>
+<tr><td data-l="Level">Lvl 30 (later arc)</td><td data-l="Hearts">16</td><td data-l="Damage">+17%</td><td data-l="Cooldowns">&minus;9%</td><td data-l="Speed">+9%</td></tr>
+<tr><td data-l="Level">Lvl 50 (later arc)</td><td data-l="Hearts">20</td><td data-l="Damage">+29%</td><td data-l="Cooldowns">&minus;15%</td><td data-l="Speed">+15%</td></tr>
+</tbody></table></div>
+<p class="hint">The <a href="pvp.html">PvP arenas</a> ignore all of this: everyone fights at full power with 10 hearts, so arena fights and tournaments stay fair.</p>
+
+<h2 id="milestones">Level Milestones</h2>
+<p><b>Arc 1</b> (Lvl 1&ndash;15):</p>
 <div class="tbl-wrap"><table><thead><tr><th>Level</th><th>Total XP</th><th>What opens</th></tr></thead><tbody>
-<tr><td data-l="Level">Lvl 1 to 4</td><td data-l="Total XP">0 / 70 / 140 / 215</td><td data-l="What opens">Your starting moves. Bend with empty hands.</td></tr>
-<tr><td data-l="Level">Lvl 5</td><td data-l="Total XP">290</td><td data-l="What opens">Your trainer's first lesson. Street bending: +10% damage, &minus;5% cooldowns, more earth to bend. Roleplay Ranks that need Lvl 5.</td></tr>
+<tr><td data-l="Level">Lvl 1</td><td data-l="Total XP">0</td><td data-l="What opens">Your starting moves. Bend pure earth and plain stone, with an empty main hand.</td></tr>
+<tr><td data-l="Level">Lvl 2 to 4</td><td data-l="Total XP">70 / 140 / 215</td><td data-l="What opens">Stronger every level. Lvl 3 to 4 is a good time for the sewers.</td></tr>
+<tr><td data-l="Level">Lvl 5</td><td data-l="Total XP">290</td><td data-l="What opens">Your trainer's first lesson. +1 heart. Terracotta for earthbenders. Roleplay Ranks that need Lvl 5.</td></tr>
 <tr><td data-l="Level">Lvl 6</td><td data-l="Total XP">365</td><td data-l="What opens">&mdash;</td></tr>
-<tr><td data-l="Level">Lvl 7</td><td data-l="Total XP">440</td><td data-l="What opens">Your trainer's second lesson. Water picks its subelement.</td></tr>
+<tr><td data-l="Level">Lvl 7</td><td data-l="Total XP">440</td><td data-l="What opens">Your trainer's second lesson. Water picks its first subelement.</td></tr>
 <tr><td data-l="Level">Lvl 8</td><td data-l="Total XP">515</td><td data-l="What opens">&mdash;</td></tr>
 <tr><td data-l="Level">Lvl 9</td><td data-l="Total XP">595</td><td data-l="What opens">Your trainer's third lesson. Earth picks Metal or Sand.</td></tr>
-<tr><td data-l="Level">Lvl 10</td><td data-l="Total XP">675</td><td data-l="What opens">Young Lin's second Metal lesson.</td></tr>
-<tr><td data-l="Level">Lvl 11 to 15</td><td data-l="Total XP">755 / 835 / 920 / 1005 / 1090</td><td data-l="What opens">Bragging rights for now. New lessons come with Arc 2.</td></tr>
+<tr><td data-l="Level">Lvl 10</td><td data-l="Total XP">675</td><td data-l="What opens">+1 heart. Young Lin's second Metal lesson. Deepslate, tuff, calcite, dripstone and mud for earthbenders.</td></tr>
+<tr><td data-l="Level">Lvl 11 to 14</td><td data-l="Total XP">755 / 835 / 920 / 1005</td><td data-l="What opens">Stronger every level.</td></tr>
+<tr><td data-l="Level">Lvl 15</td><td data-l="Total XP">1090</td><td data-l="What opens">+1 heart. Arc 1 mastered: extra XP is saved for Arc 2.</td></tr>
 </tbody></table></div>
-<p class="hint">A trainer with a gray <b>Lvl N</b> over their head has your next lesson once you reach that level; a <b>!</b> means it's open now. <code>/reg</code> shows what your next level opens and how much XP you need. Past Lvl 15, extra XP is saved for Arc 2.</p>
-<p class="hint">The tab list is sorted by level.</p>
-<p class="hint">Finishing Quest 6 puts most players around Lvl 5, and the Arc 1 story plus your trainer's lessons around Lvl 10. Each element's trainers are on its own page.</p>
+<p><b>Later arcs</b> (the cap goes up when they come out):</p>
+<div class="tbl-wrap"><table><thead><tr><th>Level</th><th>What opens</th></tr></thead><tbody>
+<tr><td data-l="Level">Lvl 20</td><td data-l="What opens">Ore-veined stone, coal blocks and amethyst for earthbenders.</td></tr>
+<tr><td data-l="Level">Lvl 30</td><td data-l="What opens"><b>Bend while holding items.</b> Your second subelement (fire: Lightning or Combustion). Lava. Netherrack, basalt and blackstone. New trainers.</td></tr>
+<tr><td data-l="Level">Lvl 40</td><td data-l="What opens">City stone: stone bricks, smooth and polished stone, the paving.</td></tr>
+<tr><td data-l="Level">Lvl 45</td><td data-l="What opens">Your third subelement (fire: the one you skipped).</td></tr>
+<tr><td data-l="Level">Lvl 50</td><td data-l="What opens"><b>Blue fire</b> for every firebender. Ancient debris. Master trainers.</td></tr>
+</tbody></table></div>
+<p class="hint">A trainer with a gray <b>Lvl N</b> over their head has your next lesson once you reach that level; a <b>!</b> means it's open now. <code>/reg</code> shows what your next level opens and how much XP you need. Finishing Quest 6 puts most players around Lvl 5, and the Arc 1 story plus your trainer's lessons around Lvl 10. The tab list is sorted by level.</p>
 
 <h2 id="moves">Moves by Level</h2>
 <p>Pick a path. Click any move for how to use it and how to get it. Colored moves need that subelement.</p>
@@ -32,8 +60,8 @@
 <h2 id="subelements">Subelements</h2>
 <p>Benders specialize as they level up. Chi blockers and Weapons Masters don't bend, so they have none.</p>
 <div class="tbl-wrap"><table class="subs"><thead><tr><th>Element</th><th>Subelements</th><th>When</th></tr></thead><tbody>
-<tr><td data-l="Element"><a href="earthbending.html">Earth</a></td><td data-l="Subelements"><a class="schip s-metal" href="sub-metal.html">Metal</a><a class="schip s-sand" href="sub-sand.html">Sand</a><a class="schip s-lava" href="sub-lava.html">Lava</a></td><td data-l="When">Metal or Sand at Lvl 9 (after Crew Boss Akatsuchi's jobs). A second at a later level: the one you skipped, or Lava. The third after that. You always start one with its first teacher.</td></tr>
-<tr><td data-l="Element"><a href="waterbending.html">Water</a></td><td data-l="Subelements"><a class="schip s-ice" href="sub-ice.html">Ice</a><a class="schip s-healing" href="sub-healing.html">Healing</a><a class="schip s-plant" href="sub-plant.html">Plant</a></td><td data-l="When">One at Lvl 7 (after Young Kya's first lesson). A second at a later level, then the third.</td></tr>
-<tr><td data-l="Element"><a href="firebending.html">Fire</a></td><td data-l="Subelements"><a class="schip s-lightning" href="sub-lightning.html">Lightning</a><a class="schip s-combustion" href="sub-combustion.html">Combustion</a></td><td data-l="When">One at a later level (Arc 2), then the other, and at the top levels your fire also burns blue.</td></tr>
+<tr><td data-l="Element"><a href="earthbending.html">Earth</a></td><td data-l="Subelements"><a class="schip s-metal" href="sub-metal.html">Metal</a><a class="schip s-sand" href="sub-sand.html">Sand</a><a class="schip s-lava" href="sub-lava.html">Lava</a></td><td data-l="When">1st at <b>Lvl 9</b>: Metal or Sand (after Crew Boss Akatsuchi's jobs). 2nd at <b>Lvl 30</b>: the one you skipped, or Lava. 3rd at <b>Lvl 45</b>.</td></tr>
+<tr><td data-l="Element"><a href="waterbending.html">Water</a></td><td data-l="Subelements"><a class="schip s-ice" href="sub-ice.html">Ice</a><a class="schip s-healing" href="sub-healing.html">Healing</a><a class="schip s-plant" href="sub-plant.html">Plant</a></td><td data-l="When">1st at <b>Lvl 7</b> (after Young Kya's first lesson). 2nd at <b>Lvl 30</b>. 3rd at <b>Lvl 45</b>.</td></tr>
+<tr><td data-l="Element"><a href="firebending.html">Fire</a></td><td data-l="Subelements"><a class="schip s-lightning" href="sub-lightning.html">Lightning</a><a class="schip s-combustion" href="sub-combustion.html">Combustion</a></td><td data-l="When">1st at <b>Lvl 30</b>: Lightning or Combustion. The other at <b>Lvl 45</b>. Blue fire at <b>Lvl 50</b>.</td></tr>
 </tbody></table></div>
-<p class="hint">Your <a href="registration.html">registration</a> lists yours under Subelement.</p>
+<p class="hint">Each subelement has its own blocks: you need <b>Sand</b> to bend sand and sandstone, <b>Plant</b> to draw water from plants, <b>Metal</b> for metal and <b>Lava</b> for lava. You always start a subelement with its first teacher. Your <a href="registration.html">registration</a> lists yours under Subelement.</p>
