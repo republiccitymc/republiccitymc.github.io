@@ -14,6 +14,12 @@ table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;p
 th{color:var(--mut);font-weight:600;cursor:pointer;white-space:nowrap}td.n{text-align:right;font-variant-numeric:tabular-nums}
 .on{color:var(--ok);font-weight:600}.wrap{overflow-x:auto}.q{font-size:12px;color:var(--mut);min-width:220px}.q b{color:var(--fg);font-weight:500}
 .prog{display:inline-block;width:70px;height:6px;background:var(--line);border-radius:3px;vertical-align:middle}.prog i{display:block;height:6px;background:var(--bar);border-radius:3px}
+.badge{display:inline-block;font-size:11px;padding:0 6px;border-radius:9px;margin-left:4px}.new{background:#e2f0e6;color:#1f6b3d}.botb{background:#f6e3e3;color:#8a2a2a}.lg{background:var(--line);color:var(--mut)}
+@media (prefers-color-scheme:dark){.new{background:#1d3a28;color:#8fd9ab}.botb{background:#4a2323;color:#f0a8a8}}
+details summary{cursor:pointer;color:var(--mut);font-size:12px}.tl{font-size:12px;color:var(--mut);margin:4px 0 0;padding-left:16px}
+.l60{font-size:12px;color:var(--mut);max-width:340px}.rs{font-weight:600}.rs-bot,.rs-restart,.rs-char,.rs-online{color:var(--mut);font-weight:400}
+.rl{display:grid;grid-template-columns:minmax(140px,240px) 1fr 40px;gap:3px 10px;align-items:center;font-size:13px}.rl .tr,.rl .b{height:12px}
+.tabs a{margin-right:14px;font-weight:600}.fb{display:inline-block;height:10px;background:var(--bar);border-radius:0 3px 3px 0;vertical-align:middle}
 </style></head><body><div id=app class=mut>Loading…</div><div id=tip></div>
 <script>
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,7 +39,7 @@ async function load(){
 function render(D,at){
   const P=D.players,S=D.stages,n=P.length,now=Date.now()/1000,tierIdx=S.length-1;
   const reached=(p,i)=>i==tierIdx?p.qp>=50:p.stage>=i;
-  let o=`<h1>Republic City MC · Player progress</h1><div class=mut>Data from ${new Date(at*1000).toLocaleString()} · updates every 15 min while people play · staff accounts left out</div><div class=tiles>`;
+  let o=`<div class=tabs style="float:right;font-size:13px"><a href="#sessions" onclick="document.getElementById('sessions').scrollIntoView();return false">Sessions &amp; quits ↓</a></div><h1>Republic City MC · Player progress</h1><div class=mut>Data from ${new Date(at*1000).toLocaleString()} · updates every 15 min while people play · staff accounts left out</div><div class=tiles>`;
   [['registered players',n],['online at last update',P.filter(p=>p.online).length],['played in last 24 h',P.filter(p=>now-p.last<86400).length],['finished Arc 1',P.filter(p=>p.arc1).length],['Tier II or higher',P.filter(p=>p.qp>=50).length]].forEach(([k,v])=>o+=`<div class=tile><b>${v}</b><span class=mut>${k}</span></div>`);
   o+=`</div><h2>How far players got (main story)</h2><div class=fun>`;
   S.forEach((lab,i)=>{const c=P.filter(p=>reached(p,i)).length,w=100*c/Math.max(n,1);
@@ -49,10 +55,32 @@ function render(D,at){
     const nm=E(p.name)+(p.nick&&p.nick!=p.name?` <span class=mut>(${E(p.nick)})</span>`:'');
     o+=`<tr><td data-v="${E(p.name.toLowerCase())}">${nm}</td><td data-v="${-p.last}">${p.online?'<span class=on>● online</span>':ago(p.last)}</td><td>${E(p.elem)||'-'}</td><td>${p.tier}</td><td class=n>${p.qp}</td><td data-v="${p.stage}"><span class=prog><i style="width:${w.toFixed(0)}%"></i></span> ${E(st)}</td><td class=n>${p.order}</td><td class=n>${p.chaos}</td><td class=n data-v="${p.yuan}">${Math.round(p.yuan).toLocaleString()}</td><td>${E(p.rank)||'-'}${p.title?`<br><span class=mut>[${E(p.title)}]</span>`:''}</td><td class=n data-v="${p.play}">${Math.floor(p.play/3600)}h ${String(Math.floor(p.play%3600/60)).padStart(2,'0')}m</td><td class=q>${work}</td></tr>`});
   o+=`</tbody></table></div><p class=mut style="font-size:12px">Main story = the furthest quest started. Tier comes from QP (II at 50, III at 250, ★ at 500). Rank = Roleplay Rank quests finished (a resigned rank still shows). Played = city + arena time.</p>`;
+  if(D.sess) o+=renderSessions(D.sess);
   document.getElementById('app').className='';document.getElementById('app').innerHTML=o;
   const tip=document.getElementById('tip');
   document.querySelectorAll('.row').forEach(r=>{const show=e=>{tip.textContent=r.dataset.tip;tip.style.display='block';tip.style.left=Math.min(e.clientX+12,innerWidth-290)+'px';tip.style.top=(e.clientY+12)+'px'};
     r.addEventListener('mousemove',show);r.addEventListener('click',show);r.addEventListener('mouseleave',()=>tip.style.display='none')});
+}
+const dur=s=>{s=Math.max(0,Math.round(s||0));return s<60?s+'s':s<3600?Math.floor(s/60)+'m '+String(s%60).padStart(2,'0')+'s':Math.floor(s/3600)+'h '+String(Math.floor(s%3600/60)).padStart(2,'0')+'m'};
+function renderSessions(X){
+  const now=Date.now()/1000,S=X.sessions;
+  const fmt=t=>{const d=new Date(t*1000);return d.toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})};
+  let o=`<h2 id=sessions style="margin-top:36px">Sessions &amp; quits</h2><div class=mut>Newest first · staff hidden · live detail since ${X.live_since?fmt(X.live_since):'-'}, older rows from the server logs (less detail) · times in your time zone</div>`;
+  const wk=S.filter(s=>now-s.t<7*86400),real=wk.filter(s=>s.rc!='bot');
+  o+='<div class=tiles>'+[['sessions (7 days)',real.length],['new players (7 days)',real.filter(s=>s.first).length],['left within 1 min',real.filter(s=>s.len<60&&s.rc!='online').length],['bot visits (7 days)',wk.filter(s=>s.rc=='bot').length]].map(([k,v])=>`<div class=tile><b>${v}</b><span class=mut>${k}</span></div>`).join('')+'</div>';
+  const cnt={};S.filter(s=>now-s.t<14*86400).forEach(s=>cnt[s.rc]=(cnt[s.rc]||0)+1);const mx=Math.max(1,...Object.values(cnt));
+  o+='<h2>Why sessions ended (last 14 days)</h2><div class=rl>'+Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<span>${E(X.reasons[k]||k)}</span><div class=tr><div class=b style="width:${(100*v/mx).toFixed(0)}%"></div></div><span class=mut>${v}</span>`).join('')+'</div>';
+  const f7=X.funnel['7'],f30=X.funnel['30'];
+  const cell=r=>{const p=100*r.n/Math.max(r.of,1);return `<span class=fb style="width:${(p*.8).toFixed(0)}px"></span> ${r.n}/${r.of} <span class=mut>(${p.toFixed(0)}%)</span>`};
+  o+='<h2>New players: how far they got</h2><div class=wrap><table><thead><tr><th>Step</th><th>Last 7 days</th><th>Last 30 days</th><th>Median online time</th><th>Stopped here (30 days)</th></tr></thead><tbody>';
+  f7.forEach((a,i)=>{const b=f30[i];o+=`<tr><td>${E(a.label)}</td><td>${cell(a)}</td><td>${cell(b)}</td><td>${b.med!=null?dur(b.med)+' <span class=mut>(n='+b.nmed+')</span>':'<span class=mut>-</span>'}</td><td class=q>${E(b.stopped.join(', '))||'-'}</td></tr>`});
+  o+='</tbody></table></div><h2>Sessions</h2><div class=wrap><table><thead><tr><th>When</th><th>Player</th><th>Length</th><th>Got to</th><th>Last 60 s</th><th>Likely reason</th><th>How it ended</th></tr></thead><tbody>';
+  S.filter(s=>now-s.t<16*86400).forEach(s=>{
+    let b=(s.first?'<span class="badge new">first time</span>':'')+(s.rc=='bot'?'<span class="badge botb">bot</span>':'')+(s.src=='logs'?'<span class="badge lg">from logs</span>':'');
+    let got=E(s.got)+(s.new.length?`<br><span class=mut>this session: ${E(s.new.join(', '))}</span>`:'')+(s.now!=s.got?`<br><span class=mut>now: ${E(s.now)}</span>`:'');
+    o+=`<tr><td>${fmt(s.t)}</td><td>${E(s.name)}${b}<details><summary>timeline</summary><ul class=tl>${s.tl.map(x=>'<li>'+E(x)+'</li>').join('')}</ul></details></td><td class=n>${s.online?'online':dur(s.len)}</td><td>${got}</td><td class=l60>${E(s.last60)}</td><td class="rs rs-${E(s.rc)}">${E(s.reason)}</td><td class=q>${E(s.end)}</td></tr>`});
+  o+='</tbody></table></div><p class=mut style="font-size:12px">Last 60 s = what the player did right before leaving (every 10 s: moved = blocks walked, turned = looked around, form pN = intake page). Likely reason = the first matching rule: bot signature, kick, timeout, pack failure, under 15 s, intake form open, quit at Huan, died in the last 90 s, AFK 3 min+, walking away from the trail, PvP only, just made progress, long session.</p>';
+  return o;
 }
 let dir={};function s(i){const tb=document.querySelector('#t tbody');const r=[...tb.rows];dir[i]=!dir[i];
 r.sort((a,b)=>{let x=a.cells[i].dataset.v??a.cells[i].innerText,y=b.cells[i].dataset.v??b.cells[i].innerText;let nx=parseFloat(x),ny=parseFloat(y);
